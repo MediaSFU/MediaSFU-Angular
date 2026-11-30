@@ -11,6 +11,7 @@ import {
   inject,
 } from '@angular/core';
 import type { ScreenAudioChoice, ScreenAudioMode } from 'mediasfu-shared';
+import { sessionReplaced, type SessionReplacedData } from 'mediasfu-shared';
 import { ScreenAudioPromptService } from '../misc-components/screen-audio-prompt/screen-audio-prompt.service';
 import { CommonModule } from '@angular/common';
 import { CookieService } from 'ngx-cookie-service';
@@ -5993,6 +5994,12 @@ export class MediasfuWebinar implements OnInit, OnDestroy {
     if (this.socket.value && this.socket.value.id) {
       if (!skipSockets) {
         // Event listeners on socketDefault
+        // participant-rejoin-v1: another tab or device of this participant took over. Explain it and offer
+        // "Use this one" (reloads the page); never rejoin on our own. The disconnect that follows stays quiet.
+        socketDefault.on('session-replaced', async (data: SessionReplacedData) => {
+          await sessionReplaced({ data, showAlert: this.showAlert.bind(this) });
+        });
+
         socketDefault.on('disconnect', async () => {
           await this.disconnect.disconnect({
             showAlert: this.showAlert.bind(this),

@@ -16,6 +16,7 @@ import {
   GeneratePageContentParameters,
 } from '../../../consumers/generate-page-content.service';
 import { Socket } from 'socket.io-client';
+import { BreakoutCountdownComponent } from '../../breakout-components/breakout-timer-controls/breakout-timer-controls.component';
 import { BreakoutParticipant, ComponentSizes, ShowAlert } from '../../../@types/types';
 
 export interface PaginationParameters extends GeneratePageContentParameters {
@@ -111,7 +112,7 @@ export type PaginationType = (options: PaginationOptions) => HTMLElement;
 
 @Component({
     selector: 'app-pagination',
-    imports: [CommonModule, FontAwesomeModule],
+    imports: [CommonModule, FontAwesomeModule, BreakoutCountdownComponent],
     template: `
     <div class="pagination" [ngStyle]="getContainerStyle()">
       <button
@@ -161,6 +162,11 @@ export type PaginationType = (options: PaginationOptions) => HTMLElement;
             class="pagination__badge pagination__badge--star"
             [icon]="faStar"
           ></fa-icon>
+          <app-breakout-countdown
+            *ngIf="isBreakoutRoom(item) && isCurrentBreakoutRoom(item)"
+            class="pagination__badge"
+            fontSize="0.8em"
+          ></app-breakout-countdown>
         </button>
       </ng-container>
       <button

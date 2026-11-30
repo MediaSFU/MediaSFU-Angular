@@ -26,6 +26,8 @@ export interface BreakoutRoomsModalParameters {
     updateCanStartBreakout: (canStart: boolean) => void;
     updateBreakoutRooms: (breakoutRooms: BreakoutParticipant[][]) => void;
     updateMeetingDisplayType: (displayType: string) => void;
+    /** Keeps the display type to restore when breakouts end (breakout-rooms-v2). */
+    updatePrevMeetingDisplayType?: (displayType: string) => void;
     getUpdatedAllParams: () => BreakoutRoomsModalParameters;
     [key: string]: any;
 }
@@ -198,6 +200,9 @@ export declare class BreakoutRoomsModal implements OnChanges, OnInit {
     handleAddRoom(): void;
     handleSaveRooms(): void;
     validateRooms(): boolean;
+    /** breakout-rooms-v2: optional timer length for a new start (0 = no timer). */
+    breakoutDurationSeconds: number;
+    handleExtendTimer(addSeconds: number): void;
     checkCanStartBreakout: () => void;
     handleStartBreakout: () => void;
     handleStopBreakout(): void;

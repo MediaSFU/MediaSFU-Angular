@@ -50,6 +50,7 @@ export * from './lib/modern/modal-components/modern-recording-modal.component';
 export * from './lib/components/polls-components/poll-modal/poll-modal.component';
 export * from './lib/components/background-components/background-modal/background-modal.component';
 export * from './lib/components/breakout-components/breakout-rooms-modal.component';
+export * from './lib/components/breakout-components/breakout-timer-controls/breakout-timer-controls.component';
 export * from './lib/components/whiteboard-components/configure-whiteboard-modal/configure-whiteboard-modal.component';
 export * from './lib/components/whiteboard-components/whiteboard/whiteboard.component';
 export * from './lib/components/screenboard-components/screenboard/screenboard.component';
@@ -243,6 +244,27 @@ export type {
   MediaSocketConnectPhase,
   MediaConnectionRejectionReason,
   MediaSocketConnectErrorDetails,
+} from 'mediasfu-shared';
+// Participant rejoin: "You joined from another tab or device." + credential reuse after a reload (mediasfu-shared).
+export {
+  sessionReplaced,
+  wasSessionReplaced,
+  clearSessionReplaced,
+  SESSION_REPLACED_MESSAGE,
+  SESSION_REPLACED_EVENT,
+  rememberRejoinCredential,
+  readRejoinCredential,
+  readRejoinCredentialAsync,
+  forgetRejoinCredential,
+  setRejoinCredentialStorage,
+  createMemoryRejoinCredentialStorage,
+} from 'mediasfu-shared';
+export type {
+  SessionReplacedData,
+  SessionReplacedOptions,
+  SessionReplacedType,
+  StoredRejoinCredential,
+  RejoinCredentialStorage,
 } from 'mediasfu-shared';
 export * from './lib/methods/utils/sound-player.service';
 

@@ -28,12 +28,15 @@ export * from './lib/components/misc-components/confirm-here-modal/confirm-here-
 export * from './lib/components/misc-components/share-event-modal/share-event-modal.component';
 export * from './lib/components/misc-components/welcome-page/welcome-page.component';
 export * from './lib/components/misc-components/pre-join-page/pre-join-page.component';
+export * from './lib/components/misc-components/screen-audio-prompt/screen-audio-prompt.component';
+export * from './lib/components/misc-components/screen-audio-prompt/screen-audio-prompt.service';
 export * from './lib/modern/modal-components/modern-messages-modal.component';
 export * from './lib/modern/modal-components/modern-poll-modal.component';
 export * from './lib/modern/modal-components/modern-recording-modal.component';
 export * from './lib/components/polls-components/poll-modal/poll-modal.component';
 export * from './lib/components/background-components/background-modal/background-modal.component';
 export * from './lib/components/breakout-components/breakout-rooms-modal.component';
+export * from './lib/components/breakout-components/breakout-timer-controls/breakout-timer-controls.component';
 export * from './lib/components/whiteboard-components/configure-whiteboard-modal/configure-whiteboard-modal.component';
 export * from './lib/components/whiteboard-components/whiteboard/whiteboard.component';
 export * from './lib/components/screenboard-components/screenboard/screenboard.component';
@@ -180,6 +183,11 @@ export * from './lib/components/display-components/video-card/video-card.compone
 export * from './lib/components/display-components/card-video-display/card-video-display.component';
 export * from './lib/components/display-components/mini-card-audio/mini-card-audio.component';
 export * from './lib/methods/utils/mini-audio-player/mini-audio-player.component';
+export * from './lib/methods/utils/screen-audio-player/screen-audio-player.component';
+export { connectSendTransportScreenAudio, disconnectSendTransportScreenAudio, toggleScreenAudio, setScreenAudioVolume, isScreenAudioProducer, canCaptureDisplayAudio, MediaSocketConnectError, describeMediaSocketError, isRetryableMediaSocketError, isMediaSocketConnectError, } from 'mediasfu-shared';
+export type { ScreenAudioChoice, ScreenAudioMode, MediaSocketConnectPhase, MediaConnectionRejectionReason, MediaSocketConnectErrorDetails, } from 'mediasfu-shared';
+export { sessionReplaced, wasSessionReplaced, clearSessionReplaced, SESSION_REPLACED_MESSAGE, SESSION_REPLACED_EVENT, rememberRejoinCredential, readRejoinCredential, readRejoinCredentialAsync, forgetRejoinCredential, setRejoinCredentialStorage, createMemoryRejoinCredentialStorage, } from 'mediasfu-shared';
+export type { SessionReplacedData, SessionReplacedOptions, SessionReplacedType, StoredRejoinCredential, RejoinCredentialStorage, } from 'mediasfu-shared';
 export * from './lib/methods/utils/sound-player.service';
 import { initialValuesState } from './lib/methods/utils/initial-values.util';
 export * from './lib/methods/utils/join-room-on-media-sfu.service';

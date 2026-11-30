@@ -65,6 +65,14 @@
       <app-room-list [rooms]="breakoutRoomsRef" [isDarkMode]="resolvedIsDarkMode" [editingRoomIndex]="editRoomModalVisible ? parameters.currentRoomIndex : null" (editRoom)="handleEditRoom($event)" (deleteRoom)="handleDeleteRoom($event)" (removeParticipant)="handleRemoveParticipant($event)"></app-room-list>
     </div>
 
+    <app-breakout-timer-controls
+      [running]="parameters.breakOutRoomStarted && !parameters.breakOutRoomEnded"
+      [(durationSeconds)]="breakoutDurationSeconds"
+      selectClass="form-control breakout-modal__input"
+      buttonClass="btn breakout-modal__button breakout-modal__button--info"
+      (extend)="handleExtendTimer($event)"
+    ></app-breakout-timer-controls>
+
     <div *ngIf="isEmbedded()" class="breakout-modal__footer breakout-modal__footer--embedded">
       <button class="btn breakout-modal__button breakout-modal__button--info" (click)="handleSaveRooms()">
         Save <fa-icon [icon]="faSave"></fa-icon>

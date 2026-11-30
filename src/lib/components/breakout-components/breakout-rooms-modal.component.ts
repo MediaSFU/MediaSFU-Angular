@@ -25,6 +25,8 @@ import {
 import { RoomListComponent } from './room-list/room-list.component';
 import { EditRoomModalComponent } from './edit-room-modal/edit-room-modal.component';
 import { Socket } from 'socket.io-client';
+import { extendBreakoutTimer, setBreakoutTimer, validateBreakoutRooms } from 'mediasfu-shared';
+import { BreakoutTimerControlsComponent } from './breakout-timer-controls/breakout-timer-controls.component';
 import { Participant, ShowAlert, BreakoutParticipant } from '../../@types/types';
 import { ModernRenderMode, isEmbeddedRenderMode } from '../../modern/utils/render-mode.utils';
 
@@ -51,6 +53,8 @@ export interface BreakoutRoomsModalParameters {
   updateCanStartBreakout: (canStart: boolean) => void;
   updateBreakoutRooms: (breakoutRooms: BreakoutParticipant[][]) => void;
   updateMeetingDisplayType: (displayType: string) => void;
+  /** Keeps the display type to restore when breakouts end (breakout-rooms-v2). */
+  updatePrevMeetingDisplayType?: (displayType: string) => void;
 
   getUpdatedAllParams: () => BreakoutRoomsModalParameters;
   [key: string]: any;
@@ -135,6 +139,7 @@ export interface BreakoutRoomsModalOptions {
     FontAwesomeModule,
     RoomListComponent,
     EditRoomModalComponent,
+    BreakoutTimerControlsComponent,
   ],
   templateUrl: './breakout-rooms-modal.component.html',
   styleUrls: ['./breakout-rooms-modal.component.css']
@@ -374,38 +379,27 @@ export class BreakoutRoomsModal implements OnChanges, OnInit {
     }
   }
 
+  // breakout-rooms-v2: the server's rules and reasons; an edit of running rooms may leave a room empty.
   validateRooms() {
-    if (this.breakoutRoomsRef.length == 0) {
-      this.parameters.showAlert?.({ message: 'There must be at least one room', type: 'danger' });
+    const params = this.resolveParameters();
+    const result = validateBreakoutRooms({
+      rooms: this.breakoutRoomsRef,
+      itemPageLimit: params.itemPageLimit,
+      allowEmptyRooms: params.breakOutRoomStarted && !params.breakOutRoomEnded,
+    });
+    if (!result.ok) {
+      params.showAlert?.({ message: result.reason || 'Rooms validation failed', type: 'danger' });
       return false;
     }
-
-    for (let room of this.breakoutRoomsRef) {
-      if (room.length == 0) {
-        this.parameters.showAlert?.({ message: 'Rooms must not be empty', type: 'danger' });
-        return false;
-      }
-
-      const participantNames = room.map((p) => p.name);
-      const uniqueNames = new Set(participantNames);
-      if (participantNames.length != uniqueNames.size) {
-        this.parameters.showAlert?.({
-          message: 'Duplicate participant names in a room',
-          type: 'danger',
-        });
-        return false;
-      }
-
-      if (room.length > this.parameters.itemPageLimit) {
-        this.parameters.showAlert?.({
-          message: 'A room exceeds the participant limit',
-          type: 'danger',
-        });
-        return false;
-      }
-    }
-
     return true;
+  }
+
+  /** breakout-rooms-v2: optional timer length for a new start (0 = no timer). */
+  breakoutDurationSeconds = 0;
+
+  handleExtendTimer(addSeconds: number) {
+    const params = this.resolveParameters();
+    extendBreakoutTimer({ socket: params.socket, roomName: params.roomName, addSeconds, showAlert: params.showAlert });
   }
 
   checkCanStartBreakout = () => {
@@ -444,10 +438,20 @@ export class BreakoutRoomsModal implements OnChanges, OnInit {
           breakoutRooms: filteredBreakoutRooms,
           newParticipantAction: this.newParticipantAction,
           roomName: params.roomName,
+          ...(emitName === 'startBreakout' && this.breakoutDurationSeconds > 0
+            ? { durationSeconds: this.breakoutDurationSeconds }
+            : {}),
         },
-        (response: { success: any; reason: any }) => {
+        (response: { success: any; reason: any; endsAt?: number; serverNow?: number }) => {
           if (response.success) {
             params.showAlert?.({ message: 'Breakout rooms active', type: 'success' });
+            if (emitName === 'startBreakout') {
+              // The broadcast that follows sees breakouts already started, so keep the display type here.
+              params.updatePrevMeetingDisplayType?.(params.meetingDisplayType);
+              if (response.endsAt) {
+                setBreakoutTimer({ endsAt: response.endsAt, serverNow: response.serverNow, timerSeconds: this.breakoutDurationSeconds });
+              }
+            }
             params.updateBreakOutRoomStarted(true);
             params.updateBreakOutRoomEnded(false);
 

@@ -18,6 +18,8 @@ import {
   compositeVirtualBackgroundFrame,
   DEFAULT_BACKGROUND_BLUR_PIXELS,
   isVirtualBackgroundBlur,
+  syncVirtualBackgroundCanvasSize,
+  updateSegmentationModelForFrame,
   VIRTUAL_BACKGROUND_BLUR,
   startVirtualBackgroundFrameLoop,
 } from 'mediasfu-shared';
@@ -919,8 +921,7 @@ export class BackgroundModal implements OnChanges, OnInit, OnDestroy {
     }
 
     let mediaCanvas = this.mainCanvas;
-    mediaCanvas.width = refVideo.videoWidth;
-    mediaCanvas.height = refVideo.videoHeight;
+    syncVirtualBackgroundCanvasSize(mediaCanvas, refVideo);
     let ctx = mediaCanvas.getContext('2d');
     let firstFrameResolved = !doSegmentation;
     let resolveFirstFrame: (() => void) | null = null;
@@ -958,6 +959,10 @@ export class BackgroundModal implements OnChanges, OnInit, OnDestroy {
 
     const onResults = (results: any) => {
       try {
+        // Size from each delivered frame: upright phones send portrait frames
+        // while track settings still say landscape, and rotation changes it.
+        syncVirtualBackgroundCanvasSize(mediaCanvas, results.image, refVideo);
+        updateSegmentationModelForFrame(this.selfieSegmentation, mediaCanvas.width, mediaCanvas.height);
         if (
           !this.pauseSegmentation &&
           mediaCanvas &&
@@ -1086,10 +1091,7 @@ export class BackgroundModal implements OnChanges, OnInit, OnDestroy {
         refVideo.play();
       }
 
-      refVideo.width = this.segmentVideo!.getVideoTracks()[0].getSettings().width!;
-      refVideo.height = this.segmentVideo!.getVideoTracks()[0].getSettings().height!;
-      mediaCanvas.width = refVideo.width;
-      mediaCanvas.height = refVideo.height;
+      syncVirtualBackgroundCanvasSize(mediaCanvas, refVideo);
       ctx = mediaCanvas.getContext('2d');
 
       try {
@@ -1134,10 +1136,7 @@ export class BackgroundModal implements OnChanges, OnInit, OnDestroy {
           }
         }
 
-        refVideo.width = this.segmentVideo!.getVideoTracks()[0].getSettings().width!;
-        refVideo.height = this.segmentVideo!.getVideoTracks()[0].getSettings().height!;
-        mediaCanvas.width = refVideo.width;
-        mediaCanvas.height = refVideo.height;
+        syncVirtualBackgroundCanvasSize(mediaCanvas, refVideo);
         ctx = mediaCanvas.getContext('2d');
       }
 

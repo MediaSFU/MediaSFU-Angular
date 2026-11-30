@@ -1,4 +1,5 @@
 import { EventEmitter, Injector, ChangeDetectorRef, OnDestroy, OnInit } from '@angular/core';
+import type { ScreenAudioChoice, ScreenAudioMode } from 'mediasfu-shared';
 import { MediasfuUICustomOverrides } from '../../@types/ui-overrides.types';
 import { UIOverrideResolverService } from '../../services/ui-override-resolver.service';
 import { BehaviorSubject } from 'rxjs';
@@ -398,6 +399,16 @@ export declare class MediasfuConference implements OnInit, OnDestroy {
         apiKey: string;
     };
     useLocalUIMode: boolean;
+    /**
+     * Screen-share audio: `ask` (default) offers "Screen + audio" before the browser's picker, `always` requests the
+     * audio without asking, `never` shares video only. Applies only when the media server supports screen audio and
+     * the browser can capture it (Chromium desktop).
+     */
+    set screenAudioModeInput(value: ScreenAudioMode | undefined);
+    /** Set to `false` to never share the audio of a shared tab or screen. Default `true`. */
+    set screenAudioEnabledInput(value: boolean | undefined);
+    /** Replaces the "Share audio too?" dialog. Resolve with `audio`, `video` (screen only) or `null` (cancel the share). */
+    screenAudioPrompt?: () => Promise<ScreenAudioChoice>;
     seedData?: SeedData;
     useSeed: boolean;
     imgSrc: string;
@@ -891,6 +902,11 @@ export declare class MediasfuConference implements OnInit, OnDestroy {
     recordingPreferredOrientation: BehaviorSubject<string>;
     recordingSupportForOtherOrientation: BehaviorSubject<boolean>;
     recordingMultiFormatsSupport: BehaviorSubject<boolean>;
+    screenAudioProducer: BehaviorSubject<Producer>;
+    supportsScreenAudio: BehaviorSubject<boolean>;
+    screenAudioEnabled: BehaviorSubject<boolean>;
+    screenAudioMode: BehaviorSubject<ScreenAudioMode>;
+    private screenAudioPromptService;
     userRecordingParams: BehaviorSubject<UserRecordingParams>;
     canRecord: BehaviorSubject<boolean>;
     startReport: BehaviorSubject<boolean>;
@@ -1093,6 +1109,10 @@ export declare class MediasfuConference implements OnInit, OnDestroy {
     updateRecordingPreferredOrientation: (value: string) => void;
     updateRecordingSupportForOtherOrientation: (value: boolean) => void;
     updateRecordingMultiFormatsSupport: (value: boolean) => void;
+    updateScreenAudioProducer: (value: Producer | null) => void;
+    updateSupportsScreenAudio: (value: boolean) => void;
+    updateScreenAudioEnabled: (value: boolean) => void;
+    updateScreenAudioMode: (value: ScreenAudioMode) => void;
     updateUserRecordingParams: (value: UserRecordingParams) => void;
     updateCanRecord: (value: boolean) => void;
     updateStartReport: (value: boolean) => void;
@@ -1579,6 +1599,10 @@ export declare class MediasfuConference implements OnInit, OnDestroy {
         recordingPreferredOrientation: string;
         recordingSupportForOtherOrientation: boolean;
         recordingMultiFormatsSupport: boolean;
+        screenAudioProducer: Producer;
+        supportsScreenAudio: boolean;
+        screenAudioEnabled: boolean;
+        screenAudioMode: ScreenAudioMode;
         userRecordingParams: UserRecordingParams;
         canRecord: boolean;
         startReport: boolean;
@@ -1907,6 +1931,10 @@ export declare class MediasfuConference implements OnInit, OnDestroy {
         updateRecordingPreferredOrientation: any;
         updateRecordingSupportForOtherOrientation: any;
         updateRecordingMultiFormatsSupport: any;
+        updateScreenAudioProducer: any;
+        updateSupportsScreenAudio: any;
+        updateScreenAudioEnabled: any;
+        updateScreenAudioMode: any;
         updateUserRecordingParams: any;
         updateCanRecord: any;
         updateStartReport: any;
@@ -2321,6 +2349,6 @@ export declare class MediasfuConference implements OnInit, OnDestroy {
     controlButtons: any[];
     connect_Socket(apiUserName: string, token: string, skipSockets?: boolean): Promise<Socket | null>;
     static ɵfac: i0.ɵɵFactoryDeclaration<MediasfuConference, never>;
-    static ɵcmp: i0.ɵɵComponentDeclaration<MediasfuConference, "app-mediasfu-conference", never, { "PrejoinPage": { "alias": "PrejoinPage"; "required": false; }; "localLink": { "alias": "localLink"; "required": false; }; "connectMediaSFU": { "alias": "connectMediaSFU"; "required": false; }; "credentials": { "alias": "credentials"; "required": false; }; "useLocalUIMode": { "alias": "useLocalUIMode"; "required": false; }; "seedData": { "alias": "seedData"; "required": false; }; "useSeed": { "alias": "useSeed"; "required": false; }; "imgSrc": { "alias": "imgSrc"; "required": false; }; "sourceParameters": { "alias": "sourceParameters"; "required": false; }; "updateSourceParameters": { "alias": "updateSourceParameters"; "required": false; }; "returnUI": { "alias": "returnUI"; "required": false; }; "simulcastOff": { "alias": "simulcastOff"; "required": false; }; "roomCapacity": { "alias": "roomCapacity"; "required": false; }; "noUIPreJoinOptions": { "alias": "noUIPreJoinOptions"; "required": false; }; "joinMediaSFURoom": { "alias": "joinMediaSFURoom"; "required": false; }; "createMediaSFURoom": { "alias": "createMediaSFURoom"; "required": false; }; "containerWidthFraction": { "alias": "containerWidthFraction"; "required": false; }; "containerHeightFraction": { "alias": "containerHeightFraction"; "required": false; }; "customVideoCard": { "alias": "customVideoCard"; "required": false; }; "customAudioCard": { "alias": "customAudioCard"; "required": false; }; "customMiniCard": { "alias": "customMiniCard"; "required": false; }; "customMainComponent": { "alias": "customMainComponent"; "required": false; }; "containerStyle": { "alias": "containerStyle"; "required": false; }; "uiOverrides": { "alias": "uiOverrides"; "required": false; }; }, { "mediaChanged": "mediaChanged"; }, never, never, true, never>;
+    static ɵcmp: i0.ɵɵComponentDeclaration<MediasfuConference, "app-mediasfu-conference", never, { "PrejoinPage": { "alias": "PrejoinPage"; "required": false; }; "localLink": { "alias": "localLink"; "required": false; }; "connectMediaSFU": { "alias": "connectMediaSFU"; "required": false; }; "credentials": { "alias": "credentials"; "required": false; }; "useLocalUIMode": { "alias": "useLocalUIMode"; "required": false; }; "screenAudioModeInput": { "alias": "screenAudioMode"; "required": false; }; "screenAudioEnabledInput": { "alias": "screenAudioEnabled"; "required": false; }; "screenAudioPrompt": { "alias": "screenAudioPrompt"; "required": false; }; "seedData": { "alias": "seedData"; "required": false; }; "useSeed": { "alias": "useSeed"; "required": false; }; "imgSrc": { "alias": "imgSrc"; "required": false; }; "sourceParameters": { "alias": "sourceParameters"; "required": false; }; "updateSourceParameters": { "alias": "updateSourceParameters"; "required": false; }; "returnUI": { "alias": "returnUI"; "required": false; }; "simulcastOff": { "alias": "simulcastOff"; "required": false; }; "roomCapacity": { "alias": "roomCapacity"; "required": false; }; "noUIPreJoinOptions": { "alias": "noUIPreJoinOptions"; "required": false; }; "joinMediaSFURoom": { "alias": "joinMediaSFURoom"; "required": false; }; "createMediaSFURoom": { "alias": "createMediaSFURoom"; "required": false; }; "containerWidthFraction": { "alias": "containerWidthFraction"; "required": false; }; "containerHeightFraction": { "alias": "containerHeightFraction"; "required": false; }; "customVideoCard": { "alias": "customVideoCard"; "required": false; }; "customAudioCard": { "alias": "customAudioCard"; "required": false; }; "customMiniCard": { "alias": "customMiniCard"; "required": false; }; "customMainComponent": { "alias": "customMainComponent"; "required": false; }; "containerStyle": { "alias": "containerStyle"; "required": false; }; "uiOverrides": { "alias": "uiOverrides"; "required": false; }; }, { "mediaChanged": "mediaChanged"; }, never, never, true, never>;
 }
 export {};

@@ -12,13 +12,30 @@ import {
 import { Socket } from 'socket.io-client';
 
 import { Participant, ShowAlert } from '../../../@types/types';
-import { getLanguageName, getSupportedLanguages } from '../../../methods/utils/translation-languages.util';
+import {
+  AUTO_DETECT_LANGUAGES,
+  LanguageCapabilityStack,
+  filterSpeakerLanguages,
+  getLanguageName,
+  getSupportedLanguages,
+  groupListenerLanguages,
+} from '../../../methods/utils/translation-languages.util';
 import { TranslationRoomConfig } from '../../../producers/socket-receive-methods/translation-receive-methods.service';
 import { ModernRenderMode, isEmbeddedRenderMode } from '../../../modern/utils/render-mode.utils';
 
 export interface TranslationChannelAvailability {
   languages: string[];
   originalProducerId: string;
+}
+
+/** A labelled group of listener languages; collapsed groups sit behind a "Show more languages" toggle. */
+export interface TranslationLanguageOptionGroup {
+  key: string;
+  label: string;
+  note: string;
+  optgroupLabel: string;
+  languages: Array<{ code: string; name: string }>;
+  collapsed: boolean;
 }
 
 export interface TranslationSettingsModalOptions {
@@ -48,6 +65,7 @@ export interface TranslationSettingsModalOptions {
   updateShowSubtitlesOnCards?: (value: boolean) => void;
   canUsePersonalTranslation?: boolean;
   personalTranslationUsername?: string;
+  languageCapabilityStack?: LanguageCapabilityStack;
 }
 
 @Component({
@@ -89,6 +107,11 @@ export class TranslationSettingsModal implements OnChanges {
   @Input() isDarkMode = false;
   @Input() renderMode: ModernRenderMode = 'modal';
   @Input() showHeader = true;
+  /**
+   * Provider stack used to rate languages: 'system' (default), 'demo', or a custom `{ stt, llm, tts }` stack.
+   * Overrides `translationConfig.languageCapabilityStack` when both are set.
+   */
+  @Input() languageCapabilityStack?: LanguageCapabilityStack;
 
   readonly faTimes = faTimes;
   readonly faClosedCaptioning = faClosedCaptioning;
@@ -107,12 +130,25 @@ export class TranslationSettingsModal implements OnChanges {
   localShowSubtitlesOnCards = true;
   isSaving = false;
 
-  readonly allLanguageOptions = getSupportedLanguages('en', true).map((language) => ({
+  // Full SDK list (minus 'auto'); the pickers filter it by measured quality for the room's provider stack.
+  readonly allLanguageOptions = getSupportedLanguages('en', false).map((language) => ({
     code: language.code,
     name: language.name,
   }));
 
+  readonly autoDetectHint = `Reliable for ${AUTO_DETECT_LANGUAGES.length} languages, including ${AUTO_DETECT_LANGUAGES
+    .slice(0, 4)
+    .map((code) => getLanguageName(code))
+    .join(', ')}. For other languages, choose yours for accurate translation.`;
+
+  private expandedLanguageLists = new Set<string>();
+  private languageListCache = new Map<string, { source: unknown; stack: LanguageCapabilityStack; value: unknown }>();
+
   ngOnChanges(changes: SimpleChanges): void {
+    if (changes['translationConfig'] || changes['languageCapabilityStack']) {
+      this.languageListCache.clear();
+    }
+
     if ((changes['isVisible'] && this.isVisibleState()) || changes['translationConfig']) {
       this.syncLocalState();
     }
@@ -172,6 +208,38 @@ export class TranslationSettingsModal implements OnChanges {
     return this.filterLanguageOptions('listen');
   }
 
+  /** Provider stack the language ratings follow ('system' unless the app or room says otherwise). */
+  get capabilityStack(): LanguageCapabilityStack {
+    const configStack = (this.translationConfig as { languageCapabilityStack?: LanguageCapabilityStack } | null)
+      ?.languageCapabilityStack;
+    return this.languageCapabilityStack || configStack || 'system';
+  }
+
+  /**
+   * Spoken languages that transcribe well enough to list; basic support is marked beta.
+   * Falls back to the room's list if the rating would leave nothing to pick.
+   */
+  get speakerLanguageOptions(): Array<{ code: string; name: string; beta: boolean }> {
+    return this.memoizeLanguageList('speaker', this.translationConfig, () => {
+      const roomLanguages = this.filterLanguageOptions('spoken');
+      const listed = filterSpeakerLanguages(roomLanguages, this.capabilityStack);
+      return listed.length > 0 || roomLanguages.length === 0
+        ? listed
+        : roomLanguages.map((language) => ({ ...language, beta: false }));
+    });
+  }
+
+  /** Listener languages grouped by what the listener gets (voice, captions); preview sits behind "Show more". */
+  get listenLanguageGroups(): TranslationLanguageOptionGroup[] {
+    return this.memoizeLanguageList('listen', this.translationConfig, () =>
+      this.buildLanguageGroups(this.filterLanguageOptions('listen'))
+    );
+  }
+
+  get spokenAutoDetectOffered(): boolean {
+    return this.translationConfig?.autoDetectSpokenLanguage === true || this.localSpokenLanguage === 'auto';
+  }
+
   get listeningParticipants(): Participant[] {
     return this.participants.filter((participant) => participant.name && participant.name !== this.member);
   }
@@ -185,6 +253,7 @@ export class TranslationSettingsModal implements OnChanges {
     this.localListenPreferences = new Map(this.listenPreferences);
     this.perSpeakerMode = this.listenPreferences.size > 0 && !this.myDefaultListenLanguage;
     this.localShowSubtitlesOnCards = this.showSubtitlesOnCards;
+    this.expandedLanguageLists = new Set<string>();
   }
 
   closeModal(): void {
@@ -217,6 +286,55 @@ export class TranslationSettingsModal implements OnChanges {
     return channel.languages
       .map((code) => ({ code, name: getLanguageName(code) }))
       .sort((left, right) => left.name.localeCompare(right.name));
+  }
+
+  getSpeakerOptionGroups(participant: Participant): TranslationLanguageOptionGroup[] {
+    const channel = this.getChannelAvailability(participant);
+    if (!channel) {
+      return [];
+    }
+
+    return this.memoizeLanguageList(this.getSpeakerListKey(participant), channel, () =>
+      this.buildLanguageGroups(this.getSpeakerOptions(participant))
+    );
+  }
+
+  getSpeakerListKey(participant: Participant): string {
+    return `speaker:${this.resolveSpeakerId(participant)}`;
+  }
+
+  getSpeakerLanguageLabel(language: { name: string; beta?: boolean }): string {
+    return language.beta ? `${language.name} (beta)` : language.name;
+  }
+
+  isLanguageListExpanded(listKey: string, groups: TranslationLanguageOptionGroup[], value: string | null): boolean {
+    return (
+      this.expandedLanguageLists.has(listKey) ||
+      groups.some((group) => group.collapsed && group.languages.some((language) => language.code === value))
+    );
+  }
+
+  visibleLanguageGroups(
+    listKey: string,
+    groups: TranslationLanguageOptionGroup[],
+    value: string | null
+  ): TranslationLanguageOptionGroup[] {
+    const expanded = this.isLanguageListExpanded(listKey, groups, value);
+    return groups.filter((group) => group.languages.length > 0 && (!group.collapsed || expanded));
+  }
+
+  hasCollapsedLanguageGroups(groups: TranslationLanguageOptionGroup[]): boolean {
+    return groups.some((group) => group.collapsed && group.languages.length > 0);
+  }
+
+  toggleLanguageList(listKey: string, groups: TranslationLanguageOptionGroup[], value: string | null): void {
+    const next = new Set(this.expandedLanguageLists);
+    if (this.isLanguageListExpanded(listKey, groups, value)) {
+      next.delete(listKey);
+    } else {
+      next.add(listKey);
+    }
+    this.expandedLanguageLists = next;
   }
 
   hasSpeakerOptions(participant: Participant): boolean {
@@ -381,6 +499,29 @@ export class TranslationSettingsModal implements OnChanges {
     }
 
     return this.allLanguageOptions;
+  }
+
+  private buildLanguageGroups(languages: Array<{ code: string; name: string }>): TranslationLanguageOptionGroup[] {
+    return groupListenerLanguages(languages, this.capabilityStack).map((group) => ({
+      key: group.group,
+      label: group.label,
+      note: group.note,
+      optgroupLabel: group.note ? `${group.label} \u00b7 ${group.note}` : group.label,
+      languages: group.languages,
+      collapsed: group.group === 'captions-preview',
+    }));
+  }
+
+  private memoizeLanguageList<T>(key: string, source: unknown, compute: () => T): T {
+    const stack = this.capabilityStack;
+    const cached = this.languageListCache.get(key);
+    if (cached && cached.source === source && cached.stack === stack) {
+      return cached.value as T;
+    }
+
+    const value = compute();
+    this.languageListCache.set(key, { source, stack, value });
+    return value;
   }
 
   private normalizeSelectableValue(value: string | null): string | null {

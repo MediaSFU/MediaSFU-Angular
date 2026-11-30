@@ -1,7 +1,7 @@
 import * as i0 from '@angular/core';
-import { Injectable, Input, Optional, Inject, Component, ViewChild, HostListener, Injector, EventEmitter, Output, ContentChildren, forwardRef, ViewEncapsulation, InjectionToken, TemplateRef, Directive } from '@angular/core';
-import { joinConsumeRoom, producerClosed, newPipeProducer, getOverlayPosition as getOverlayPosition$1, translationRoomConfig, translationConfigUpdated, translationLanguageSet, translationSubscribed, translationUnsubscribed, translationProducerReady, translationProducerClosed, translationChannelsAvailable, translationMemberState, translationError, translationTranscript, translationSpeakerOutputChanged, controlMedia, isSubtitleExpired, resolveSidePanelForceFullDisplay, autoAdjust, calculateRowsAndColumns, changeVids, checkGrid, checkPermission, checkScreenShare, closeAndResize, compareActiveNames, compareScreenStates, connectIps, connectLocalIps, connectRecvTransport, connectSendTransport, connectSendTransportAudio, connectSendTransportScreen, connectSendTransportVideo, createSendTransport, disconnectSendTransportAudio, disconnectSendTransportVideo, disconnectSendTransportScreen, dispStreams, generatePageContent, getEstimate, getPipedProducersAlt, getProducersPiped, getVideos, mixStreams, onScreenChanges, processConsumerTransports, processConsumerTransportsAudio, readjust, receiveAllPipedTransports, reorderStreams, rePort, requestScreenShare, resumePauseAudioStreams, resumePauseStreams, resumeSendTransportAudio, reUpdateInter, signalNewConsumerTransport, startShareScreen, stopShareScreen, streamSuccessAudio, streamSuccessAudioSwitch, streamSuccessScreen, switchUserAudio, clickVideo, switchUserVideo, switchUserVideoAlt, trigger, updateMiniCardsGrid, updateParticipantAudioDecibels, aParams, hParams, screenParams, vParams, launchBackground, launchBreakoutRooms, breakoutRoomUpdated, launchCoHost as launchCoHost$1, modifyCoHostSettings, launchDisplaySettings, modifyDisplaySettings, launchConfirmExit, confirmExit, launchMediaSettings, launchMenuModal, launchMessages, launchParticipants, messageParticipants, muteParticipants, removeParticipants, handleCreatePoll, handleEndPoll, handleVotePoll, launchPoll, pollUpdated, checkPauseState, checkResumeState, confirmRecording, launchRecording, recordPauseTimer, recordResumeTimer, recordStartTimer, recordUpdateTimer, startRecording, stopRecording, updateRecording, launchRequests, respondToRequests, launchSettings, modifySettings, clickAudio, clickChat, clickScreenShare, switchAudio, switchVideo, switchVideoAlt, joinRoomOnMediaSFU, formatNumber, getModalPosition as getModalPosition$1, sleep as sleep$1, validateAlphanumeric, launchWaiting, respondToWaiting, launchConfigureWhiteboard, createDeviceClient, joinRoomClient, updateRoomParametersClient, joinConRoom, joinRoom, checkMediasfuURL, joinLocalRoom, allMembers, allMembersRest, allWaitingRoomMembers, banParticipant, controlMediaHost, disconnect, disconnectUserSelf, getDomains, hostRequestResponse, meetingEnded, meetingStillThere, meetingTimeRemaining, participantRequested, personJoined, producerMediaClosed, producerMediaPaused, producerMediaResumed, reInitiateRecording, receiveMessage, recordingNotice, roomRecordParams, screenProducerId, startRecords, stoppedRecording, timeLeftRecording, updateConsumingDomains, updateMediaSettings, updatedCoHost, userWaiting, connectSocket, connectLocalSocket, disconnectSocket, isVirtualBackgroundBlur, VIRTUAL_BACKGROUND_BLUR, compositeVirtualBackgroundFrame, DEFAULT_BACKGROUND_BLUR_PIXELS, startVirtualBackgroundFrameLoop, checkLimitsAndMakeRequest, createRoomOnMediaSFU, SUPPORTED_LANGUAGE_CODES as SUPPORTED_LANGUAGE_CODES$1, isLanguageSupported as isLanguageSupported$1, normalizeLanguageCode as normalizeLanguageCode$1, getLanguageName as getLanguageName$1, getLanguageNativeName as getLanguageNativeName$1, getSupportedLanguages as getSupportedLanguages$1, getLanguageMetadata, addPanelist, removePanelist, focusPanelists, updateParticipantPermission, bulkUpdateParticipantPermissions, updatePermissionConfig, isSpeakerInMyBreakoutRoom, pauseOriginalProducer, resumeOriginalProducer, isConsumingTranslationForSpeaker, getActiveTranslationConsumers, findOriginalProducerForSpeaker, stopConsumingTranslation, syncTranslationStateAfterBreakoutChange, panelistsUpdated, panelistFocusChanged, panelistControlMedia, addedAsPanelist, removedFromPanelists, permissionUpdated, permissionConfigUpdated, receiveRoomMessages, createResponseJoinRoom as createResponseJoinRoom$1, createLiveSubtitle, SoundPlayer as SoundPlayer$1, getRoomReadiness, getLocalVideoStream, getLocalAudioStream, getRemoteVideoStreams, getScreenShareStream, getAudioGridComponents, listParticipantMediaStates, getModerationPermissions, getRecordingState, getWhiteboardState, getPollState, getBreakoutState, leaveRoom, sendChatMessage, flipCamera, switchCamera, switchMicrophone, runMediaControl, setCoHost, respondToParticipantRequest, respondToWaitingParticipant, removeParticipant, muteEveryone, setParticipantMedia, stopParticipantScreenShare, disableParticipantVideo, muteParticipant, endRoomPoll, voteInRoomPoll, createRoomPoll, stopWhiteboard, startWhiteboard, stopRoomRecording, resumeRoomRecording, pauseRoomRecording, startRoomRecording, stopProducing, replaceProducerTrack, produceDisplay, produceElement, produceCanvas, produceMedia } from 'mediasfu-shared';
-export { createLiveSubtitle, isSubtitleExpired } from 'mediasfu-shared';
+import { Injectable, Input, Optional, Inject, Component, ViewChild, HostListener, Injector, EventEmitter, Output, Directive, ContentChildren, forwardRef, ViewEncapsulation, InjectionToken, TemplateRef, createComponent, inject } from '@angular/core';
+import { joinConsumeRoom, producerClosed, newPipeProducer, getOverlayPosition as getOverlayPosition$1, translationRoomConfig, translationConfigUpdated, translationLanguageSet, translationSubscribed, translationUnsubscribed, translationProducerReady, translationProducerClosed, translationChannelsAvailable, translationMemberState, translationError, translationTranscript, translationSpeakerOutputChanged, controlMedia, isSubtitleExpired, resolveSidePanelForceFullDisplay, autoAdjust, calculateRowsAndColumns, changeVids, checkGrid, checkPermission, checkScreenShare, closeAndResize, compareActiveNames, compareScreenStates, connectIps, connectLocalIps, connectRecvTransport, connectSendTransport, connectSendTransportAudio, connectSendTransportScreen, connectSendTransportVideo, isScreenAudioProducer, createSendTransport, disconnectSendTransportAudio, disconnectSendTransportVideo, disconnectSendTransportScreen, dispStreams, generatePageContent, getEstimate, getPipedProducersAlt, getProducersPiped, getVideos, mixStreams, onScreenChanges, processConsumerTransports, processConsumerTransportsAudio, readjust, receiveAllPipedTransports, reorderStreams, rePort, requestScreenShare, resumePauseAudioStreams, resumePauseStreams, resumeSendTransportAudio, reUpdateInter, signalNewConsumerTransport, startShareScreen, stopShareScreen, streamSuccessAudio, streamSuccessAudioSwitch, streamSuccessScreen, switchUserAudio, clickVideo, switchUserVideo, switchUserVideoAlt, trigger, updateMiniCardsGrid, updateParticipantAudioDecibels, aParams, hParams, screenParams, vParams, launchBackground, launchBreakoutRooms, breakoutRoomUpdated, launchCoHost as launchCoHost$1, modifyCoHostSettings, launchDisplaySettings, modifyDisplaySettings, launchConfirmExit, confirmExit, launchMediaSettings, launchMenuModal, launchMessages, launchParticipants, messageParticipants, muteParticipants, removeParticipants, handleCreatePoll, handleEndPoll, handleVotePoll, launchPoll, pollUpdated, checkPauseState, checkResumeState, confirmRecording, launchRecording, recordPauseTimer, recordResumeTimer, recordStartTimer, recordUpdateTimer, startRecording, stopRecording, updateRecording, launchRequests, respondToRequests, launchSettings, modifySettings, clickAudio, clickChat, clickScreenShare, switchAudio, switchVideo, switchVideoAlt, joinRoomOnMediaSFU, formatNumber, getModalPosition as getModalPosition$1, sleep as sleep$1, validateAlphanumeric, launchWaiting, respondToWaiting, launchConfigureWhiteboard, createDeviceClient, joinRoomClient, updateRoomParametersClient, joinConRoom, joinRoom, checkMediasfuURL, joinLocalRoom, allMembers, allMembersRest, allWaitingRoomMembers, banParticipant, controlMediaHost, disconnect, disconnectUserSelf, getDomains, hostRequestResponse, meetingEnded, meetingStillThere, meetingTimeRemaining, participantRequested, personJoined, producerMediaClosed, producerMediaPaused, producerMediaResumed, reInitiateRecording, receiveMessage, recordingNotice, roomRecordParams, screenProducerId, startRecords, stoppedRecording, timeLeftRecording, updateConsumingDomains, updateMediaSettings, updatedCoHost, userWaiting, connectSocket, connectLocalSocket, disconnectSocket, isVirtualBackgroundBlur, VIRTUAL_BACKGROUND_BLUR, syncVirtualBackgroundCanvasSize, updateSegmentationModelForFrame, compositeVirtualBackgroundFrame, DEFAULT_BACKGROUND_BLUR_PIXELS, startVirtualBackgroundFrameLoop, breakoutRemainingMs, subscribeBreakoutTimer, BREAKOUT_WARNING_MS, formatBreakoutRemaining, BREAKOUT_DURATION_CHOICES, validateBreakoutRooms, extendBreakoutTimer, setBreakoutTimer, checkLimitsAndMakeRequest, createRoomOnMediaSFU, describeMediaSocketError, isMediaSocketConnectError, isNetworkOnlyMediaSocketError, SUPPORTED_LANGUAGE_CODES as SUPPORTED_LANGUAGE_CODES$1, isLanguageSupported as isLanguageSupported$1, normalizeLanguageCode as normalizeLanguageCode$1, getLanguageName as getLanguageName$1, getLanguageNativeName as getLanguageNativeName$1, getSupportedLanguages as getSupportedLanguages$1, getLanguageMetadata, addPanelist, removePanelist, focusPanelists, updateParticipantPermission, bulkUpdateParticipantPermissions, updatePermissionConfig, isSpeakerInMyBreakoutRoom, pauseOriginalProducer, resumeOriginalProducer, isConsumingTranslationForSpeaker, getActiveTranslationConsumers, findOriginalProducerForSpeaker, stopConsumingTranslation, syncTranslationStateAfterBreakoutChange, panelistsUpdated, panelistFocusChanged, panelistControlMedia, addedAsPanelist, removedFromPanelists, permissionUpdated, permissionConfigUpdated, receiveRoomMessages, createResponseJoinRoom as createResponseJoinRoom$1, sessionReplaced, createLiveSubtitle, SoundPlayer as SoundPlayer$1, getRoomReadiness, getLocalVideoStream, getLocalAudioStream, getRemoteVideoStreams, getScreenShareStream, getAudioGridComponents, listParticipantMediaStates, getModerationPermissions, getRecordingState, getWhiteboardState, getPollState, getBreakoutState, leaveRoom, sendChatMessage, flipCamera, switchCamera, switchMicrophone, runMediaControl, setCoHost, respondToParticipantRequest, respondToWaitingParticipant, removeParticipant, muteEveryone, setParticipantMedia, stopParticipantScreenShare, disableParticipantVideo, muteParticipant, endRoomPoll, voteInRoomPoll, createRoomPoll, stopWhiteboard, startWhiteboard, stopRoomRecording, resumeRoomRecording, pauseRoomRecording, startRoomRecording, stopProducing, replaceProducerTrack, produceDisplay, produceElement, produceCanvas, produceMedia } from 'mediasfu-shared';
+export { MediaSocketConnectError, SESSION_REPLACED_EVENT, SESSION_REPLACED_MESSAGE, canCaptureDisplayAudio, clearSessionReplaced, connectSendTransportScreenAudio, createLiveSubtitle, createMemoryRejoinCredentialStorage, describeMediaSocketError, disconnectSendTransportScreenAudio, forgetRejoinCredential, isMediaSocketConnectError, isRetryableMediaSocketError, isScreenAudioProducer, isSubtitleExpired, readRejoinCredential, readRejoinCredentialAsync, rememberRejoinCredential, sessionReplaced, setRejoinCredentialStorage, setScreenAudioVolume, toggleScreenAudio, wasSessionReplaced } from 'mediasfu-shared';
 import * as i1 from '@angular/common';
 import { CommonModule } from '@angular/common';
 import * as i2 from '@fortawesome/angular-fontawesome';
@@ -173,6 +173,13 @@ i0.ɵɵngDeclareClassMetadata({ minVersion: "12.0.0", version: "19.2.20", ngImpo
                 }]
         }] });
 
+// Display names can be up to 80 characters; keep the tile readable: up to 12 characters, cut at a word when possible.
+const fitTileLabel = (label) => {
+    if (label.length <= 12)
+        return label;
+    const cut = label.lastIndexOf(' ', 12);
+    return `${(cut >= 4 ? label.slice(0, cut) : label.slice(0, 11)).trimEnd()}…`;
+};
 /**
  * MiniCard component displays a customizable card with an image or initials.
  *
@@ -296,7 +303,7 @@ class MiniCard {
         if (!trimmedLabel) {
             return '';
         }
-        return trimmedLabel.length > 10 ? trimmedLabel.substring(0, 10) : trimmedLabel;
+        return fitTileLabel(trimmedLabel);
     }
     getDisplayFontSize() {
         if (this.resolvedInitials.length > 8) {
@@ -1034,11 +1041,11 @@ class VideoCard {
         return typeof comp === 'function';
     }
     static ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "19.2.20", ngImport: i0, type: VideoCard, deps: [{ token: ControlMedia }, { token: LiveSubtitleService }, { token: 'customStyle', optional: true }, { token: 'name', optional: true }, { token: 'barColor', optional: true }, { token: 'textColor', optional: true }, { token: 'imageSource', optional: true }, { token: 'roundedImage', optional: true }, { token: 'imageStyle', optional: true }, { token: 'remoteProducerId', optional: true }, { token: 'eventType', optional: true }, { token: 'forceFullDisplay', optional: true }, { token: 'videoStream', optional: true }, { token: 'showControls', optional: true }, { token: 'showInfo', optional: true }, { token: 'videoInfoComponent', optional: true }, { token: 'videoControlsComponent', optional: true }, { token: 'controlsPosition', optional: true }, { token: 'infoPosition', optional: true }, { token: 'participant', optional: true }, { token: 'backgroundColor', optional: true }, { token: 'audioDecibels', optional: true }, { token: 'doMirror', optional: true }, { token: 'parameters', optional: true }], target: i0.ɵɵFactoryTarget.Component });
-    static ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "14.0.0", version: "19.2.20", type: VideoCard, isStandalone: true, selector: "app-video-card", inputs: { customStyle: "customStyle", name: "name", barColor: "barColor", textColor: "textColor", imageSource: "imageSource", roundedImage: "roundedImage", imageStyle: "imageStyle", remoteProducerId: "remoteProducerId", eventType: "eventType", forceFullDisplay: "forceFullDisplay", videoStream: "videoStream", showControls: "showControls", showInfo: "showInfo", videoInfoComponent: "videoInfoComponent", videoControlsComponent: "videoControlsComponent", controlsPosition: "controlsPosition", infoPosition: "infoPosition", participant: "participant", backgroundColor: "backgroundColor", audioDecibels: "audioDecibels", doMirror: "doMirror", parameters: "parameters" }, ngImport: i0, template: "<div\r\n  class=\"video-card\"\r\n  [ngStyle]=\"customStyle\"\r\n  [style.background]=\"backgroundColor || null\"\r\n  [class.video-card--dark]=\"isDarkModeEnabled\"\r\n  [class.video-card--light]=\"!isDarkModeEnabled\"\r\n>\r\n  <app-card-video-display\r\n    class=\"video-card__media\"\r\n    [remoteProducerId]=\"remoteProducerId\"\r\n    [eventType]=\"eventType\"\r\n    [forceFullDisplay]=\"forceFullDisplay\"\r\n    [videoStream]=\"videoStream\"\r\n    [backgroundColor]=\"backgroundColor\"\r\n    [doMirror]=\"doMirror\"\r\n  ></app-card-video-display>\r\n\r\n  <div\r\n    *ngIf=\"showInfo\"\r\n    class=\"video-card__overlay video-card__overlay--info\"\r\n    [ngStyle]=\"getOverlayPosition(infoPosition)\"\r\n    [ngClass]=\"showControls ? 'video-card__overlay--with-controls' : 'video-card__overlay--compact'\"\r\n  >\r\n    <div class=\"video-card__identity\">\r\n      <span\r\n        class=\"video-card__status-dot\"\r\n        [class.video-card__status-dot--muted]=\"participant?.muted\"\r\n      ></span>\r\n      <span class=\"video-card__name\" [style.color]=\"textColor\">{{ participant?.name || name }}</span>\r\n    </div>\r\n    <div *ngIf=\"showWaveform\" class=\"video-card__waveform\">\r\n      <div\r\n        *ngFor=\"let animation of waveformAnimations\"\r\n        class=\"video-card__bar\"\r\n        [style.height.px]=\"animation\"\r\n        [style.backgroundColor]=\"barColor\"\r\n      ></div>\r\n    </div>\r\n  </div>\r\n\r\n  <div\r\n    *ngIf=\"showControls\"\r\n    class=\"video-card__overlay video-card__overlay--controls\"\r\n    [ngStyle]=\"getOverlayPosition(controlsPosition)\"\r\n  >\r\n    <ng-container *ngIf=\"!videoControlsComponent\">\r\n      <div class=\"video-card__controls-row\">\r\n        <button type=\"button\" class=\"video-card__control-button\" (click)=\"toggleAudio()\">\r\n          <fa-icon\r\n            [icon]=\"participant.muted ? faMicrophoneSlash : faMicrophone\"\r\n            [style.color]=\"participant.muted ? 'red' : 'green'\"\r\n          ></fa-icon>\r\n        </button>\r\n        <button type=\"button\" class=\"video-card__control-button\" (click)=\"toggleVideo()\">\r\n          <fa-icon\r\n            [icon]=\"participant['videoOn'] ? faVideo : faVideoSlash\"\r\n            [style.color]=\"participant['videoOn'] ? 'green' : 'red'\"\r\n          ></fa-icon>\r\n        </button>\r\n      </div>\r\n    </ng-container>\r\n    <ng-container *ngIf=\"videoControlsComponent\">\r\n      <ng-container *ngIf=\"isCustomComponent(videoControlsComponent)\">\r\n        <ng-container\r\n          *ngComponentOutlet=\"\r\n            videoControlsComponent.component;\r\n            injector: videoControlsComponent.injector\r\n          \"\r\n        ></ng-container>\r\n      </ng-container>\r\n      <ng-container *ngIf=\"!isCustomComponent(videoControlsComponent)\">\r\n        <div [innerHTML]=\"videoControlsComponent.outerHTML\"></div>\r\n      </ng-container>\r\n    </ng-container>\r\n  </div>\r\n\r\n  <app-subtitle-overlay [subtitle]=\"liveSubtitleText\"></app-subtitle-overlay>\r\n</div>\r\n", styles: [":host{display:block;width:100%;height:100%}.video-card{width:100%;height:100%;margin:0;padding:0;position:relative;overflow:hidden;border-radius:24px;border:1px solid rgba(120,143,173,.26);background:linear-gradient(180deg,#ffffff14,#0811202e);box-shadow:0 24px 48px #0f172a29;isolation:isolate}.video-card--dark{border-color:#94a3b82e;background:linear-gradient(180deg,#0f172af5,#020617e6)}.video-card--light{border-color:#788fad42;background:linear-gradient(180deg,#ffffffbd,#e2e8f0eb)}.video-card__media{display:block;width:100%;height:100%}.video-card__overlay{position:absolute;z-index:2}.video-card__overlay--info{display:inline-grid;gap:8px;align-items:center;width:max-content;min-width:0;max-width:calc(100% - 20px);padding:7px 10px;border-radius:999px;border:1px solid rgba(255,255,255,.18);background:#08112061;backdrop-filter:blur(10px);box-shadow:0 10px 22px #0f172a1f}.video-card--dark .video-card__overlay--info{border-color:#94a3b829;background:#0811206b}.video-card--light .video-card__overlay--info{border-color:#fff3;background:#0f172a57;box-shadow:0 10px 22px #0f172a1a}.video-card__overlay--with-controls{grid-template-columns:minmax(0,1fr) auto}.video-card__overlay--compact{grid-template-columns:1fr}.video-card__overlay--controls{display:flex;gap:8px;padding:6px;border-radius:999px;border:1px solid rgba(255,255,255,.12);background:linear-gradient(135deg,#081120b8,#0f172a7a);backdrop-filter:blur(12px);box-shadow:0 12px 28px #0f172a2e}.video-card--light .video-card__overlay--controls{border-color:#0f172a14;background:linear-gradient(135deg,#ffffffd6,#f1f5f9c7);box-shadow:0 12px 28px #94a3b838}.video-card__identity{min-width:0;display:flex;align-items:center;gap:8px}.video-card__status-dot{width:8px;height:8px;flex:0 0 auto;border-radius:50%;background:#22c55e;box-shadow:0 0 0 4px #22c55e29}.video-card__status-dot--muted{background:#ef4444;box-shadow:0 0 0 4px #ef444429}.video-card__name{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-family:var(--ms-modern-font-family, \"Segoe UI\", \"Aptos\", \"Trebuchet MS\", sans-serif);font-size:.85rem;font-weight:800;text-shadow:0 1px 2px rgba(0,0,0,.35)}.video-card__waveform{display:flex;align-items:center;gap:3px;min-width:42px}.video-card__bar{width:4px;min-height:4px;border-radius:999px;opacity:.92;transition:height .14s ease}.video-card__controls-row{display:flex;gap:8px}.video-card__control-button{width:38px;height:38px;display:inline-flex;align-items:center;justify-content:center;border:1px solid rgba(255,255,255,.08);border-radius:50%;background:#08112061;backdrop-filter:blur(10px);box-shadow:0 8px 18px #0f172a24;cursor:pointer;transition:transform .14s ease,box-shadow .14s ease,background-color .14s ease}.video-card__control-button:hover,.video-card__control-button:focus-visible{transform:translateY(-1px);box-shadow:0 12px 22px #0f172a2e}.video-card--light .video-card__control-button{border-color:#94a3b82e;background:#ffffffe6;box-shadow:0 8px 18px #94a3b82e}\n"], dependencies: [{ kind: "ngmodule", type: CommonModule }, { kind: "directive", type: i1.NgClass, selector: "[ngClass]", inputs: ["class", "ngClass"] }, { kind: "directive", type: i1.NgComponentOutlet, selector: "[ngComponentOutlet]", inputs: ["ngComponentOutlet", "ngComponentOutletInputs", "ngComponentOutletInjector", "ngComponentOutletContent", "ngComponentOutletNgModule", "ngComponentOutletNgModuleFactory"], exportAs: ["ngComponentOutlet"] }, { kind: "directive", type: i1.NgForOf, selector: "[ngFor][ngForOf]", inputs: ["ngForOf", "ngForTrackBy", "ngForTemplate"] }, { kind: "directive", type: i1.NgIf, selector: "[ngIf]", inputs: ["ngIf", "ngIfThen", "ngIfElse"] }, { kind: "directive", type: i1.NgStyle, selector: "[ngStyle]", inputs: ["ngStyle"] }, { kind: "ngmodule", type: FontAwesomeModule }, { kind: "component", type: i2.FaIconComponent, selector: "fa-icon", inputs: ["icon", "title", "animation", "mask", "flip", "size", "pull", "border", "inverse", "symbol", "rotate", "fixedWidth", "transform", "a11yRole"] }, { kind: "component", type: CardVideoDisplay, selector: "app-card-video-display", inputs: ["remoteProducerId", "eventType", "forceFullDisplay", "videoStream", "backgroundColor", "doMirror"] }, { kind: "component", type: SubtitleOverlayComponent, selector: "app-subtitle-overlay", inputs: ["subtitle"] }] });
+    static ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "14.0.0", version: "19.2.20", type: VideoCard, isStandalone: true, selector: "app-video-card", inputs: { customStyle: "customStyle", name: "name", barColor: "barColor", textColor: "textColor", imageSource: "imageSource", roundedImage: "roundedImage", imageStyle: "imageStyle", remoteProducerId: "remoteProducerId", eventType: "eventType", forceFullDisplay: "forceFullDisplay", videoStream: "videoStream", showControls: "showControls", showInfo: "showInfo", videoInfoComponent: "videoInfoComponent", videoControlsComponent: "videoControlsComponent", controlsPosition: "controlsPosition", infoPosition: "infoPosition", participant: "participant", backgroundColor: "backgroundColor", audioDecibels: "audioDecibels", doMirror: "doMirror", parameters: "parameters" }, ngImport: i0, template: "<div\r\n  class=\"video-card\"\r\n  [ngStyle]=\"customStyle\"\r\n  [style.background]=\"backgroundColor || null\"\r\n  [class.video-card--dark]=\"isDarkModeEnabled\"\r\n  [class.video-card--light]=\"!isDarkModeEnabled\"\r\n>\r\n  <app-card-video-display\r\n    class=\"video-card__media\"\r\n    [remoteProducerId]=\"remoteProducerId\"\r\n    [eventType]=\"eventType\"\r\n    [forceFullDisplay]=\"forceFullDisplay\"\r\n    [videoStream]=\"videoStream\"\r\n    [backgroundColor]=\"backgroundColor\"\r\n    [doMirror]=\"doMirror\"\r\n  ></app-card-video-display>\r\n\r\n  <div\r\n    *ngIf=\"showInfo\"\r\n    class=\"video-card__overlay video-card__overlay--info\"\r\n    [ngStyle]=\"getOverlayPosition(infoPosition)\"\r\n    [ngClass]=\"showControls ? 'video-card__overlay--with-controls' : 'video-card__overlay--compact'\"\r\n  >\r\n    <div class=\"video-card__identity\">\r\n      <span\r\n        class=\"video-card__status-dot\"\r\n        [class.video-card__status-dot--muted]=\"participant?.muted\"\r\n      ></span>\r\n      <span class=\"video-card__name\" [style.color]=\"textColor\">{{ participant?.displayName || participant?.name || name }}</span>\r\n    </div>\r\n    <div *ngIf=\"showWaveform\" class=\"video-card__waveform\">\r\n      <div\r\n        *ngFor=\"let animation of waveformAnimations\"\r\n        class=\"video-card__bar\"\r\n        [style.height.px]=\"animation\"\r\n        [style.backgroundColor]=\"barColor\"\r\n      ></div>\r\n    </div>\r\n  </div>\r\n\r\n  <div\r\n    *ngIf=\"showControls\"\r\n    class=\"video-card__overlay video-card__overlay--controls\"\r\n    [ngStyle]=\"getOverlayPosition(controlsPosition)\"\r\n  >\r\n    <ng-container *ngIf=\"!videoControlsComponent\">\r\n      <div class=\"video-card__controls-row\">\r\n        <button type=\"button\" class=\"video-card__control-button\" (click)=\"toggleAudio()\">\r\n          <fa-icon\r\n            [icon]=\"participant.muted ? faMicrophoneSlash : faMicrophone\"\r\n            [style.color]=\"participant.muted ? 'red' : 'green'\"\r\n          ></fa-icon>\r\n        </button>\r\n        <button type=\"button\" class=\"video-card__control-button\" (click)=\"toggleVideo()\">\r\n          <fa-icon\r\n            [icon]=\"participant['videoOn'] ? faVideo : faVideoSlash\"\r\n            [style.color]=\"participant['videoOn'] ? 'green' : 'red'\"\r\n          ></fa-icon>\r\n        </button>\r\n      </div>\r\n    </ng-container>\r\n    <ng-container *ngIf=\"videoControlsComponent\">\r\n      <ng-container *ngIf=\"isCustomComponent(videoControlsComponent)\">\r\n        <ng-container\r\n          *ngComponentOutlet=\"\r\n            videoControlsComponent.component;\r\n            injector: videoControlsComponent.injector\r\n          \"\r\n        ></ng-container>\r\n      </ng-container>\r\n      <ng-container *ngIf=\"!isCustomComponent(videoControlsComponent)\">\r\n        <div [innerHTML]=\"videoControlsComponent.outerHTML\"></div>\r\n      </ng-container>\r\n    </ng-container>\r\n  </div>\r\n\r\n  <app-subtitle-overlay [subtitle]=\"liveSubtitleText\"></app-subtitle-overlay>\r\n</div>\r\n", styles: [":host{display:block;width:100%;height:100%}.video-card{width:100%;height:100%;margin:0;padding:0;position:relative;overflow:hidden;border-radius:24px;border:1px solid rgba(120,143,173,.26);background:linear-gradient(180deg,#ffffff14,#0811202e);box-shadow:0 24px 48px #0f172a29;isolation:isolate}.video-card--dark{border-color:#94a3b82e;background:linear-gradient(180deg,#0f172af5,#020617e6)}.video-card--light{border-color:#788fad42;background:linear-gradient(180deg,#ffffffbd,#e2e8f0eb)}.video-card__media{display:block;width:100%;height:100%}.video-card__overlay{position:absolute;z-index:2}.video-card__overlay--info{display:inline-grid;gap:8px;align-items:center;width:max-content;min-width:0;max-width:calc(100% - 20px);padding:7px 10px;border-radius:999px;border:1px solid rgba(255,255,255,.18);background:#08112061;backdrop-filter:blur(10px);box-shadow:0 10px 22px #0f172a1f}.video-card--dark .video-card__overlay--info{border-color:#94a3b829;background:#0811206b}.video-card--light .video-card__overlay--info{border-color:#fff3;background:#0f172a57;box-shadow:0 10px 22px #0f172a1a}.video-card__overlay--with-controls{grid-template-columns:minmax(0,1fr) auto}.video-card__overlay--compact{grid-template-columns:1fr}.video-card__overlay--controls{display:flex;gap:8px;padding:6px;border-radius:999px;border:1px solid rgba(255,255,255,.12);background:linear-gradient(135deg,#081120b8,#0f172a7a);backdrop-filter:blur(12px);box-shadow:0 12px 28px #0f172a2e}.video-card--light .video-card__overlay--controls{border-color:#0f172a14;background:linear-gradient(135deg,#ffffffd6,#f1f5f9c7);box-shadow:0 12px 28px #94a3b838}.video-card__identity{min-width:0;display:flex;align-items:center;gap:8px}.video-card__status-dot{width:8px;height:8px;flex:0 0 auto;border-radius:50%;background:#22c55e;box-shadow:0 0 0 4px #22c55e29}.video-card__status-dot--muted{background:#ef4444;box-shadow:0 0 0 4px #ef444429}.video-card__name{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-family:var(--ms-modern-font-family, \"Segoe UI\", \"Aptos\", \"Trebuchet MS\", sans-serif);font-size:.85rem;font-weight:800;text-shadow:0 1px 2px rgba(0,0,0,.35)}.video-card__waveform{display:flex;align-items:center;gap:3px;min-width:42px}.video-card__bar{width:4px;min-height:4px;border-radius:999px;opacity:.92;transition:height .14s ease}.video-card__controls-row{display:flex;gap:8px}.video-card__control-button{width:38px;height:38px;display:inline-flex;align-items:center;justify-content:center;border:1px solid rgba(255,255,255,.08);border-radius:50%;background:#08112061;backdrop-filter:blur(10px);box-shadow:0 8px 18px #0f172a24;cursor:pointer;transition:transform .14s ease,box-shadow .14s ease,background-color .14s ease}.video-card__control-button:hover,.video-card__control-button:focus-visible{transform:translateY(-1px);box-shadow:0 12px 22px #0f172a2e}.video-card--light .video-card__control-button{border-color:#94a3b82e;background:#ffffffe6;box-shadow:0 8px 18px #94a3b82e}\n"], dependencies: [{ kind: "ngmodule", type: CommonModule }, { kind: "directive", type: i1.NgClass, selector: "[ngClass]", inputs: ["class", "ngClass"] }, { kind: "directive", type: i1.NgComponentOutlet, selector: "[ngComponentOutlet]", inputs: ["ngComponentOutlet", "ngComponentOutletInputs", "ngComponentOutletInjector", "ngComponentOutletContent", "ngComponentOutletNgModule", "ngComponentOutletNgModuleFactory"], exportAs: ["ngComponentOutlet"] }, { kind: "directive", type: i1.NgForOf, selector: "[ngFor][ngForOf]", inputs: ["ngForOf", "ngForTrackBy", "ngForTemplate"] }, { kind: "directive", type: i1.NgIf, selector: "[ngIf]", inputs: ["ngIf", "ngIfThen", "ngIfElse"] }, { kind: "directive", type: i1.NgStyle, selector: "[ngStyle]", inputs: ["ngStyle"] }, { kind: "ngmodule", type: FontAwesomeModule }, { kind: "component", type: i2.FaIconComponent, selector: "fa-icon", inputs: ["icon", "title", "animation", "mask", "flip", "size", "pull", "border", "inverse", "symbol", "rotate", "fixedWidth", "transform", "a11yRole"] }, { kind: "component", type: CardVideoDisplay, selector: "app-card-video-display", inputs: ["remoteProducerId", "eventType", "forceFullDisplay", "videoStream", "backgroundColor", "doMirror"] }, { kind: "component", type: SubtitleOverlayComponent, selector: "app-subtitle-overlay", inputs: ["subtitle"] }] });
 }
 i0.ɵɵngDeclareClassMetadata({ minVersion: "12.0.0", version: "19.2.20", ngImport: i0, type: VideoCard, decorators: [{
             type: Component,
-            args: [{ selector: 'app-video-card', imports: [CommonModule, FontAwesomeModule, CardVideoDisplay, SubtitleOverlayComponent], template: "<div\r\n  class=\"video-card\"\r\n  [ngStyle]=\"customStyle\"\r\n  [style.background]=\"backgroundColor || null\"\r\n  [class.video-card--dark]=\"isDarkModeEnabled\"\r\n  [class.video-card--light]=\"!isDarkModeEnabled\"\r\n>\r\n  <app-card-video-display\r\n    class=\"video-card__media\"\r\n    [remoteProducerId]=\"remoteProducerId\"\r\n    [eventType]=\"eventType\"\r\n    [forceFullDisplay]=\"forceFullDisplay\"\r\n    [videoStream]=\"videoStream\"\r\n    [backgroundColor]=\"backgroundColor\"\r\n    [doMirror]=\"doMirror\"\r\n  ></app-card-video-display>\r\n\r\n  <div\r\n    *ngIf=\"showInfo\"\r\n    class=\"video-card__overlay video-card__overlay--info\"\r\n    [ngStyle]=\"getOverlayPosition(infoPosition)\"\r\n    [ngClass]=\"showControls ? 'video-card__overlay--with-controls' : 'video-card__overlay--compact'\"\r\n  >\r\n    <div class=\"video-card__identity\">\r\n      <span\r\n        class=\"video-card__status-dot\"\r\n        [class.video-card__status-dot--muted]=\"participant?.muted\"\r\n      ></span>\r\n      <span class=\"video-card__name\" [style.color]=\"textColor\">{{ participant?.name || name }}</span>\r\n    </div>\r\n    <div *ngIf=\"showWaveform\" class=\"video-card__waveform\">\r\n      <div\r\n        *ngFor=\"let animation of waveformAnimations\"\r\n        class=\"video-card__bar\"\r\n        [style.height.px]=\"animation\"\r\n        [style.backgroundColor]=\"barColor\"\r\n      ></div>\r\n    </div>\r\n  </div>\r\n\r\n  <div\r\n    *ngIf=\"showControls\"\r\n    class=\"video-card__overlay video-card__overlay--controls\"\r\n    [ngStyle]=\"getOverlayPosition(controlsPosition)\"\r\n  >\r\n    <ng-container *ngIf=\"!videoControlsComponent\">\r\n      <div class=\"video-card__controls-row\">\r\n        <button type=\"button\" class=\"video-card__control-button\" (click)=\"toggleAudio()\">\r\n          <fa-icon\r\n            [icon]=\"participant.muted ? faMicrophoneSlash : faMicrophone\"\r\n            [style.color]=\"participant.muted ? 'red' : 'green'\"\r\n          ></fa-icon>\r\n        </button>\r\n        <button type=\"button\" class=\"video-card__control-button\" (click)=\"toggleVideo()\">\r\n          <fa-icon\r\n            [icon]=\"participant['videoOn'] ? faVideo : faVideoSlash\"\r\n            [style.color]=\"participant['videoOn'] ? 'green' : 'red'\"\r\n          ></fa-icon>\r\n        </button>\r\n      </div>\r\n    </ng-container>\r\n    <ng-container *ngIf=\"videoControlsComponent\">\r\n      <ng-container *ngIf=\"isCustomComponent(videoControlsComponent)\">\r\n        <ng-container\r\n          *ngComponentOutlet=\"\r\n            videoControlsComponent.component;\r\n            injector: videoControlsComponent.injector\r\n          \"\r\n        ></ng-container>\r\n      </ng-container>\r\n      <ng-container *ngIf=\"!isCustomComponent(videoControlsComponent)\">\r\n        <div [innerHTML]=\"videoControlsComponent.outerHTML\"></div>\r\n      </ng-container>\r\n    </ng-container>\r\n  </div>\r\n\r\n  <app-subtitle-overlay [subtitle]=\"liveSubtitleText\"></app-subtitle-overlay>\r\n</div>\r\n", styles: [":host{display:block;width:100%;height:100%}.video-card{width:100%;height:100%;margin:0;padding:0;position:relative;overflow:hidden;border-radius:24px;border:1px solid rgba(120,143,173,.26);background:linear-gradient(180deg,#ffffff14,#0811202e);box-shadow:0 24px 48px #0f172a29;isolation:isolate}.video-card--dark{border-color:#94a3b82e;background:linear-gradient(180deg,#0f172af5,#020617e6)}.video-card--light{border-color:#788fad42;background:linear-gradient(180deg,#ffffffbd,#e2e8f0eb)}.video-card__media{display:block;width:100%;height:100%}.video-card__overlay{position:absolute;z-index:2}.video-card__overlay--info{display:inline-grid;gap:8px;align-items:center;width:max-content;min-width:0;max-width:calc(100% - 20px);padding:7px 10px;border-radius:999px;border:1px solid rgba(255,255,255,.18);background:#08112061;backdrop-filter:blur(10px);box-shadow:0 10px 22px #0f172a1f}.video-card--dark .video-card__overlay--info{border-color:#94a3b829;background:#0811206b}.video-card--light .video-card__overlay--info{border-color:#fff3;background:#0f172a57;box-shadow:0 10px 22px #0f172a1a}.video-card__overlay--with-controls{grid-template-columns:minmax(0,1fr) auto}.video-card__overlay--compact{grid-template-columns:1fr}.video-card__overlay--controls{display:flex;gap:8px;padding:6px;border-radius:999px;border:1px solid rgba(255,255,255,.12);background:linear-gradient(135deg,#081120b8,#0f172a7a);backdrop-filter:blur(12px);box-shadow:0 12px 28px #0f172a2e}.video-card--light .video-card__overlay--controls{border-color:#0f172a14;background:linear-gradient(135deg,#ffffffd6,#f1f5f9c7);box-shadow:0 12px 28px #94a3b838}.video-card__identity{min-width:0;display:flex;align-items:center;gap:8px}.video-card__status-dot{width:8px;height:8px;flex:0 0 auto;border-radius:50%;background:#22c55e;box-shadow:0 0 0 4px #22c55e29}.video-card__status-dot--muted{background:#ef4444;box-shadow:0 0 0 4px #ef444429}.video-card__name{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-family:var(--ms-modern-font-family, \"Segoe UI\", \"Aptos\", \"Trebuchet MS\", sans-serif);font-size:.85rem;font-weight:800;text-shadow:0 1px 2px rgba(0,0,0,.35)}.video-card__waveform{display:flex;align-items:center;gap:3px;min-width:42px}.video-card__bar{width:4px;min-height:4px;border-radius:999px;opacity:.92;transition:height .14s ease}.video-card__controls-row{display:flex;gap:8px}.video-card__control-button{width:38px;height:38px;display:inline-flex;align-items:center;justify-content:center;border:1px solid rgba(255,255,255,.08);border-radius:50%;background:#08112061;backdrop-filter:blur(10px);box-shadow:0 8px 18px #0f172a24;cursor:pointer;transition:transform .14s ease,box-shadow .14s ease,background-color .14s ease}.video-card__control-button:hover,.video-card__control-button:focus-visible{transform:translateY(-1px);box-shadow:0 12px 22px #0f172a2e}.video-card--light .video-card__control-button{border-color:#94a3b82e;background:#ffffffe6;box-shadow:0 8px 18px #94a3b82e}\n"] }]
+            args: [{ selector: 'app-video-card', imports: [CommonModule, FontAwesomeModule, CardVideoDisplay, SubtitleOverlayComponent], template: "<div\r\n  class=\"video-card\"\r\n  [ngStyle]=\"customStyle\"\r\n  [style.background]=\"backgroundColor || null\"\r\n  [class.video-card--dark]=\"isDarkModeEnabled\"\r\n  [class.video-card--light]=\"!isDarkModeEnabled\"\r\n>\r\n  <app-card-video-display\r\n    class=\"video-card__media\"\r\n    [remoteProducerId]=\"remoteProducerId\"\r\n    [eventType]=\"eventType\"\r\n    [forceFullDisplay]=\"forceFullDisplay\"\r\n    [videoStream]=\"videoStream\"\r\n    [backgroundColor]=\"backgroundColor\"\r\n    [doMirror]=\"doMirror\"\r\n  ></app-card-video-display>\r\n\r\n  <div\r\n    *ngIf=\"showInfo\"\r\n    class=\"video-card__overlay video-card__overlay--info\"\r\n    [ngStyle]=\"getOverlayPosition(infoPosition)\"\r\n    [ngClass]=\"showControls ? 'video-card__overlay--with-controls' : 'video-card__overlay--compact'\"\r\n  >\r\n    <div class=\"video-card__identity\">\r\n      <span\r\n        class=\"video-card__status-dot\"\r\n        [class.video-card__status-dot--muted]=\"participant?.muted\"\r\n      ></span>\r\n      <span class=\"video-card__name\" [style.color]=\"textColor\">{{ participant?.displayName || participant?.name || name }}</span>\r\n    </div>\r\n    <div *ngIf=\"showWaveform\" class=\"video-card__waveform\">\r\n      <div\r\n        *ngFor=\"let animation of waveformAnimations\"\r\n        class=\"video-card__bar\"\r\n        [style.height.px]=\"animation\"\r\n        [style.backgroundColor]=\"barColor\"\r\n      ></div>\r\n    </div>\r\n  </div>\r\n\r\n  <div\r\n    *ngIf=\"showControls\"\r\n    class=\"video-card__overlay video-card__overlay--controls\"\r\n    [ngStyle]=\"getOverlayPosition(controlsPosition)\"\r\n  >\r\n    <ng-container *ngIf=\"!videoControlsComponent\">\r\n      <div class=\"video-card__controls-row\">\r\n        <button type=\"button\" class=\"video-card__control-button\" (click)=\"toggleAudio()\">\r\n          <fa-icon\r\n            [icon]=\"participant.muted ? faMicrophoneSlash : faMicrophone\"\r\n            [style.color]=\"participant.muted ? 'red' : 'green'\"\r\n          ></fa-icon>\r\n        </button>\r\n        <button type=\"button\" class=\"video-card__control-button\" (click)=\"toggleVideo()\">\r\n          <fa-icon\r\n            [icon]=\"participant['videoOn'] ? faVideo : faVideoSlash\"\r\n            [style.color]=\"participant['videoOn'] ? 'green' : 'red'\"\r\n          ></fa-icon>\r\n        </button>\r\n      </div>\r\n    </ng-container>\r\n    <ng-container *ngIf=\"videoControlsComponent\">\r\n      <ng-container *ngIf=\"isCustomComponent(videoControlsComponent)\">\r\n        <ng-container\r\n          *ngComponentOutlet=\"\r\n            videoControlsComponent.component;\r\n            injector: videoControlsComponent.injector\r\n          \"\r\n        ></ng-container>\r\n      </ng-container>\r\n      <ng-container *ngIf=\"!isCustomComponent(videoControlsComponent)\">\r\n        <div [innerHTML]=\"videoControlsComponent.outerHTML\"></div>\r\n      </ng-container>\r\n    </ng-container>\r\n  </div>\r\n\r\n  <app-subtitle-overlay [subtitle]=\"liveSubtitleText\"></app-subtitle-overlay>\r\n</div>\r\n", styles: [":host{display:block;width:100%;height:100%}.video-card{width:100%;height:100%;margin:0;padding:0;position:relative;overflow:hidden;border-radius:24px;border:1px solid rgba(120,143,173,.26);background:linear-gradient(180deg,#ffffff14,#0811202e);box-shadow:0 24px 48px #0f172a29;isolation:isolate}.video-card--dark{border-color:#94a3b82e;background:linear-gradient(180deg,#0f172af5,#020617e6)}.video-card--light{border-color:#788fad42;background:linear-gradient(180deg,#ffffffbd,#e2e8f0eb)}.video-card__media{display:block;width:100%;height:100%}.video-card__overlay{position:absolute;z-index:2}.video-card__overlay--info{display:inline-grid;gap:8px;align-items:center;width:max-content;min-width:0;max-width:calc(100% - 20px);padding:7px 10px;border-radius:999px;border:1px solid rgba(255,255,255,.18);background:#08112061;backdrop-filter:blur(10px);box-shadow:0 10px 22px #0f172a1f}.video-card--dark .video-card__overlay--info{border-color:#94a3b829;background:#0811206b}.video-card--light .video-card__overlay--info{border-color:#fff3;background:#0f172a57;box-shadow:0 10px 22px #0f172a1a}.video-card__overlay--with-controls{grid-template-columns:minmax(0,1fr) auto}.video-card__overlay--compact{grid-template-columns:1fr}.video-card__overlay--controls{display:flex;gap:8px;padding:6px;border-radius:999px;border:1px solid rgba(255,255,255,.12);background:linear-gradient(135deg,#081120b8,#0f172a7a);backdrop-filter:blur(12px);box-shadow:0 12px 28px #0f172a2e}.video-card--light .video-card__overlay--controls{border-color:#0f172a14;background:linear-gradient(135deg,#ffffffd6,#f1f5f9c7);box-shadow:0 12px 28px #94a3b838}.video-card__identity{min-width:0;display:flex;align-items:center;gap:8px}.video-card__status-dot{width:8px;height:8px;flex:0 0 auto;border-radius:50%;background:#22c55e;box-shadow:0 0 0 4px #22c55e29}.video-card__status-dot--muted{background:#ef4444;box-shadow:0 0 0 4px #ef444429}.video-card__name{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-family:var(--ms-modern-font-family, \"Segoe UI\", \"Aptos\", \"Trebuchet MS\", sans-serif);font-size:.85rem;font-weight:800;text-shadow:0 1px 2px rgba(0,0,0,.35)}.video-card__waveform{display:flex;align-items:center;gap:3px;min-width:42px}.video-card__bar{width:4px;min-height:4px;border-radius:999px;opacity:.92;transition:height .14s ease}.video-card__controls-row{display:flex;gap:8px}.video-card__control-button{width:38px;height:38px;display:inline-flex;align-items:center;justify-content:center;border:1px solid rgba(255,255,255,.08);border-radius:50%;background:#08112061;backdrop-filter:blur(10px);box-shadow:0 8px 18px #0f172a24;cursor:pointer;transition:transform .14s ease,box-shadow .14s ease,background-color .14s ease}.video-card__control-button:hover,.video-card__control-button:focus-visible{transform:translateY(-1px);box-shadow:0 12px 22px #0f172a2e}.video-card--light .video-card__control-button{border-color:#94a3b82e;background:#ffffffe6;box-shadow:0 8px 18px #94a3b82e}\n"] }]
         }], ctorParameters: () => [{ type: ControlMedia }, { type: LiveSubtitleService }, { type: undefined, decorators: [{
                     type: Optional
                 }, {
@@ -1596,11 +1603,11 @@ class AudioCard {
         return typeof comp === 'function';
     }
     static ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "19.2.20", ngImport: i0, type: AudioCard, deps: [{ token: ControlMedia }, { token: LiveSubtitleService }, { token: 'controlUserMedia', optional: true }, { token: 'customStyle', optional: true }, { token: 'name', optional: true }, { token: 'barColor', optional: true }, { token: 'textColor', optional: true }, { token: 'imageSource', optional: true }, { token: 'roundedImage', optional: true }, { token: 'imageStyle', optional: true }, { token: 'showControls', optional: true }, { token: 'showInfo', optional: true }, { token: 'videoInfoComponent', optional: true }, { token: 'videoControlsComponent', optional: true }, { token: 'controlsPosition', optional: true }, { token: 'infoPosition', optional: true }, { token: 'participant', optional: true }, { token: 'backgroundColor', optional: true }, { token: 'audioDecibels', optional: true }, { token: 'parameters', optional: true }], target: i0.ɵɵFactoryTarget.Component });
-    static ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "14.0.0", version: "19.2.20", type: AudioCard, isStandalone: true, selector: "app-audio-card", inputs: { controlUserMedia: "controlUserMedia", customStyle: "customStyle", name: "name", barColor: "barColor", textColor: "textColor", imageSource: "imageSource", roundedImage: "roundedImage", imageStyle: "imageStyle", showControls: "showControls", showInfo: "showInfo", videoInfoComponent: "videoInfoComponent", videoControlsComponent: "videoControlsComponent", controlsPosition: "controlsPosition", infoPosition: "infoPosition", participant: "participant", backgroundColor: "backgroundColor", audioDecibels: "audioDecibels", parameters: "parameters" }, usesOnChanges: true, ngImport: i0, template: "<div\r\n  class=\"card\"\r\n  [ngStyle]=\"customStyle\"\r\n  [style.background]=\"backgroundColor && backgroundColor !== 'transparent' ? backgroundColor : null\"\r\n  [class.card--dark]=\"isDarkModeEnabled\"\r\n  [class.card--light]=\"!isDarkModeEnabled\"\r\n  [class.card--speaking]=\"isSpeaking\"\r\n>\r\n  <div class=\"card__body\">\r\n    <div class=\"card__avatar-shell\">\r\n      <div *ngIf=\"showWaveform\" class=\"card__waveform-ring\" aria-hidden=\"true\">\r\n        <div\r\n          *ngFor=\"let ringIndex of ringBarIndices\"\r\n          class=\"card__waveform-ring-bar\"\r\n          [style.height.px]=\"getWaveformRingHeight(ringIndex)\"\r\n          [style.transform]=\"'rotate(' + (ringIndex * 40) + 'deg) translateY(-90px)'\"\r\n          [style.backgroundColor]=\"barColor\"\r\n        ></div>\r\n      </div>\r\n\r\n      <ng-container *ngIf=\"hasRenderableImage; else noImage\">\r\n        <div class=\"card__avatar-frame\">\r\n          <img\r\n            [src]=\"imageSource\"\r\n            [ngStyle]=\"combineStyles(imageStyle, { 'border-radius': roundedImage ? '50%' : '22px' })\"\r\n            class=\"card__avatar-image\"\r\n            (error)=\"handleImageError()\"\r\n          />\r\n          <span class=\"card__avatar-gloss\" aria-hidden=\"true\"></span>\r\n        </div>\r\n      </ng-container>\r\n      <ng-template #noImage>\r\n        <div class=\"card__avatar-frame\">\r\n          <app-modern-mini-card\r\n            class=\"card__mini-card\"\r\n            [initials]=\"name\"\r\n            [fontSize]=\"24\"\r\n          ></app-modern-mini-card>\r\n        </div>\r\n      </ng-template>\r\n    </div>\r\n  </div>\r\n\r\n  <span class=\"card__glass-overlay\" aria-hidden=\"true\"></span>\r\n\r\n  <ng-container *ngIf=\"showInfo\">\r\n    <div\r\n      class=\"card__overlay card__overlay--info\"\r\n      [ngStyle]=\"getOverlayPosition(infoPosition)\"\r\n      [ngClass]=\"showControls ? 'card__overlay--with-controls' : 'card__overlay--compact'\"\r\n    >\r\n      <div class=\"card__identity\">\r\n        <span\r\n          class=\"card__status-dot\"\r\n          [class.card__status-dot--muted]=\"participant?.muted\"\r\n          [class.card__status-dot--speaking]=\"isSpeaking\"\r\n        ></span>\r\n        <p [ngStyle]=\"{ color: textColor }\" class=\"card__name\" [class.card__name--muted]=\"participant?.muted\">\r\n          {{ name }}\r\n        </p>\r\n      </div>\r\n      <div *ngIf=\"showWaveform\" class=\"card__waveform\">\r\n        <div\r\n          *ngFor=\"let animation of waveformAnimations\"\r\n          class=\"card__bar\"\r\n          [style.height.px]=\"animation\"\r\n          [style.backgroundColor]=\"barColor\"\r\n        ></div>\r\n      </div>\r\n    </div>\r\n  </ng-container>\r\n\r\n  <ng-container *ngIf=\"renderControls()\">\r\n    <div\r\n      class=\"card__overlay card__overlay--controls\"\r\n      [ngStyle]=\"getOverlayPosition(controlsPosition)\"\r\n      role=\"group\"\r\n      aria-label=\"Participant controls\"\r\n    >\r\n      <ng-container *ngIf=\"!videoControlsComponent\">\r\n        <button\r\n          type=\"button\"\r\n          class=\"card__control-button\"\r\n          (click)=\"toggleAudio()\"\r\n          [attr.aria-label]=\"participant?.muted ? 'Participant muted' : 'Mute participant'\"\r\n          [title]=\"participant?.muted ? 'Participant is muted' : 'Mute participant'\"\r\n        >\r\n          <fa-icon\r\n            [icon]=\"participant?.muted ? faMicrophoneSlash : faMicrophone\"\r\n            [style.color]=\"participant?.muted ? 'red' : 'green'\"\r\n          ></fa-icon>\r\n        </button>\r\n        <button\r\n          type=\"button\"\r\n          class=\"card__control-button\"\r\n          (click)=\"toggleVideo()\"\r\n          [attr.aria-label]=\"participant?.['videoOn'] ? 'Turn off camera' : 'Camera is off'\"\r\n          [title]=\"participant?.['videoOn'] ? 'Turn off camera' : 'Camera is off'\"\r\n        >\r\n          <fa-icon\r\n            [icon]=\"participant?.['videoOn'] ? faVideo : faVideoSlash\"\r\n            [style.color]=\"participant?.['videoOn'] ? 'green' : 'red'\"\r\n          ></fa-icon>\r\n        </button>\r\n      </ng-container>\r\n      <ng-container *ngIf=\"videoControlsComponent\">\r\n        <ng-container *ngIf=\"isCustomComponent(videoControlsComponent)\">\r\n          <ng-container\r\n            *ngComponentOutlet=\"\r\n              videoControlsComponent.component;\r\n              injector: videoControlsComponent.injector\r\n            \"\r\n          ></ng-container>\r\n        </ng-container>\r\n        <ng-container *ngIf=\"!isCustomComponent(videoControlsComponent)\">\r\n          <div [innerHTML]=\"videoControlsComponent.outerHTML\"></div>\r\n        </ng-container>\r\n      </ng-container>\r\n    </div>\r\n  </ng-container>\r\n\r\n  <app-subtitle-overlay [subtitle]=\"liveSubtitleText\"></app-subtitle-overlay>\r\n</div>\r\n", styles: [":host{display:block;width:100%;height:100%}.card{width:100%;height:100%;margin:0;padding:0;position:relative;overflow:hidden;border-radius:24px;border:1px solid rgba(120,143,173,.26);background:linear-gradient(180deg,#ffffff14,#0811202e);box-shadow:0 24px 48px #0f172a29;isolation:isolate;transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}.card--dark{border-color:#94a3b82e;background:linear-gradient(180deg,#0f172af5,#020617e6)}.card--light{border-color:#788fad42;background:linear-gradient(180deg,#ffffffbd,#e2e8f0eb)}.card--speaking{box-shadow:0 0 0 2.5px #22c55eb8,0 24px 48px #0f172a29}.card:hover,.card:focus-within{transform:scale(1.02)}.card__body{position:relative;display:flex;justify-content:center;align-items:center;width:100%;height:100%;padding:24px;z-index:1}.card__avatar-shell{position:relative;width:min(190px,72%);height:min(190px,72%);display:flex;align-items:center;justify-content:center}.card__waveform-ring{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}.card__waveform-ring-bar{position:absolute;width:4px;min-height:8px;border-radius:999px;opacity:.96;transition:height .12s linear;transform-origin:center}.card__avatar-frame{position:relative;width:min(150px,79%);height:min(150px,79%);display:flex;align-items:center;justify-content:center;border-radius:50%;overflow:hidden;padding:3px;background:linear-gradient(135deg,#ffffff2e,#94a3b814);box-shadow:0 4px 16px #0000002e,0 2px 6px #0000001a}.card__mini-card{display:block;width:100%;height:100%;border-radius:50%;overflow:hidden}.card__avatar-image{width:100%;height:100%;object-fit:cover;border-radius:50%}.card__avatar-gloss{position:absolute;inset:0;background:linear-gradient(135deg,rgba(255,255,255,.16) 0%,transparent 55%);pointer-events:none}.card__glass-overlay{position:absolute;inset:0;z-index:1;background:linear-gradient(135deg,rgba(255,255,255,.12) 0%,transparent 52%);pointer-events:none}.card__overlay{position:absolute;z-index:2}.card__overlay--info{display:flex;gap:10px;align-items:center;max-width:calc(100% - 20px);min-width:168px;padding:10px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.12);background:linear-gradient(135deg,#081120b8,#0f172a75);backdrop-filter:blur(12px);box-shadow:0 12px 28px #0f172a2e}.card__overlay--with-controls{gap:8px}.card__overlay--compact{gap:6px}.card__overlay--controls{display:flex;align-items:center;gap:6px;padding:6px;border-radius:999px;border:1px solid rgba(255,255,255,.12);background:linear-gradient(135deg,#081120b8,#0f172a75);backdrop-filter:blur(12px);box-shadow:0 12px 28px #0f172a2e;opacity:0;transition:opacity .14s ease}.card--light .card__overlay--info,.card--light .card__overlay--controls{border-color:#0f172a14;background:linear-gradient(135deg,#ffffffd6,#f1f5f9c7);box-shadow:0 12px 28px #94a3b833}.card:hover .card__overlay--controls,.card:focus-within .card__overlay--controls{opacity:1}@media(hover:none){.card__overlay--controls{opacity:1}}.card__identity{min-width:0;display:flex;align-items:center;gap:8px}.card__status-dot{width:6px;height:6px;flex:0 0 auto;border-radius:50%;background:#ffffffc7}.card__status-dot--muted{background:#ef4444;box-shadow:0 0 0 4px #ef444429}.card__status-dot--speaking{background:#22c55e;box-shadow:0 0 0 4px #22c55e29;animation:card-speaking-pulse 1.3s ease-in-out infinite}.card__name{min-width:0;margin:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-family:var(--ms-modern-font-family, \"Segoe UI\", \"Aptos\", \"Trebuchet MS\", sans-serif);font-size:.82rem;font-weight:700;text-shadow:0 1px 4px rgba(0,0,0,.7)}.card__name--muted{opacity:.78}.card__waveform{display:flex;align-items:center;gap:1px;height:14px}.card__bar{width:3px;min-height:3px;border-radius:2px;opacity:.95;transition:height .12s cubic-bezier(.34,1.56,.64,1)}.card__control-button{width:28px;height:28px;display:inline-flex;align-items:center;justify-content:center;border:1px solid rgba(255,255,255,.08);border-radius:999px;background:#00000057;backdrop-filter:blur(6px);box-shadow:0 8px 16px #0f172a2e;cursor:pointer;transition:transform .14s ease,box-shadow .14s ease,background-color .14s ease}.card__control-button:hover,.card__control-button:focus-visible{transform:translateY(-1px)}.card__control-button:focus-visible{outline:2px solid rgba(56,189,248,.65);outline-offset:2px}.card--light .card__control-button{background:#ffffffeb;border-color:#94a3b852;box-shadow:0 8px 16px #94a3b833}@keyframes card-speaking-pulse{0%,to{opacity:1}50%{opacity:.72}}\n"], dependencies: [{ kind: "ngmodule", type: CommonModule }, { kind: "directive", type: i1.NgClass, selector: "[ngClass]", inputs: ["class", "ngClass"] }, { kind: "directive", type: i1.NgComponentOutlet, selector: "[ngComponentOutlet]", inputs: ["ngComponentOutlet", "ngComponentOutletInputs", "ngComponentOutletInjector", "ngComponentOutletContent", "ngComponentOutletNgModule", "ngComponentOutletNgModuleFactory"], exportAs: ["ngComponentOutlet"] }, { kind: "directive", type: i1.NgForOf, selector: "[ngFor][ngForOf]", inputs: ["ngForOf", "ngForTrackBy", "ngForTemplate"] }, { kind: "directive", type: i1.NgIf, selector: "[ngIf]", inputs: ["ngIf", "ngIfThen", "ngIfElse"] }, { kind: "directive", type: i1.NgStyle, selector: "[ngStyle]", inputs: ["ngStyle"] }, { kind: "ngmodule", type: FontAwesomeModule }, { kind: "component", type: i2.FaIconComponent, selector: "fa-icon", inputs: ["icon", "title", "animation", "mask", "flip", "size", "pull", "border", "inverse", "symbol", "rotate", "fixedWidth", "transform", "a11yRole"] }, { kind: "component", type: ModernMiniCardComponent, selector: "app-modern-mini-card", inputs: ["initials", "fontSize", "customStyle", "imageSource", "roundedImage", "imageStyle"] }, { kind: "component", type: SubtitleOverlayComponent, selector: "app-subtitle-overlay", inputs: ["subtitle"] }] });
+    static ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "14.0.0", version: "19.2.20", type: AudioCard, isStandalone: true, selector: "app-audio-card", inputs: { controlUserMedia: "controlUserMedia", customStyle: "customStyle", name: "name", barColor: "barColor", textColor: "textColor", imageSource: "imageSource", roundedImage: "roundedImage", imageStyle: "imageStyle", showControls: "showControls", showInfo: "showInfo", videoInfoComponent: "videoInfoComponent", videoControlsComponent: "videoControlsComponent", controlsPosition: "controlsPosition", infoPosition: "infoPosition", participant: "participant", backgroundColor: "backgroundColor", audioDecibels: "audioDecibels", parameters: "parameters" }, usesOnChanges: true, ngImport: i0, template: "<div\r\n  class=\"card\"\r\n  [ngStyle]=\"customStyle\"\r\n  [style.background]=\"backgroundColor && backgroundColor !== 'transparent' ? backgroundColor : null\"\r\n  [class.card--dark]=\"isDarkModeEnabled\"\r\n  [class.card--light]=\"!isDarkModeEnabled\"\r\n  [class.card--speaking]=\"isSpeaking\"\r\n>\r\n  <div class=\"card__body\">\r\n    <div class=\"card__avatar-shell\">\r\n      <div *ngIf=\"showWaveform\" class=\"card__waveform-ring\" aria-hidden=\"true\">\r\n        <div\r\n          *ngFor=\"let ringIndex of ringBarIndices\"\r\n          class=\"card__waveform-ring-bar\"\r\n          [style.height.px]=\"getWaveformRingHeight(ringIndex)\"\r\n          [style.transform]=\"'rotate(' + (ringIndex * 40) + 'deg) translateY(-90px)'\"\r\n          [style.backgroundColor]=\"barColor\"\r\n        ></div>\r\n      </div>\r\n\r\n      <ng-container *ngIf=\"hasRenderableImage; else noImage\">\r\n        <div class=\"card__avatar-frame\">\r\n          <img\r\n            [src]=\"imageSource\"\r\n            [ngStyle]=\"combineStyles(imageStyle, { 'border-radius': roundedImage ? '50%' : '22px' })\"\r\n            class=\"card__avatar-image\"\r\n            (error)=\"handleImageError()\"\r\n          />\r\n          <span class=\"card__avatar-gloss\" aria-hidden=\"true\"></span>\r\n        </div>\r\n      </ng-container>\r\n      <ng-template #noImage>\r\n        <div class=\"card__avatar-frame\">\r\n          <app-modern-mini-card\r\n            class=\"card__mini-card\"\r\n            [initials]=\"name\"\r\n            [fontSize]=\"24\"\r\n          ></app-modern-mini-card>\r\n        </div>\r\n      </ng-template>\r\n    </div>\r\n  </div>\r\n\r\n  <span class=\"card__glass-overlay\" aria-hidden=\"true\"></span>\r\n\r\n  <ng-container *ngIf=\"showInfo\">\r\n    <div\r\n      class=\"card__overlay card__overlay--info\"\r\n      [ngStyle]=\"getOverlayPosition(infoPosition)\"\r\n      [ngClass]=\"showControls ? 'card__overlay--with-controls' : 'card__overlay--compact'\"\r\n    >\r\n      <div class=\"card__identity\">\r\n        <span\r\n          class=\"card__status-dot\"\r\n          [class.card__status-dot--muted]=\"participant?.muted\"\r\n          [class.card__status-dot--speaking]=\"isSpeaking\"\r\n        ></span>\r\n        <p [ngStyle]=\"{ color: textColor }\" class=\"card__name\" [class.card__name--muted]=\"participant?.muted\">\r\n          {{ participant?.displayName || name }}\r\n        </p>\r\n      </div>\r\n      <div *ngIf=\"showWaveform\" class=\"card__waveform\">\r\n        <div\r\n          *ngFor=\"let animation of waveformAnimations\"\r\n          class=\"card__bar\"\r\n          [style.height.px]=\"animation\"\r\n          [style.backgroundColor]=\"barColor\"\r\n        ></div>\r\n      </div>\r\n    </div>\r\n  </ng-container>\r\n\r\n  <ng-container *ngIf=\"renderControls()\">\r\n    <div\r\n      class=\"card__overlay card__overlay--controls\"\r\n      [ngStyle]=\"getOverlayPosition(controlsPosition)\"\r\n      role=\"group\"\r\n      aria-label=\"Participant controls\"\r\n    >\r\n      <ng-container *ngIf=\"!videoControlsComponent\">\r\n        <button\r\n          type=\"button\"\r\n          class=\"card__control-button\"\r\n          (click)=\"toggleAudio()\"\r\n          [attr.aria-label]=\"participant?.muted ? 'Participant muted' : 'Mute participant'\"\r\n          [title]=\"participant?.muted ? 'Participant is muted' : 'Mute participant'\"\r\n        >\r\n          <fa-icon\r\n            [icon]=\"participant?.muted ? faMicrophoneSlash : faMicrophone\"\r\n            [style.color]=\"participant?.muted ? 'red' : 'green'\"\r\n          ></fa-icon>\r\n        </button>\r\n        <button\r\n          type=\"button\"\r\n          class=\"card__control-button\"\r\n          (click)=\"toggleVideo()\"\r\n          [attr.aria-label]=\"participant?.['videoOn'] ? 'Turn off camera' : 'Camera is off'\"\r\n          [title]=\"participant?.['videoOn'] ? 'Turn off camera' : 'Camera is off'\"\r\n        >\r\n          <fa-icon\r\n            [icon]=\"participant?.['videoOn'] ? faVideo : faVideoSlash\"\r\n            [style.color]=\"participant?.['videoOn'] ? 'green' : 'red'\"\r\n          ></fa-icon>\r\n        </button>\r\n      </ng-container>\r\n      <ng-container *ngIf=\"videoControlsComponent\">\r\n        <ng-container *ngIf=\"isCustomComponent(videoControlsComponent)\">\r\n          <ng-container\r\n            *ngComponentOutlet=\"\r\n              videoControlsComponent.component;\r\n              injector: videoControlsComponent.injector\r\n            \"\r\n          ></ng-container>\r\n        </ng-container>\r\n        <ng-container *ngIf=\"!isCustomComponent(videoControlsComponent)\">\r\n          <div [innerHTML]=\"videoControlsComponent.outerHTML\"></div>\r\n        </ng-container>\r\n      </ng-container>\r\n    </div>\r\n  </ng-container>\r\n\r\n  <app-subtitle-overlay [subtitle]=\"liveSubtitleText\"></app-subtitle-overlay>\r\n</div>\r\n", styles: [":host{display:block;width:100%;height:100%}.card{width:100%;height:100%;margin:0;padding:0;position:relative;overflow:hidden;border-radius:24px;border:1px solid rgba(120,143,173,.26);background:linear-gradient(180deg,#ffffff14,#0811202e);box-shadow:0 24px 48px #0f172a29;isolation:isolate;transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}.card--dark{border-color:#94a3b82e;background:linear-gradient(180deg,#0f172af5,#020617e6)}.card--light{border-color:#788fad42;background:linear-gradient(180deg,#ffffffbd,#e2e8f0eb)}.card--speaking{box-shadow:0 0 0 2.5px #22c55eb8,0 24px 48px #0f172a29}.card:hover,.card:focus-within{transform:scale(1.02)}.card__body{position:relative;display:flex;justify-content:center;align-items:center;width:100%;height:100%;padding:24px;z-index:1}.card__avatar-shell{position:relative;width:min(190px,72%);height:min(190px,72%);display:flex;align-items:center;justify-content:center}.card__waveform-ring{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}.card__waveform-ring-bar{position:absolute;width:4px;min-height:8px;border-radius:999px;opacity:.96;transition:height .12s linear;transform-origin:center}.card__avatar-frame{position:relative;width:min(150px,79%);height:min(150px,79%);display:flex;align-items:center;justify-content:center;border-radius:50%;overflow:hidden;padding:3px;background:linear-gradient(135deg,#ffffff2e,#94a3b814);box-shadow:0 4px 16px #0000002e,0 2px 6px #0000001a}.card__mini-card{display:block;width:100%;height:100%;border-radius:50%;overflow:hidden}.card__avatar-image{width:100%;height:100%;object-fit:cover;border-radius:50%}.card__avatar-gloss{position:absolute;inset:0;background:linear-gradient(135deg,rgba(255,255,255,.16) 0%,transparent 55%);pointer-events:none}.card__glass-overlay{position:absolute;inset:0;z-index:1;background:linear-gradient(135deg,rgba(255,255,255,.12) 0%,transparent 52%);pointer-events:none}.card__overlay{position:absolute;z-index:2}.card__overlay--info{display:flex;gap:10px;align-items:center;max-width:calc(100% - 20px);min-width:168px;padding:10px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.12);background:linear-gradient(135deg,#081120b8,#0f172a75);backdrop-filter:blur(12px);box-shadow:0 12px 28px #0f172a2e}.card__overlay--with-controls{gap:8px}.card__overlay--compact{gap:6px}.card__overlay--controls{display:flex;align-items:center;gap:6px;padding:6px;border-radius:999px;border:1px solid rgba(255,255,255,.12);background:linear-gradient(135deg,#081120b8,#0f172a75);backdrop-filter:blur(12px);box-shadow:0 12px 28px #0f172a2e;opacity:0;transition:opacity .14s ease}.card--light .card__overlay--info,.card--light .card__overlay--controls{border-color:#0f172a14;background:linear-gradient(135deg,#ffffffd6,#f1f5f9c7);box-shadow:0 12px 28px #94a3b833}.card:hover .card__overlay--controls,.card:focus-within .card__overlay--controls{opacity:1}@media(hover:none){.card__overlay--controls{opacity:1}}.card__identity{min-width:0;display:flex;align-items:center;gap:8px}.card__status-dot{width:6px;height:6px;flex:0 0 auto;border-radius:50%;background:#ffffffc7}.card__status-dot--muted{background:#ef4444;box-shadow:0 0 0 4px #ef444429}.card__status-dot--speaking{background:#22c55e;box-shadow:0 0 0 4px #22c55e29;animation:card-speaking-pulse 1.3s ease-in-out infinite}.card__name{min-width:0;margin:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-family:var(--ms-modern-font-family, \"Segoe UI\", \"Aptos\", \"Trebuchet MS\", sans-serif);font-size:.82rem;font-weight:700;text-shadow:0 1px 4px rgba(0,0,0,.7)}.card__name--muted{opacity:.78}.card__waveform{display:flex;align-items:center;gap:1px;height:14px}.card__bar{width:3px;min-height:3px;border-radius:2px;opacity:.95;transition:height .12s cubic-bezier(.34,1.56,.64,1)}.card__control-button{width:28px;height:28px;display:inline-flex;align-items:center;justify-content:center;border:1px solid rgba(255,255,255,.08);border-radius:999px;background:#00000057;backdrop-filter:blur(6px);box-shadow:0 8px 16px #0f172a2e;cursor:pointer;transition:transform .14s ease,box-shadow .14s ease,background-color .14s ease}.card__control-button:hover,.card__control-button:focus-visible{transform:translateY(-1px)}.card__control-button:focus-visible{outline:2px solid rgba(56,189,248,.65);outline-offset:2px}.card--light .card__control-button{background:#ffffffeb;border-color:#94a3b852;box-shadow:0 8px 16px #94a3b833}@keyframes card-speaking-pulse{0%,to{opacity:1}50%{opacity:.72}}\n"], dependencies: [{ kind: "ngmodule", type: CommonModule }, { kind: "directive", type: i1.NgClass, selector: "[ngClass]", inputs: ["class", "ngClass"] }, { kind: "directive", type: i1.NgComponentOutlet, selector: "[ngComponentOutlet]", inputs: ["ngComponentOutlet", "ngComponentOutletInputs", "ngComponentOutletInjector", "ngComponentOutletContent", "ngComponentOutletNgModule", "ngComponentOutletNgModuleFactory"], exportAs: ["ngComponentOutlet"] }, { kind: "directive", type: i1.NgForOf, selector: "[ngFor][ngForOf]", inputs: ["ngForOf", "ngForTrackBy", "ngForTemplate"] }, { kind: "directive", type: i1.NgIf, selector: "[ngIf]", inputs: ["ngIf", "ngIfThen", "ngIfElse"] }, { kind: "directive", type: i1.NgStyle, selector: "[ngStyle]", inputs: ["ngStyle"] }, { kind: "ngmodule", type: FontAwesomeModule }, { kind: "component", type: i2.FaIconComponent, selector: "fa-icon", inputs: ["icon", "title", "animation", "mask", "flip", "size", "pull", "border", "inverse", "symbol", "rotate", "fixedWidth", "transform", "a11yRole"] }, { kind: "component", type: ModernMiniCardComponent, selector: "app-modern-mini-card", inputs: ["initials", "fontSize", "customStyle", "imageSource", "roundedImage", "imageStyle"] }, { kind: "component", type: SubtitleOverlayComponent, selector: "app-subtitle-overlay", inputs: ["subtitle"] }] });
 }
 i0.ɵɵngDeclareClassMetadata({ minVersion: "12.0.0", version: "19.2.20", ngImport: i0, type: AudioCard, decorators: [{
             type: Component,
-            args: [{ selector: 'app-audio-card', imports: [CommonModule, FontAwesomeModule, ModernMiniCardComponent, SubtitleOverlayComponent], template: "<div\r\n  class=\"card\"\r\n  [ngStyle]=\"customStyle\"\r\n  [style.background]=\"backgroundColor && backgroundColor !== 'transparent' ? backgroundColor : null\"\r\n  [class.card--dark]=\"isDarkModeEnabled\"\r\n  [class.card--light]=\"!isDarkModeEnabled\"\r\n  [class.card--speaking]=\"isSpeaking\"\r\n>\r\n  <div class=\"card__body\">\r\n    <div class=\"card__avatar-shell\">\r\n      <div *ngIf=\"showWaveform\" class=\"card__waveform-ring\" aria-hidden=\"true\">\r\n        <div\r\n          *ngFor=\"let ringIndex of ringBarIndices\"\r\n          class=\"card__waveform-ring-bar\"\r\n          [style.height.px]=\"getWaveformRingHeight(ringIndex)\"\r\n          [style.transform]=\"'rotate(' + (ringIndex * 40) + 'deg) translateY(-90px)'\"\r\n          [style.backgroundColor]=\"barColor\"\r\n        ></div>\r\n      </div>\r\n\r\n      <ng-container *ngIf=\"hasRenderableImage; else noImage\">\r\n        <div class=\"card__avatar-frame\">\r\n          <img\r\n            [src]=\"imageSource\"\r\n            [ngStyle]=\"combineStyles(imageStyle, { 'border-radius': roundedImage ? '50%' : '22px' })\"\r\n            class=\"card__avatar-image\"\r\n            (error)=\"handleImageError()\"\r\n          />\r\n          <span class=\"card__avatar-gloss\" aria-hidden=\"true\"></span>\r\n        </div>\r\n      </ng-container>\r\n      <ng-template #noImage>\r\n        <div class=\"card__avatar-frame\">\r\n          <app-modern-mini-card\r\n            class=\"card__mini-card\"\r\n            [initials]=\"name\"\r\n            [fontSize]=\"24\"\r\n          ></app-modern-mini-card>\r\n        </div>\r\n      </ng-template>\r\n    </div>\r\n  </div>\r\n\r\n  <span class=\"card__glass-overlay\" aria-hidden=\"true\"></span>\r\n\r\n  <ng-container *ngIf=\"showInfo\">\r\n    <div\r\n      class=\"card__overlay card__overlay--info\"\r\n      [ngStyle]=\"getOverlayPosition(infoPosition)\"\r\n      [ngClass]=\"showControls ? 'card__overlay--with-controls' : 'card__overlay--compact'\"\r\n    >\r\n      <div class=\"card__identity\">\r\n        <span\r\n          class=\"card__status-dot\"\r\n          [class.card__status-dot--muted]=\"participant?.muted\"\r\n          [class.card__status-dot--speaking]=\"isSpeaking\"\r\n        ></span>\r\n        <p [ngStyle]=\"{ color: textColor }\" class=\"card__name\" [class.card__name--muted]=\"participant?.muted\">\r\n          {{ name }}\r\n        </p>\r\n      </div>\r\n      <div *ngIf=\"showWaveform\" class=\"card__waveform\">\r\n        <div\r\n          *ngFor=\"let animation of waveformAnimations\"\r\n          class=\"card__bar\"\r\n          [style.height.px]=\"animation\"\r\n          [style.backgroundColor]=\"barColor\"\r\n        ></div>\r\n      </div>\r\n    </div>\r\n  </ng-container>\r\n\r\n  <ng-container *ngIf=\"renderControls()\">\r\n    <div\r\n      class=\"card__overlay card__overlay--controls\"\r\n      [ngStyle]=\"getOverlayPosition(controlsPosition)\"\r\n      role=\"group\"\r\n      aria-label=\"Participant controls\"\r\n    >\r\n      <ng-container *ngIf=\"!videoControlsComponent\">\r\n        <button\r\n          type=\"button\"\r\n          class=\"card__control-button\"\r\n          (click)=\"toggleAudio()\"\r\n          [attr.aria-label]=\"participant?.muted ? 'Participant muted' : 'Mute participant'\"\r\n          [title]=\"participant?.muted ? 'Participant is muted' : 'Mute participant'\"\r\n        >\r\n          <fa-icon\r\n            [icon]=\"participant?.muted ? faMicrophoneSlash : faMicrophone\"\r\n            [style.color]=\"participant?.muted ? 'red' : 'green'\"\r\n          ></fa-icon>\r\n        </button>\r\n        <button\r\n          type=\"button\"\r\n          class=\"card__control-button\"\r\n          (click)=\"toggleVideo()\"\r\n          [attr.aria-label]=\"participant?.['videoOn'] ? 'Turn off camera' : 'Camera is off'\"\r\n          [title]=\"participant?.['videoOn'] ? 'Turn off camera' : 'Camera is off'\"\r\n        >\r\n          <fa-icon\r\n            [icon]=\"participant?.['videoOn'] ? faVideo : faVideoSlash\"\r\n            [style.color]=\"participant?.['videoOn'] ? 'green' : 'red'\"\r\n          ></fa-icon>\r\n        </button>\r\n      </ng-container>\r\n      <ng-container *ngIf=\"videoControlsComponent\">\r\n        <ng-container *ngIf=\"isCustomComponent(videoControlsComponent)\">\r\n          <ng-container\r\n            *ngComponentOutlet=\"\r\n              videoControlsComponent.component;\r\n              injector: videoControlsComponent.injector\r\n            \"\r\n          ></ng-container>\r\n        </ng-container>\r\n        <ng-container *ngIf=\"!isCustomComponent(videoControlsComponent)\">\r\n          <div [innerHTML]=\"videoControlsComponent.outerHTML\"></div>\r\n        </ng-container>\r\n      </ng-container>\r\n    </div>\r\n  </ng-container>\r\n\r\n  <app-subtitle-overlay [subtitle]=\"liveSubtitleText\"></app-subtitle-overlay>\r\n</div>\r\n", styles: [":host{display:block;width:100%;height:100%}.card{width:100%;height:100%;margin:0;padding:0;position:relative;overflow:hidden;border-radius:24px;border:1px solid rgba(120,143,173,.26);background:linear-gradient(180deg,#ffffff14,#0811202e);box-shadow:0 24px 48px #0f172a29;isolation:isolate;transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}.card--dark{border-color:#94a3b82e;background:linear-gradient(180deg,#0f172af5,#020617e6)}.card--light{border-color:#788fad42;background:linear-gradient(180deg,#ffffffbd,#e2e8f0eb)}.card--speaking{box-shadow:0 0 0 2.5px #22c55eb8,0 24px 48px #0f172a29}.card:hover,.card:focus-within{transform:scale(1.02)}.card__body{position:relative;display:flex;justify-content:center;align-items:center;width:100%;height:100%;padding:24px;z-index:1}.card__avatar-shell{position:relative;width:min(190px,72%);height:min(190px,72%);display:flex;align-items:center;justify-content:center}.card__waveform-ring{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}.card__waveform-ring-bar{position:absolute;width:4px;min-height:8px;border-radius:999px;opacity:.96;transition:height .12s linear;transform-origin:center}.card__avatar-frame{position:relative;width:min(150px,79%);height:min(150px,79%);display:flex;align-items:center;justify-content:center;border-radius:50%;overflow:hidden;padding:3px;background:linear-gradient(135deg,#ffffff2e,#94a3b814);box-shadow:0 4px 16px #0000002e,0 2px 6px #0000001a}.card__mini-card{display:block;width:100%;height:100%;border-radius:50%;overflow:hidden}.card__avatar-image{width:100%;height:100%;object-fit:cover;border-radius:50%}.card__avatar-gloss{position:absolute;inset:0;background:linear-gradient(135deg,rgba(255,255,255,.16) 0%,transparent 55%);pointer-events:none}.card__glass-overlay{position:absolute;inset:0;z-index:1;background:linear-gradient(135deg,rgba(255,255,255,.12) 0%,transparent 52%);pointer-events:none}.card__overlay{position:absolute;z-index:2}.card__overlay--info{display:flex;gap:10px;align-items:center;max-width:calc(100% - 20px);min-width:168px;padding:10px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.12);background:linear-gradient(135deg,#081120b8,#0f172a75);backdrop-filter:blur(12px);box-shadow:0 12px 28px #0f172a2e}.card__overlay--with-controls{gap:8px}.card__overlay--compact{gap:6px}.card__overlay--controls{display:flex;align-items:center;gap:6px;padding:6px;border-radius:999px;border:1px solid rgba(255,255,255,.12);background:linear-gradient(135deg,#081120b8,#0f172a75);backdrop-filter:blur(12px);box-shadow:0 12px 28px #0f172a2e;opacity:0;transition:opacity .14s ease}.card--light .card__overlay--info,.card--light .card__overlay--controls{border-color:#0f172a14;background:linear-gradient(135deg,#ffffffd6,#f1f5f9c7);box-shadow:0 12px 28px #94a3b833}.card:hover .card__overlay--controls,.card:focus-within .card__overlay--controls{opacity:1}@media(hover:none){.card__overlay--controls{opacity:1}}.card__identity{min-width:0;display:flex;align-items:center;gap:8px}.card__status-dot{width:6px;height:6px;flex:0 0 auto;border-radius:50%;background:#ffffffc7}.card__status-dot--muted{background:#ef4444;box-shadow:0 0 0 4px #ef444429}.card__status-dot--speaking{background:#22c55e;box-shadow:0 0 0 4px #22c55e29;animation:card-speaking-pulse 1.3s ease-in-out infinite}.card__name{min-width:0;margin:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-family:var(--ms-modern-font-family, \"Segoe UI\", \"Aptos\", \"Trebuchet MS\", sans-serif);font-size:.82rem;font-weight:700;text-shadow:0 1px 4px rgba(0,0,0,.7)}.card__name--muted{opacity:.78}.card__waveform{display:flex;align-items:center;gap:1px;height:14px}.card__bar{width:3px;min-height:3px;border-radius:2px;opacity:.95;transition:height .12s cubic-bezier(.34,1.56,.64,1)}.card__control-button{width:28px;height:28px;display:inline-flex;align-items:center;justify-content:center;border:1px solid rgba(255,255,255,.08);border-radius:999px;background:#00000057;backdrop-filter:blur(6px);box-shadow:0 8px 16px #0f172a2e;cursor:pointer;transition:transform .14s ease,box-shadow .14s ease,background-color .14s ease}.card__control-button:hover,.card__control-button:focus-visible{transform:translateY(-1px)}.card__control-button:focus-visible{outline:2px solid rgba(56,189,248,.65);outline-offset:2px}.card--light .card__control-button{background:#ffffffeb;border-color:#94a3b852;box-shadow:0 8px 16px #94a3b833}@keyframes card-speaking-pulse{0%,to{opacity:1}50%{opacity:.72}}\n"] }]
+            args: [{ selector: 'app-audio-card', imports: [CommonModule, FontAwesomeModule, ModernMiniCardComponent, SubtitleOverlayComponent], template: "<div\r\n  class=\"card\"\r\n  [ngStyle]=\"customStyle\"\r\n  [style.background]=\"backgroundColor && backgroundColor !== 'transparent' ? backgroundColor : null\"\r\n  [class.card--dark]=\"isDarkModeEnabled\"\r\n  [class.card--light]=\"!isDarkModeEnabled\"\r\n  [class.card--speaking]=\"isSpeaking\"\r\n>\r\n  <div class=\"card__body\">\r\n    <div class=\"card__avatar-shell\">\r\n      <div *ngIf=\"showWaveform\" class=\"card__waveform-ring\" aria-hidden=\"true\">\r\n        <div\r\n          *ngFor=\"let ringIndex of ringBarIndices\"\r\n          class=\"card__waveform-ring-bar\"\r\n          [style.height.px]=\"getWaveformRingHeight(ringIndex)\"\r\n          [style.transform]=\"'rotate(' + (ringIndex * 40) + 'deg) translateY(-90px)'\"\r\n          [style.backgroundColor]=\"barColor\"\r\n        ></div>\r\n      </div>\r\n\r\n      <ng-container *ngIf=\"hasRenderableImage; else noImage\">\r\n        <div class=\"card__avatar-frame\">\r\n          <img\r\n            [src]=\"imageSource\"\r\n            [ngStyle]=\"combineStyles(imageStyle, { 'border-radius': roundedImage ? '50%' : '22px' })\"\r\n            class=\"card__avatar-image\"\r\n            (error)=\"handleImageError()\"\r\n          />\r\n          <span class=\"card__avatar-gloss\" aria-hidden=\"true\"></span>\r\n        </div>\r\n      </ng-container>\r\n      <ng-template #noImage>\r\n        <div class=\"card__avatar-frame\">\r\n          <app-modern-mini-card\r\n            class=\"card__mini-card\"\r\n            [initials]=\"name\"\r\n            [fontSize]=\"24\"\r\n          ></app-modern-mini-card>\r\n        </div>\r\n      </ng-template>\r\n    </div>\r\n  </div>\r\n\r\n  <span class=\"card__glass-overlay\" aria-hidden=\"true\"></span>\r\n\r\n  <ng-container *ngIf=\"showInfo\">\r\n    <div\r\n      class=\"card__overlay card__overlay--info\"\r\n      [ngStyle]=\"getOverlayPosition(infoPosition)\"\r\n      [ngClass]=\"showControls ? 'card__overlay--with-controls' : 'card__overlay--compact'\"\r\n    >\r\n      <div class=\"card__identity\">\r\n        <span\r\n          class=\"card__status-dot\"\r\n          [class.card__status-dot--muted]=\"participant?.muted\"\r\n          [class.card__status-dot--speaking]=\"isSpeaking\"\r\n        ></span>\r\n        <p [ngStyle]=\"{ color: textColor }\" class=\"card__name\" [class.card__name--muted]=\"participant?.muted\">\r\n          {{ participant?.displayName || name }}\r\n        </p>\r\n      </div>\r\n      <div *ngIf=\"showWaveform\" class=\"card__waveform\">\r\n        <div\r\n          *ngFor=\"let animation of waveformAnimations\"\r\n          class=\"card__bar\"\r\n          [style.height.px]=\"animation\"\r\n          [style.backgroundColor]=\"barColor\"\r\n        ></div>\r\n      </div>\r\n    </div>\r\n  </ng-container>\r\n\r\n  <ng-container *ngIf=\"renderControls()\">\r\n    <div\r\n      class=\"card__overlay card__overlay--controls\"\r\n      [ngStyle]=\"getOverlayPosition(controlsPosition)\"\r\n      role=\"group\"\r\n      aria-label=\"Participant controls\"\r\n    >\r\n      <ng-container *ngIf=\"!videoControlsComponent\">\r\n        <button\r\n          type=\"button\"\r\n          class=\"card__control-button\"\r\n          (click)=\"toggleAudio()\"\r\n          [attr.aria-label]=\"participant?.muted ? 'Participant muted' : 'Mute participant'\"\r\n          [title]=\"participant?.muted ? 'Participant is muted' : 'Mute participant'\"\r\n        >\r\n          <fa-icon\r\n            [icon]=\"participant?.muted ? faMicrophoneSlash : faMicrophone\"\r\n            [style.color]=\"participant?.muted ? 'red' : 'green'\"\r\n          ></fa-icon>\r\n        </button>\r\n        <button\r\n          type=\"button\"\r\n          class=\"card__control-button\"\r\n          (click)=\"toggleVideo()\"\r\n          [attr.aria-label]=\"participant?.['videoOn'] ? 'Turn off camera' : 'Camera is off'\"\r\n          [title]=\"participant?.['videoOn'] ? 'Turn off camera' : 'Camera is off'\"\r\n        >\r\n          <fa-icon\r\n            [icon]=\"participant?.['videoOn'] ? faVideo : faVideoSlash\"\r\n            [style.color]=\"participant?.['videoOn'] ? 'green' : 'red'\"\r\n          ></fa-icon>\r\n        </button>\r\n      </ng-container>\r\n      <ng-container *ngIf=\"videoControlsComponent\">\r\n        <ng-container *ngIf=\"isCustomComponent(videoControlsComponent)\">\r\n          <ng-container\r\n            *ngComponentOutlet=\"\r\n              videoControlsComponent.component;\r\n              injector: videoControlsComponent.injector\r\n            \"\r\n          ></ng-container>\r\n        </ng-container>\r\n        <ng-container *ngIf=\"!isCustomComponent(videoControlsComponent)\">\r\n          <div [innerHTML]=\"videoControlsComponent.outerHTML\"></div>\r\n        </ng-container>\r\n      </ng-container>\r\n    </div>\r\n  </ng-container>\r\n\r\n  <app-subtitle-overlay [subtitle]=\"liveSubtitleText\"></app-subtitle-overlay>\r\n</div>\r\n", styles: [":host{display:block;width:100%;height:100%}.card{width:100%;height:100%;margin:0;padding:0;position:relative;overflow:hidden;border-radius:24px;border:1px solid rgba(120,143,173,.26);background:linear-gradient(180deg,#ffffff14,#0811202e);box-shadow:0 24px 48px #0f172a29;isolation:isolate;transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}.card--dark{border-color:#94a3b82e;background:linear-gradient(180deg,#0f172af5,#020617e6)}.card--light{border-color:#788fad42;background:linear-gradient(180deg,#ffffffbd,#e2e8f0eb)}.card--speaking{box-shadow:0 0 0 2.5px #22c55eb8,0 24px 48px #0f172a29}.card:hover,.card:focus-within{transform:scale(1.02)}.card__body{position:relative;display:flex;justify-content:center;align-items:center;width:100%;height:100%;padding:24px;z-index:1}.card__avatar-shell{position:relative;width:min(190px,72%);height:min(190px,72%);display:flex;align-items:center;justify-content:center}.card__waveform-ring{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}.card__waveform-ring-bar{position:absolute;width:4px;min-height:8px;border-radius:999px;opacity:.96;transition:height .12s linear;transform-origin:center}.card__avatar-frame{position:relative;width:min(150px,79%);height:min(150px,79%);display:flex;align-items:center;justify-content:center;border-radius:50%;overflow:hidden;padding:3px;background:linear-gradient(135deg,#ffffff2e,#94a3b814);box-shadow:0 4px 16px #0000002e,0 2px 6px #0000001a}.card__mini-card{display:block;width:100%;height:100%;border-radius:50%;overflow:hidden}.card__avatar-image{width:100%;height:100%;object-fit:cover;border-radius:50%}.card__avatar-gloss{position:absolute;inset:0;background:linear-gradient(135deg,rgba(255,255,255,.16) 0%,transparent 55%);pointer-events:none}.card__glass-overlay{position:absolute;inset:0;z-index:1;background:linear-gradient(135deg,rgba(255,255,255,.12) 0%,transparent 52%);pointer-events:none}.card__overlay{position:absolute;z-index:2}.card__overlay--info{display:flex;gap:10px;align-items:center;max-width:calc(100% - 20px);min-width:168px;padding:10px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.12);background:linear-gradient(135deg,#081120b8,#0f172a75);backdrop-filter:blur(12px);box-shadow:0 12px 28px #0f172a2e}.card__overlay--with-controls{gap:8px}.card__overlay--compact{gap:6px}.card__overlay--controls{display:flex;align-items:center;gap:6px;padding:6px;border-radius:999px;border:1px solid rgba(255,255,255,.12);background:linear-gradient(135deg,#081120b8,#0f172a75);backdrop-filter:blur(12px);box-shadow:0 12px 28px #0f172a2e;opacity:0;transition:opacity .14s ease}.card--light .card__overlay--info,.card--light .card__overlay--controls{border-color:#0f172a14;background:linear-gradient(135deg,#ffffffd6,#f1f5f9c7);box-shadow:0 12px 28px #94a3b833}.card:hover .card__overlay--controls,.card:focus-within .card__overlay--controls{opacity:1}@media(hover:none){.card__overlay--controls{opacity:1}}.card__identity{min-width:0;display:flex;align-items:center;gap:8px}.card__status-dot{width:6px;height:6px;flex:0 0 auto;border-radius:50%;background:#ffffffc7}.card__status-dot--muted{background:#ef4444;box-shadow:0 0 0 4px #ef444429}.card__status-dot--speaking{background:#22c55e;box-shadow:0 0 0 4px #22c55e29;animation:card-speaking-pulse 1.3s ease-in-out infinite}.card__name{min-width:0;margin:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-family:var(--ms-modern-font-family, \"Segoe UI\", \"Aptos\", \"Trebuchet MS\", sans-serif);font-size:.82rem;font-weight:700;text-shadow:0 1px 4px rgba(0,0,0,.7)}.card__name--muted{opacity:.78}.card__waveform{display:flex;align-items:center;gap:1px;height:14px}.card__bar{width:3px;min-height:3px;border-radius:2px;opacity:.95;transition:height .12s cubic-bezier(.34,1.56,.64,1)}.card__control-button{width:28px;height:28px;display:inline-flex;align-items:center;justify-content:center;border:1px solid rgba(255,255,255,.08);border-radius:999px;background:#00000057;backdrop-filter:blur(6px);box-shadow:0 8px 16px #0f172a2e;cursor:pointer;transition:transform .14s ease,box-shadow .14s ease,background-color .14s ease}.card__control-button:hover,.card__control-button:focus-visible{transform:translateY(-1px)}.card__control-button:focus-visible{outline:2px solid rgba(56,189,248,.65);outline-offset:2px}.card--light .card__control-button{background:#ffffffeb;border-color:#94a3b852;box-shadow:0 8px 16px #94a3b833}@keyframes card-speaking-pulse{0%,to{opacity:1}50%{opacity:.72}}\n"] }]
         }], ctorParameters: () => [{ type: ControlMedia }, { type: LiveSubtitleService }, { type: undefined, decorators: [{
                     type: Optional
                 }, {
@@ -1830,7 +1837,7 @@ class AddVideosGrid {
                     newComponents[0].push({
                         component: customMiniCard || MiniCardComponentOverride,
                         inputs: {
-                            initials: participant.name,
+                            initials: participant.displayName?.trim() || participant.name,
                             fontSize: 20,
                         },
                     });
@@ -1969,7 +1976,7 @@ class AddVideosGrid {
                         newComponents[1].push({
                             component: customMiniCard || MiniCardComponentOverride,
                             inputs: {
-                                initials: participant.name,
+                                initials: participant.displayName?.trim() || participant.name,
                                 fontSize: 20,
                             },
                         });
@@ -4634,6 +4641,282 @@ i0.ɵɵngDeclareClassMetadata({ minVersion: "12.0.0", version: "19.2.20", ngImpo
                 args: ['audioElement', { static: true }]
             }] } });
 
+const LEVEL_THRESHOLD = 0.01;
+/**
+ * Plays audio shared with a screen share. While it plays, it shows an audio card ("<name> · Screen audio") with a
+ * waveform, like other audio-only sources; it never marks the sharer as speaking. Clicking the card mutes or unmutes
+ * it for this listener only. `audio[data-screen-audio="true"]` (or `setScreenAudioVolume`) sets the listening volume.
+ *
+ * Rendered by consumer resume into `audioOnlyStreams` as `{ component: ScreenAudioPlayer, inputs: {...} }`; the inputs
+ * arrive through the injector like the other audio-only players.
+ *
+ * @example
+ * ```html
+ * <app-screen-audio-player [stream]="stream" remoteProducerId="p1" [consumer]="consumer" ownerName="Alice">
+ * </app-screen-audio-player>
+ * ```
+ */
+class ScreenAudioPlayer {
+    injector;
+    stream = null;
+    remoteProducerId = '';
+    consumer = null;
+    ownerName = '';
+    volume = 1;
+    MiniAudioComponent = MiniAudio;
+    miniAudioProps = {};
+    hideCard = false;
+    audioElement;
+    active = false;
+    muted = false;
+    levelTimer = null;
+    cachedInjector = null;
+    cachedKey = '';
+    cachedProps = null;
+    unlock = () => {
+        const audio = this.audioElement?.nativeElement;
+        if (!audio)
+            return;
+        void audio.play().then(() => this.removeUnlockListeners()).catch(() => { });
+    };
+    constructor(injector, injectedStream, injectedRemoteProducerId, injectedConsumer, injectedOwnerName, injectedVolume, injectedMiniAudioComponent, injectedMiniAudioProps, injectedHideCard) {
+        this.injector = injector;
+        this.stream = injectedStream ?? this.stream;
+        this.remoteProducerId = injectedRemoteProducerId ?? this.remoteProducerId;
+        this.consumer = injectedConsumer ?? this.consumer;
+        this.ownerName = injectedOwnerName ?? this.ownerName;
+        this.volume = injectedVolume ?? this.volume;
+        this.MiniAudioComponent = injectedMiniAudioComponent ?? this.MiniAudioComponent;
+        this.miniAudioProps = injectedMiniAudioProps ?? this.miniAudioProps;
+        this.hideCard = injectedHideCard ?? this.hideCard;
+    }
+    get label() {
+        return `${this.ownerName ? `${this.ownerName} · ` : ''}Screen audio${this.muted ? ' (muted)' : ''}`;
+    }
+    /** Inputs for the card; the injector is rebuilt only when what it shows changes. */
+    cardInputs() {
+        return {
+            imageSource: 'https://mediasfu.com/images/logo192.png',
+            roundedImage: true,
+            customStyle: { backgroundColor: 'gray' },
+            barColor: 'white',
+            textColor: 'white',
+            overlayPosition: 'topRight',
+            ...this.miniAudioProps,
+            name: this.label,
+            visible: this.active || this.muted,
+            showWaveform: this.active && !this.muted,
+        };
+    }
+    cardInjector() {
+        const inputs = this.cardInputs();
+        const key = `${inputs['name']}|${inputs['visible']}|${inputs['showWaveform']}`;
+        if (!this.cachedInjector || key !== this.cachedKey || this.cachedProps !== this.miniAudioProps) {
+            this.cachedInjector = Injector.create({
+                providers: Object.keys(inputs).map((name) => ({ provide: name, useValue: inputs[name] })),
+                parent: this.injector,
+            });
+            this.cachedKey = key;
+            this.cachedProps = this.miniAudioProps;
+        }
+        return this.cachedInjector;
+    }
+    ngAfterViewInit() {
+        this.attachStream();
+        this.applyVolume();
+        this.startLevelPolling();
+    }
+    ngOnChanges(changes) {
+        if (changes['stream'] || changes['consumer']) {
+            this.attachStream();
+            this.startLevelPolling();
+        }
+        if (changes['volume'])
+            this.applyVolume();
+    }
+    ngOnDestroy() {
+        this.stopLevelPolling();
+        this.removeUnlockListeners();
+        const audio = this.audioElement?.nativeElement;
+        if (audio)
+            audio.srcObject = null;
+    }
+    toggleMuted() {
+        this.muted = !this.muted;
+        const audio = this.audioElement?.nativeElement;
+        if (audio)
+            audio.muted = this.muted;
+    }
+    attachStream() {
+        const audio = this.audioElement?.nativeElement;
+        if (!audio)
+            return;
+        this.removeUnlockListeners();
+        if (audio.srcObject !== this.stream)
+            audio.srcObject = this.stream;
+        audio.muted = this.muted;
+        if (!this.stream)
+            return;
+        // Browsers reject play() before the first user gesture; retry on the next gesture, as MiniAudioPlayer does.
+        const playing = audio.play?.();
+        if (playing && typeof playing.then === 'function') {
+            playing.then(() => this.removeUnlockListeners()).catch(() => {
+                document.addEventListener('pointerdown', this.unlock, true);
+                document.addEventListener('keydown', this.unlock, true);
+                document.addEventListener('touchend', this.unlock, true);
+            });
+        }
+    }
+    removeUnlockListeners() {
+        if (typeof document === 'undefined')
+            return;
+        document.removeEventListener('pointerdown', this.unlock, true);
+        document.removeEventListener('keydown', this.unlock, true);
+        document.removeEventListener('touchend', this.unlock, true);
+    }
+    applyVolume() {
+        const audio = this.audioElement?.nativeElement;
+        if (audio)
+            audio.volume = Math.min(1, Math.max(0, Number.isFinite(this.volume) ? this.volume : 1));
+    }
+    // Audio level from the receiver's stats; never fed to the speaking or audio-decibel logic.
+    startLevelPolling() {
+        this.stopLevelPolling();
+        const receiver = this.consumer?.rtpReceiver;
+        if (!this.stream || !receiver)
+            return;
+        this.levelTimer = setInterval(() => {
+            receiver
+                .getStats()
+                .then((stats) => {
+                let level = 0;
+                stats.forEach((report) => {
+                    if (report.type === 'inbound-rtp' && report.kind === 'audio' && typeof report.audioLevel === 'number') {
+                        level = report.audioLevel;
+                    }
+                });
+                this.active = level > LEVEL_THRESHOLD;
+            })
+                .catch(() => { });
+        }, 1000);
+    }
+    stopLevelPolling() {
+        if (this.levelTimer !== null) {
+            clearInterval(this.levelTimer);
+            this.levelTimer = null;
+        }
+    }
+    static ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "19.2.20", ngImport: i0, type: ScreenAudioPlayer, deps: [{ token: i0.Injector }, { token: 'stream', optional: true }, { token: 'remoteProducerId', optional: true }, { token: 'consumer', optional: true }, { token: 'ownerName', optional: true }, { token: 'volume', optional: true }, { token: 'MiniAudioComponent', optional: true }, { token: 'miniAudioProps', optional: true }, { token: 'hideCard', optional: true }], target: i0.ɵɵFactoryTarget.Component });
+    static ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "14.0.0", version: "19.2.20", type: ScreenAudioPlayer, isStandalone: true, selector: "app-screen-audio-player", inputs: { stream: "stream", remoteProducerId: "remoteProducerId", consumer: "consumer", ownerName: "ownerName", volume: "volume", MiniAudioComponent: "MiniAudioComponent", miniAudioProps: "miniAudioProps", hideCard: "hideCard" }, viewQueries: [{ propertyName: "audioElement", first: true, predicate: ["audioElement"], descendants: true }], usesOnChanges: true, ngImport: i0, template: `
+    <div data-screen-audio-player="true" [attr.data-producer-id]="remoteProducerId">
+      <audio
+        #audioElement
+        autoplay
+        playsinline
+        data-screen-audio="true"
+        [attr.data-producer-id]="remoteProducerId"
+        style="display: none"
+      ></audio>
+      <div
+        *ngIf="!hideCard && MiniAudioComponent"
+        role="button"
+        [attr.title]="muted ? 'Unmute screen audio' : 'Mute screen audio'"
+        [attr.aria-pressed]="muted"
+        (click)="toggleMuted()"
+      >
+        <ng-container *ngComponentOutlet="MiniAudioComponent; injector: cardInjector()"></ng-container>
+      </div>
+    </div>
+  `, isInline: true, dependencies: [{ kind: "ngmodule", type: CommonModule }, { kind: "directive", type: i1.NgComponentOutlet, selector: "[ngComponentOutlet]", inputs: ["ngComponentOutlet", "ngComponentOutletInputs", "ngComponentOutletInjector", "ngComponentOutletContent", "ngComponentOutletNgModule", "ngComponentOutletNgModuleFactory"], exportAs: ["ngComponentOutlet"] }, { kind: "directive", type: i1.NgIf, selector: "[ngIf]", inputs: ["ngIf", "ngIfThen", "ngIfElse"] }] });
+}
+i0.ɵɵngDeclareClassMetadata({ minVersion: "12.0.0", version: "19.2.20", ngImport: i0, type: ScreenAudioPlayer, decorators: [{
+            type: Component,
+            args: [{
+                    selector: 'app-screen-audio-player',
+                    imports: [CommonModule],
+                    template: `
+    <div data-screen-audio-player="true" [attr.data-producer-id]="remoteProducerId">
+      <audio
+        #audioElement
+        autoplay
+        playsinline
+        data-screen-audio="true"
+        [attr.data-producer-id]="remoteProducerId"
+        style="display: none"
+      ></audio>
+      <div
+        *ngIf="!hideCard && MiniAudioComponent"
+        role="button"
+        [attr.title]="muted ? 'Unmute screen audio' : 'Mute screen audio'"
+        [attr.aria-pressed]="muted"
+        (click)="toggleMuted()"
+      >
+        <ng-container *ngComponentOutlet="MiniAudioComponent; injector: cardInjector()"></ng-container>
+      </div>
+    </div>
+  `,
+                }]
+        }], ctorParameters: () => [{ type: i0.Injector }, { type: MediaStream, decorators: [{
+                    type: Optional
+                }, {
+                    type: Inject,
+                    args: ['stream']
+                }] }, { type: undefined, decorators: [{
+                    type: Optional
+                }, {
+                    type: Inject,
+                    args: ['remoteProducerId']
+                }] }, { type: undefined, decorators: [{
+                    type: Optional
+                }, {
+                    type: Inject,
+                    args: ['consumer']
+                }] }, { type: undefined, decorators: [{
+                    type: Optional
+                }, {
+                    type: Inject,
+                    args: ['ownerName']
+                }] }, { type: undefined, decorators: [{
+                    type: Optional
+                }, {
+                    type: Inject,
+                    args: ['volume']
+                }] }, { type: undefined, decorators: [{
+                    type: Optional
+                }, {
+                    type: Inject,
+                    args: ['MiniAudioComponent']
+                }] }, { type: undefined, decorators: [{
+                    type: Optional
+                }, {
+                    type: Inject,
+                    args: ['miniAudioProps']
+                }] }, { type: undefined, decorators: [{
+                    type: Optional
+                }, {
+                    type: Inject,
+                    args: ['hideCard']
+                }] }], propDecorators: { stream: [{
+                type: Input
+            }], remoteProducerId: [{
+                type: Input
+            }], consumer: [{
+                type: Input
+            }], ownerName: [{
+                type: Input
+            }], volume: [{
+                type: Input
+            }], MiniAudioComponent: [{
+                type: Input
+            }], miniAudioProps: [{
+                type: Input
+            }], hideCard: [{
+                type: Input
+            }], audioElement: [{
+                type: ViewChild,
+                args: ['audioElement']
+            }] } });
+
 /**
  * Resumes a consumer, making it ready for use.
  *
@@ -4700,6 +4983,39 @@ class ConsumerResume {
                 const isTranslationAudio = Boolean(activeTranslationProducerIds?.has(remoteProducerId) ||
                     consumer.appData?.['type'] === 'translation' ||
                     consumer.appData?.['isTranslation']);
+                // Screen-share audio: play it, but never as the sharer's voice (no participant card, no speaking or
+                // audio-level state, no audStreamNames).
+                if (!isTranslationAudio &&
+                    isScreenAudioProducer({
+                        producerId: remoteProducerId,
+                        participants,
+                        appData: consumer.appData,
+                    })) {
+                    const screenAudioStream = new MediaStream([track]);
+                    const ownerName = participants.find((p) => p.ScreenAudioID === remoteProducerId)?.name ||
+                        participants.find((p) => p.ScreenOn && p.ScreenID)?.name ||
+                        '';
+                    audioOnlyStreams = [
+                        ...audioOnlyStreams.filter((item) => item?.inputs?.remoteProducerId !== remoteProducerId),
+                        {
+                            component: ScreenAudioPlayer,
+                            inputs: {
+                                stream: screenAudioStream,
+                                remoteProducerId,
+                                consumer,
+                                ownerName,
+                                MiniAudioComponent: MiniAudio,
+                            },
+                        },
+                    ];
+                    updateAudioOnlyStreams(audioOnlyStreams);
+                    allAudioStreams = [
+                        ...allAudioStreams.filter((item) => item.producerId !== remoteProducerId),
+                        { producerId: remoteProducerId, stream: screenAudioStream },
+                    ];
+                    updateAllAudioStreams(allAudioStreams);
+                    return;
+                }
                 // Check if the participant with audioID == remoteProducerId has a valid videoID
                 let participant = participants.filter((p) => p.audioID === remoteProducerId);
                 let name__ = participant.length > 0 ? participant[0].name || '' : '';
@@ -16899,8 +17215,7 @@ class BackgroundModal {
             this.updateMainCanvas?.(this.mainCanvas);
         }
         let mediaCanvas = this.mainCanvas;
-        mediaCanvas.width = refVideo.videoWidth;
-        mediaCanvas.height = refVideo.videoHeight;
+        syncVirtualBackgroundCanvasSize(mediaCanvas, refVideo);
         let ctx = mediaCanvas.getContext('2d');
         let firstFrameResolved = !doSegmentation;
         let resolveFirstFrame = null;
@@ -16933,6 +17248,10 @@ class BackgroundModal {
         }
         const onResults = (results) => {
             try {
+                // Size from each delivered frame: upright phones send portrait frames
+                // while track settings still say landscape, and rotation changes it.
+                syncVirtualBackgroundCanvasSize(mediaCanvas, results.image, refVideo);
+                updateSegmentationModelForFrame(this.selfieSegmentation, mediaCanvas.width, mediaCanvas.height);
                 if (!this.pauseSegmentation &&
                     mediaCanvas &&
                     mediaCanvas.width > 0 &&
@@ -17047,10 +17366,7 @@ class BackgroundModal {
             if (refVideo.paused) {
                 refVideo.play();
             }
-            refVideo.width = this.segmentVideo.getVideoTracks()[0].getSettings().width;
-            refVideo.height = this.segmentVideo.getVideoTracks()[0].getSettings().height;
-            mediaCanvas.width = refVideo.width;
-            mediaCanvas.height = refVideo.height;
+            syncVirtualBackgroundCanvasSize(mediaCanvas, refVideo);
             ctx = mediaCanvas.getContext('2d');
             try {
                 doSegmentation
@@ -17098,10 +17414,7 @@ class BackgroundModal {
                         console.log('Error getting user media:', error);
                     }
                 }
-                refVideo.width = this.segmentVideo.getVideoTracks()[0].getSettings().width;
-                refVideo.height = this.segmentVideo.getVideoTracks()[0].getSettings().height;
-                mediaCanvas.width = refVideo.width;
-                mediaCanvas.height = refVideo.height;
+                syncVirtualBackgroundCanvasSize(mediaCanvas, refVideo);
                 ctx = mediaCanvas.getContext('2d');
             }
             try {
@@ -17592,6 +17905,168 @@ i0.ɵɵngDeclareClassMetadata({ minVersion: "12.0.0", version: "19.2.20", ngImpo
                 type: Output
             }] } });
 
+// breakout-rooms-v2 (Nov 2026): the server-owned breakout timer on screen. The deadline lives in mediasfu-shared's
+// timer store, which breakoutRoomUpdated fills from the server's updates.
+/** Ticks once a second while mounted and re-reads the time left. */
+class BreakoutCountdownBase {
+    cdr;
+    remaining = breakoutRemainingMs();
+    unsubscribe = null;
+    interval = null;
+    constructor(cdr) {
+        this.cdr = cdr;
+    }
+    ngOnInit() {
+        const tick = () => {
+            this.remaining = breakoutRemainingMs();
+            this.cdr.markForCheck();
+        };
+        this.unsubscribe = subscribeBreakoutTimer(tick);
+        this.interval = setInterval(tick, 1000);
+        tick();
+    }
+    ngOnDestroy() {
+        this.unsubscribe?.();
+        if (this.interval)
+            clearInterval(this.interval);
+    }
+    get warning() {
+        return this.remaining !== null && this.remaining <= BREAKOUT_WARNING_MS;
+    }
+    get label() {
+        return formatBreakoutRemaining(this.remaining);
+    }
+    static ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "19.2.20", ngImport: i0, type: BreakoutCountdownBase, deps: [{ token: i0.ChangeDetectorRef }], target: i0.ɵɵFactoryTarget.Directive });
+    static ɵdir = i0.ɵɵngDeclareDirective({ minVersion: "14.0.0", version: "19.2.20", type: BreakoutCountdownBase, isStandalone: true, ngImport: i0 });
+}
+i0.ɵɵngDeclareClassMetadata({ minVersion: "12.0.0", version: "19.2.20", ngImport: i0, type: BreakoutCountdownBase, decorators: [{
+            type: Directive
+        }], ctorParameters: () => [{ type: i0.ChangeDetectorRef }] });
+/** Time left, e.g. "4:05". Renders nothing when no timer runs; red in the last minute. */
+class BreakoutCountdownComponent extends BreakoutCountdownBase {
+    /** Text before the time, e.g. "Ends in". */
+    prefix = '';
+    fontSize = null;
+    constructor(cdr) {
+        super(cdr);
+    }
+    static ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "19.2.20", ngImport: i0, type: BreakoutCountdownComponent, deps: [{ token: i0.ChangeDetectorRef }], target: i0.ɵɵFactoryTarget.Component });
+    static ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "14.0.0", version: "19.2.20", type: BreakoutCountdownComponent, isStandalone: true, selector: "app-breakout-countdown", inputs: { prefix: "prefix", fontSize: "fontSize" }, usesInheritance: true, ngImport: i0, template: `
+    <span
+      *ngIf="remaining !== null"
+      role="timer"
+      [attr.aria-live]="warning ? 'polite' : 'off'"
+      [attr.data-warning]="warning ? 'true' : null"
+      [ngStyle]="{ 'font-variant-numeric': 'tabular-nums', 'font-weight': warning ? 700 : null, color: warning ? '#d64545' : null, 'font-size': fontSize }"
+      >{{ prefix ? prefix + ' ' : '' }}{{ label }}</span
+    >
+  `, isInline: true, dependencies: [{ kind: "ngmodule", type: CommonModule }, { kind: "directive", type: i1.NgIf, selector: "[ngIf]", inputs: ["ngIf", "ngIfThen", "ngIfElse"] }, { kind: "directive", type: i1.NgStyle, selector: "[ngStyle]", inputs: ["ngStyle"] }] });
+}
+i0.ɵɵngDeclareClassMetadata({ minVersion: "12.0.0", version: "19.2.20", ngImport: i0, type: BreakoutCountdownComponent, decorators: [{
+            type: Component,
+            args: [{
+                    selector: 'app-breakout-countdown',
+                    standalone: true,
+                    imports: [CommonModule],
+                    template: `
+    <span
+      *ngIf="remaining !== null"
+      role="timer"
+      [attr.aria-live]="warning ? 'polite' : 'off'"
+      [attr.data-warning]="warning ? 'true' : null"
+      [ngStyle]="{ 'font-variant-numeric': 'tabular-nums', 'font-weight': warning ? 700 : null, color: warning ? '#d64545' : null, 'font-size': fontSize }"
+      >{{ prefix ? prefix + ' ' : '' }}{{ label }}</span
+    >
+  `,
+                }]
+        }], ctorParameters: () => [{ type: i0.ChangeDetectorRef }], propDecorators: { prefix: [{
+                type: Input
+            }], fontSize: [{
+                type: Input
+            }] } });
+/** The host's timer controls: a length before starting; while running, the time left and +5 min. */
+class BreakoutTimerControlsComponent extends BreakoutCountdownBase {
+    /** Breakout rooms are running (time left and +5 min) or not yet (the timer length). */
+    running = false;
+    durationSeconds = 0;
+    selectClass = 'form-control';
+    buttonClass = 'btn';
+    durationSecondsChange = new EventEmitter();
+    extend = new EventEmitter();
+    choices = BREAKOUT_DURATION_CHOICES;
+    constructor(cdr) {
+        super(cdr);
+    }
+    onDuration(event) {
+        this.durationSecondsChange.emit(Number(event.target.value));
+    }
+    static ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "19.2.20", ngImport: i0, type: BreakoutTimerControlsComponent, deps: [{ token: i0.ChangeDetectorRef }], target: i0.ɵɵFactoryTarget.Component });
+    static ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "14.0.0", version: "19.2.20", type: BreakoutTimerControlsComponent, isStandalone: true, selector: "app-breakout-timer-controls", inputs: { running: "running", durationSeconds: "durationSeconds", selectClass: "selectClass", buttonClass: "buttonClass" }, outputs: { durationSecondsChange: "durationSecondsChange", extend: "extend" }, usesInheritance: true, ngImport: i0, template: `
+    <div class="breakout-timer" style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:8px 0">
+      <ng-container *ngIf="!running; else runningTpl">
+        <label for="breakoutDuration">Timer:</label>
+        <select
+          id="breakoutDuration"
+          [class]="selectClass"
+          [value]="durationSeconds"
+          (change)="onDuration($event)"
+        >
+          <option *ngFor="let choice of choices" [value]="choice.seconds" [selected]="choice.seconds === durationSeconds">
+            {{ choice.label }}
+          </option>
+        </select>
+      </ng-container>
+      <ng-template #runningTpl>
+        <span *ngIf="remaining === null">No timer</span>
+        <app-breakout-countdown *ngIf="remaining !== null" prefix="Ends in"></app-breakout-countdown>
+        <button type="button" [class]="buttonClass" (click)="extend.emit(300)">+5 min</button>
+      </ng-template>
+    </div>
+  `, isInline: true, dependencies: [{ kind: "ngmodule", type: CommonModule }, { kind: "directive", type: i1.NgForOf, selector: "[ngFor][ngForOf]", inputs: ["ngForOf", "ngForTrackBy", "ngForTemplate"] }, { kind: "directive", type: i1.NgIf, selector: "[ngIf]", inputs: ["ngIf", "ngIfThen", "ngIfElse"] }, { kind: "component", type: BreakoutCountdownComponent, selector: "app-breakout-countdown", inputs: ["prefix", "fontSize"] }] });
+}
+i0.ɵɵngDeclareClassMetadata({ minVersion: "12.0.0", version: "19.2.20", ngImport: i0, type: BreakoutTimerControlsComponent, decorators: [{
+            type: Component,
+            args: [{
+                    selector: 'app-breakout-timer-controls',
+                    standalone: true,
+                    imports: [CommonModule, BreakoutCountdownComponent],
+                    template: `
+    <div class="breakout-timer" style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:8px 0">
+      <ng-container *ngIf="!running; else runningTpl">
+        <label for="breakoutDuration">Timer:</label>
+        <select
+          id="breakoutDuration"
+          [class]="selectClass"
+          [value]="durationSeconds"
+          (change)="onDuration($event)"
+        >
+          <option *ngFor="let choice of choices" [value]="choice.seconds" [selected]="choice.seconds === durationSeconds">
+            {{ choice.label }}
+          </option>
+        </select>
+      </ng-container>
+      <ng-template #runningTpl>
+        <span *ngIf="remaining === null">No timer</span>
+        <app-breakout-countdown *ngIf="remaining !== null" prefix="Ends in"></app-breakout-countdown>
+        <button type="button" [class]="buttonClass" (click)="extend.emit(300)">+5 min</button>
+      </ng-template>
+    </div>
+  `,
+                }]
+        }], ctorParameters: () => [{ type: i0.ChangeDetectorRef }], propDecorators: { running: [{
+                type: Input
+            }], durationSeconds: [{
+                type: Input
+            }], selectClass: [{
+                type: Input
+            }], buttonClass: [{
+                type: Input
+            }], durationSecondsChange: [{
+                type: Output
+            }], extend: [{
+                type: Output
+            }] } });
+
 /**
  * BreakoutRoomsModal - Modal for creating and managing breakout rooms
  *
@@ -17854,34 +18329,25 @@ class BreakoutRoomsModal {
             this.parameters.showAlert?.({ message: 'Rooms validation failed', type: 'danger' });
         }
     }
+    // breakout-rooms-v2: the server's rules and reasons; an edit of running rooms may leave a room empty.
     validateRooms() {
-        if (this.breakoutRoomsRef.length == 0) {
-            this.parameters.showAlert?.({ message: 'There must be at least one room', type: 'danger' });
+        const params = this.resolveParameters();
+        const result = validateBreakoutRooms({
+            rooms: this.breakoutRoomsRef,
+            itemPageLimit: params.itemPageLimit,
+            allowEmptyRooms: params.breakOutRoomStarted && !params.breakOutRoomEnded,
+        });
+        if (!result.ok) {
+            params.showAlert?.({ message: result.reason || 'Rooms validation failed', type: 'danger' });
             return false;
         }
-        for (let room of this.breakoutRoomsRef) {
-            if (room.length == 0) {
-                this.parameters.showAlert?.({ message: 'Rooms must not be empty', type: 'danger' });
-                return false;
-            }
-            const participantNames = room.map((p) => p.name);
-            const uniqueNames = new Set(participantNames);
-            if (participantNames.length != uniqueNames.size) {
-                this.parameters.showAlert?.({
-                    message: 'Duplicate participant names in a room',
-                    type: 'danger',
-                });
-                return false;
-            }
-            if (room.length > this.parameters.itemPageLimit) {
-                this.parameters.showAlert?.({
-                    message: 'A room exceeds the participant limit',
-                    type: 'danger',
-                });
-                return false;
-            }
-        }
         return true;
+    }
+    /** breakout-rooms-v2: optional timer length for a new start (0 = no timer). */
+    breakoutDurationSeconds = 0;
+    handleExtendTimer(addSeconds) {
+        const params = this.resolveParameters();
+        extendBreakoutTimer({ socket: params.socket, roomName: params.roomName, addSeconds, showAlert: params.showAlert });
     }
     checkCanStartBreakout = () => {
         const params = this.resolveParameters();
@@ -17913,9 +18379,19 @@ class BreakoutRoomsModal {
                 breakoutRooms: filteredBreakoutRooms,
                 newParticipantAction: this.newParticipantAction,
                 roomName: params.roomName,
+                ...(emitName === 'startBreakout' && this.breakoutDurationSeconds > 0
+                    ? { durationSeconds: this.breakoutDurationSeconds }
+                    : {}),
             }, (response) => {
                 if (response.success) {
                     params.showAlert?.({ message: 'Breakout rooms active', type: 'success' });
+                    if (emitName === 'startBreakout') {
+                        // The broadcast that follows sees breakouts already started, so keep the display type here.
+                        params.updatePrevMeetingDisplayType?.(params.meetingDisplayType);
+                        if (response.endsAt) {
+                            setBreakoutTimer({ endsAt: response.endsAt, serverNow: response.serverNow, timerSeconds: this.breakoutDurationSeconds });
+                        }
+                    }
                     params.updateBreakOutRoomStarted(true);
                     params.updateBreakOutRoomEnded(false);
                     this.onBreakoutRoomsClose();
@@ -18052,7 +18528,7 @@ class BreakoutRoomsModal {
         };
     }
     static ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "19.2.20", ngImport: i0, type: BreakoutRoomsModal, deps: [], target: i0.ɵɵFactoryTarget.Component });
-    static ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "14.0.0", version: "19.2.20", type: BreakoutRoomsModal, isStandalone: true, selector: "app-breakout-rooms-modal", inputs: { isVisible: "isVisible", parameters: "parameters", position: "position", backgroundColor: "backgroundColor", isDarkMode: "isDarkMode", onBreakoutRoomsClose: "onBreakoutRoomsClose", overlayStyle: "overlayStyle", contentStyle: "contentStyle", customTemplate: "customTemplate", renderMode: "renderMode", showHeader: "showHeader" }, viewQueries: [{ propertyName: "roomsContainerRef", first: true, predicate: ["roomsContainer"], descendants: true }], usesOnChanges: true, ngImport: i0, template: "<ng-container *ngIf=\"isVisibleState() && customTemplate\">\r\n  <ng-container\r\n    *ngTemplateOutlet=\"\r\n      customTemplate;\r\n      context: {\r\n        isVisible: isVisibleState(),\r\n        parameters: parameters,\r\n        position: position,\r\n        backgroundColor: backgroundColor,\r\n        onBreakoutRoomsClose: onBreakoutRoomsClose\r\n      }\r\n    \"\r\n  >\r\n  </ng-container>\r\n</ng-container>\r\n\r\n<div\r\n  *ngIf=\"isVisibleState() && !customTemplate\"\r\n  class=\"modal-container\"\r\n  [class.modal-container--dark]=\"resolvedIsDarkMode\"\r\n  [class.modal-container--light]=\"!resolvedIsDarkMode\"\r\n  [ngStyle]=\"getCombinedOverlayStyle()\"\r\n>\r\n  <div\r\n    class=\"modal-content breakout-modal__content\"\r\n    [class.breakout-modal__content--embedded]=\"isEmbedded()\"\r\n    [ngStyle]=\"getCombinedContentStyle()\"\r\n  >\r\n    <div *ngIf=\"showHeader\" class=\"modal-header breakout-modal__header\">\r\n      <h2>Breakout Rooms <fa-icon [icon]=\"faDoorOpen\"></fa-icon></h2>\r\n      <button class=\"close-btn\" (click)=\"onBreakoutRoomsClose()\">\r\n        <fa-icon [icon]=\"faTimes\"></fa-icon>\r\n      </button>\r\n    </div>\r\n    <hr *ngIf=\"showHeader\" class=\"breakout-modal__divider\">\r\n    <div class=\"breakout-modal__controls-card\">\r\n      <div *ngIf=\"isEmbedded()\" class=\"breakout-modal__summary\">\r\n        <span class=\"breakout-modal__summary-badge\">Shared sidebar</span>\r\n        <p>Build rooms, review assignments, then save before starting or updating breakout sessions.</p>\r\n      </div>\r\n\r\n      <div class=\"form-group breakout-modal__field\">\r\n        <label for=\"numRooms\">Number of Rooms <fa-icon [icon]=\"faUsers\"></fa-icon></label>\r\n        <input type=\"number\" class=\"form-control breakout-modal__input\" id=\"numRooms\" [(ngModel)]=\"numRooms\">\r\n      </div>\r\n\r\n      <div class=\"form-group breakout-modal__actions\">\r\n        <button class=\"btn breakout-modal__button breakout-modal__button--primary\" (click)=\"handleRandomAssign()\">Random Assign <fa-icon [icon]=\"faRandom\"></fa-icon></button>\r\n        <button *ngIf=\"!isEmbedded()\" class=\"btn breakout-modal__button breakout-modal__button--secondary\" (click)=\"handleManualAssign()\">Manual Assign <fa-icon [icon]=\"faHandPointer\"></fa-icon></button>\r\n        <button class=\"btn breakout-modal__button breakout-modal__button--success\" (click)=\"handleAddRoom()\">Add Room <fa-icon [icon]=\"faPlus\"></fa-icon></button>\r\n        <button *ngIf=\"!isEmbedded()\" class=\"btn breakout-modal__button breakout-modal__button--info\" (click)=\"handleSaveRooms()\">Save Rooms <fa-icon [icon]=\"faSave\"></fa-icon></button>\r\n      </div>\r\n\r\n      <div class=\"form-group breakout-modal__field\">\r\n        <label for=\"newParticipantAction\">New Participant Action <fa-icon [icon]=\"faUsers\"></fa-icon></label>\r\n        <select class=\"form-control breakout-modal__input\" id=\"newParticipantAction\" [(ngModel)]=\"newParticipantAction\">\r\n          <option value=\"autoAssignNewRoom\">Add to new room</option>\r\n          <option value=\"autoAssignAvailableRoom\">Add to open room</option>\r\n          <option value=\"manualAssign\">No action</option>\r\n        </select>\r\n      </div>\r\n    </div>\r\n\r\n    <div #roomsContainer class=\"breakout-modal__rooms\">\r\n      <app-room-list [rooms]=\"breakoutRoomsRef\" [isDarkMode]=\"resolvedIsDarkMode\" [editingRoomIndex]=\"editRoomModalVisible ? parameters.currentRoomIndex : null\" (editRoom)=\"handleEditRoom($event)\" (deleteRoom)=\"handleDeleteRoom($event)\" (removeParticipant)=\"handleRemoveParticipant($event)\"></app-room-list>\r\n    </div>\r\n\r\n    <div *ngIf=\"isEmbedded()\" class=\"breakout-modal__footer breakout-modal__footer--embedded\">\r\n      <button class=\"btn breakout-modal__button breakout-modal__button--info\" (click)=\"handleSaveRooms()\">\r\n        Save <fa-icon [icon]=\"faSave\"></fa-icon>\r\n      </button>\r\n      <button *ngIf=\"startBreakoutButtonVisible\" class=\"btn breakout-modal__button breakout-modal__button--primary\" (click)=\"handleStartBreakout()\">\r\n        {{ parameters.breakOutRoomStarted && !parameters.breakOutRoomEnded ? 'Update' : 'Start' }} <fa-icon [icon]=\"parameters.breakOutRoomStarted && !parameters.breakOutRoomEnded ? faSyncAlt : faPlay\"></fa-icon>\r\n      </button>\r\n      <button *ngIf=\"stopBreakoutButtonVisible\" class=\"btn breakout-modal__button breakout-modal__button--danger\" (click)=\"handleStopBreakout()\">\r\n        End <fa-icon [icon]=\"faStop\"></fa-icon>\r\n      </button>\r\n    </div>\r\n\r\n    <div *ngIf=\"!isEmbedded() && startBreakoutButtonVisible\" class=\"breakout-modal__footer\">\r\n      <button class=\"btn breakout-modal__button breakout-modal__button--primary\" (click)=\"handleStartBreakout()\">\r\n        {{ parameters.breakOutRoomStarted && !parameters.breakOutRoomEnded ? 'Update Breakout' : 'Start Breakout' }} <fa-icon [icon]=\"parameters.breakOutRoomStarted && !parameters.breakOutRoomEnded ? faSyncAlt : faPlay\"></fa-icon>\r\n      </button>\r\n    </div>\r\n\r\n    <div *ngIf=\"!isEmbedded() && stopBreakoutButtonVisible\" class=\"breakout-modal__footer\">\r\n      <button class=\"btn breakout-modal__button breakout-modal__button--danger\" (click)=\"handleStopBreakout()\">\r\n        Stop Breakout <fa-icon [icon]=\"faStop\"></fa-icon>\r\n      </button>\r\n    </div>\r\n  </div>\r\n  <app-edit-room-modal [editRoomModalVisible]=\"editRoomModalVisible\" [currentRoom]=\"currentRoom!\" [participantsRef]=\"participantsRef\" [currentRoomIndex]=\"parameters.currentRoomIndex!\" [isDarkMode]=\"resolvedIsDarkMode\" [renderMode]=\"isEmbedded() ? 'inline' : 'modal'\" (setEditRoomModalVisible)=\"editRoomModalVisible = $event\" (addParticipant)=\"handleAddParticipant($event)\" (removeParticipant)=\"handleRemoveParticipant($event)\"></app-edit-room-modal>\r\n</div>\r\n", styles: [".modal-content.breakout-modal__content{display:flex;flex-direction:column;gap:14px}.breakout-modal__content--embedded{gap:16px;height:100%;padding-bottom:12px}.breakout-modal__header{display:flex;justify-content:space-between;align-items:center;gap:12px}.breakout-modal__header h2{margin:0;font-size:1.15rem;font-weight:800}.modal-container--dark .breakout-modal__header h2,.modal-container--dark .close-btn{color:#e2e8f0}.modal-container--light .breakout-modal__header h2,.modal-container--light .close-btn{color:#0f172a}.close-btn{width:36px;height:36px;border:none;border-radius:50%;background:#94a3b81f;cursor:pointer}.breakout-modal__divider{height:1px;border:none;margin:0;background:#94a3b838}.breakout-modal__controls-card{display:flex;flex-direction:column;gap:14px;padding:16px;border-radius:20px;border:1px solid rgba(148,163,184,.18);background:#ffffff85;box-shadow:0 16px 30px #0f172a14}.modal-container--dark .breakout-modal__controls-card{background:#0f172a61}.breakout-modal__summary{display:flex;flex-direction:column;gap:8px}.breakout-modal__summary-badge{display:inline-flex;align-items:center;width:fit-content;padding:6px 10px;border-radius:999px;background:#2563eb24;color:#1d4ed8;font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}.breakout-modal__summary p{margin:0;font-size:.88rem;line-height:1.55}.modal-container--dark .breakout-modal__summary p{color:#e2e8f0cc}.modal-container--light .breakout-modal__summary p{color:#0f172ab8}.breakout-modal__field{display:flex;flex-direction:column;gap:8px}.breakout-modal__field label{font-size:.9rem;font-weight:700}.breakout-modal__input{border-radius:14px;border:1px solid rgba(148,163,184,.24);padding:10px 12px;background:#ffffffbd}.breakout-modal__actions,.breakout-modal__footer{display:flex;gap:10px;flex-wrap:wrap}.breakout-modal__footer--embedded{margin-top:auto;padding-top:4px}.breakout-modal__footer--embedded .breakout-modal__button{flex:1 1 160px;justify-content:center}.breakout-modal__button{border:none;border-radius:999px;padding:10px 16px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;gap:8px}.breakout-modal__button--primary{background:linear-gradient(135deg,#2563eb,#1d4ed8);color:#fff}.breakout-modal__button--secondary{background:#47556924;color:inherit}.breakout-modal__button--success{background:linear-gradient(135deg,#16a34a,#15803d);color:#fff}.breakout-modal__button--info{background:linear-gradient(135deg,#0891b2,#0e7490);color:#fff}.breakout-modal__button--danger{background:linear-gradient(135deg,#dc2626,#b91c1c);color:#fff}.breakout-modal__rooms{padding:12px 0;min-height:0}@media(max-width:640px){.breakout-modal__controls-card{padding:14px}.breakout-modal__footer--embedded .breakout-modal__button,.breakout-modal__actions .breakout-modal__button{width:100%}}\n"], dependencies: [{ kind: "ngmodule", type: CommonModule }, { kind: "directive", type: i1.NgIf, selector: "[ngIf]", inputs: ["ngIf", "ngIfThen", "ngIfElse"] }, { kind: "directive", type: i1.NgTemplateOutlet, selector: "[ngTemplateOutlet]", inputs: ["ngTemplateOutletContext", "ngTemplateOutlet", "ngTemplateOutletInjector"] }, { kind: "directive", type: i1.NgStyle, selector: "[ngStyle]", inputs: ["ngStyle"] }, { kind: "ngmodule", type: FormsModule }, { kind: "directive", type: i2$1.NgSelectOption, selector: "option", inputs: ["ngValue", "value"] }, { kind: "directive", type: i2$1.ɵNgSelectMultipleOption, selector: "option", inputs: ["ngValue", "value"] }, { kind: "directive", type: i2$1.DefaultValueAccessor, selector: "input:not([type=checkbox])[formControlName],textarea[formControlName],input:not([type=checkbox])[formControl],textarea[formControl],input:not([type=checkbox])[ngModel],textarea[ngModel],[ngDefaultControl]" }, { kind: "directive", type: i2$1.NumberValueAccessor, selector: "input[type=number][formControlName],input[type=number][formControl],input[type=number][ngModel]" }, { kind: "directive", type: i2$1.SelectControlValueAccessor, selector: "select:not([multiple])[formControlName],select:not([multiple])[formControl],select:not([multiple])[ngModel]", inputs: ["compareWith"] }, { kind: "directive", type: i2$1.NgControlStatus, selector: "[formControlName],[ngModel],[formControl]" }, { kind: "directive", type: i2$1.NgModel, selector: "[ngModel]:not([formControlName]):not([formControl])", inputs: ["name", "disabled", "ngModel", "ngModelOptions"], outputs: ["ngModelChange"], exportAs: ["ngModel"] }, { kind: "ngmodule", type: FontAwesomeModule }, { kind: "component", type: i2.FaIconComponent, selector: "fa-icon", inputs: ["icon", "title", "animation", "mask", "flip", "size", "pull", "border", "inverse", "symbol", "rotate", "fixedWidth", "transform", "a11yRole"] }, { kind: "component", type: RoomListComponent, selector: "app-room-list", inputs: ["rooms", "isDarkMode", "editingRoomIndex"], outputs: ["editRoom", "deleteRoom", "removeParticipant"] }, { kind: "component", type: EditRoomModalComponent, selector: "app-edit-room-modal", inputs: ["editRoomModalVisible", "currentRoom", "participantsRef", "currentRoomIndex", "position", "backgroundColor", "isDarkMode", "overlayStyle", "contentStyle", "customTemplate", "renderMode"], outputs: ["setEditRoomModalVisible", "addParticipant", "removeParticipant"] }] });
+    static ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "14.0.0", version: "19.2.20", type: BreakoutRoomsModal, isStandalone: true, selector: "app-breakout-rooms-modal", inputs: { isVisible: "isVisible", parameters: "parameters", position: "position", backgroundColor: "backgroundColor", isDarkMode: "isDarkMode", onBreakoutRoomsClose: "onBreakoutRoomsClose", overlayStyle: "overlayStyle", contentStyle: "contentStyle", customTemplate: "customTemplate", renderMode: "renderMode", showHeader: "showHeader" }, viewQueries: [{ propertyName: "roomsContainerRef", first: true, predicate: ["roomsContainer"], descendants: true }], usesOnChanges: true, ngImport: i0, template: "<ng-container *ngIf=\"isVisibleState() && customTemplate\">\r\n  <ng-container\r\n    *ngTemplateOutlet=\"\r\n      customTemplate;\r\n      context: {\r\n        isVisible: isVisibleState(),\r\n        parameters: parameters,\r\n        position: position,\r\n        backgroundColor: backgroundColor,\r\n        onBreakoutRoomsClose: onBreakoutRoomsClose\r\n      }\r\n    \"\r\n  >\r\n  </ng-container>\r\n</ng-container>\r\n\r\n<div\r\n  *ngIf=\"isVisibleState() && !customTemplate\"\r\n  class=\"modal-container\"\r\n  [class.modal-container--dark]=\"resolvedIsDarkMode\"\r\n  [class.modal-container--light]=\"!resolvedIsDarkMode\"\r\n  [ngStyle]=\"getCombinedOverlayStyle()\"\r\n>\r\n  <div\r\n    class=\"modal-content breakout-modal__content\"\r\n    [class.breakout-modal__content--embedded]=\"isEmbedded()\"\r\n    [ngStyle]=\"getCombinedContentStyle()\"\r\n  >\r\n    <div *ngIf=\"showHeader\" class=\"modal-header breakout-modal__header\">\r\n      <h2>Breakout Rooms <fa-icon [icon]=\"faDoorOpen\"></fa-icon></h2>\r\n      <button class=\"close-btn\" (click)=\"onBreakoutRoomsClose()\">\r\n        <fa-icon [icon]=\"faTimes\"></fa-icon>\r\n      </button>\r\n    </div>\r\n    <hr *ngIf=\"showHeader\" class=\"breakout-modal__divider\">\r\n    <div class=\"breakout-modal__controls-card\">\r\n      <div *ngIf=\"isEmbedded()\" class=\"breakout-modal__summary\">\r\n        <span class=\"breakout-modal__summary-badge\">Shared sidebar</span>\r\n        <p>Build rooms, review assignments, then save before starting or updating breakout sessions.</p>\r\n      </div>\r\n\r\n      <div class=\"form-group breakout-modal__field\">\r\n        <label for=\"numRooms\">Number of Rooms <fa-icon [icon]=\"faUsers\"></fa-icon></label>\r\n        <input type=\"number\" class=\"form-control breakout-modal__input\" id=\"numRooms\" [(ngModel)]=\"numRooms\">\r\n      </div>\r\n\r\n      <div class=\"form-group breakout-modal__actions\">\r\n        <button class=\"btn breakout-modal__button breakout-modal__button--primary\" (click)=\"handleRandomAssign()\">Random Assign <fa-icon [icon]=\"faRandom\"></fa-icon></button>\r\n        <button *ngIf=\"!isEmbedded()\" class=\"btn breakout-modal__button breakout-modal__button--secondary\" (click)=\"handleManualAssign()\">Manual Assign <fa-icon [icon]=\"faHandPointer\"></fa-icon></button>\r\n        <button class=\"btn breakout-modal__button breakout-modal__button--success\" (click)=\"handleAddRoom()\">Add Room <fa-icon [icon]=\"faPlus\"></fa-icon></button>\r\n        <button *ngIf=\"!isEmbedded()\" class=\"btn breakout-modal__button breakout-modal__button--info\" (click)=\"handleSaveRooms()\">Save Rooms <fa-icon [icon]=\"faSave\"></fa-icon></button>\r\n      </div>\r\n\r\n      <div class=\"form-group breakout-modal__field\">\r\n        <label for=\"newParticipantAction\">New Participant Action <fa-icon [icon]=\"faUsers\"></fa-icon></label>\r\n        <select class=\"form-control breakout-modal__input\" id=\"newParticipantAction\" [(ngModel)]=\"newParticipantAction\">\r\n          <option value=\"autoAssignNewRoom\">Add to new room</option>\r\n          <option value=\"autoAssignAvailableRoom\">Add to open room</option>\r\n          <option value=\"manualAssign\">No action</option>\r\n        </select>\r\n      </div>\r\n    </div>\r\n\r\n    <div #roomsContainer class=\"breakout-modal__rooms\">\r\n      <app-room-list [rooms]=\"breakoutRoomsRef\" [isDarkMode]=\"resolvedIsDarkMode\" [editingRoomIndex]=\"editRoomModalVisible ? parameters.currentRoomIndex : null\" (editRoom)=\"handleEditRoom($event)\" (deleteRoom)=\"handleDeleteRoom($event)\" (removeParticipant)=\"handleRemoveParticipant($event)\"></app-room-list>\r\n    </div>\r\n\r\n    <app-breakout-timer-controls\r\n      [running]=\"parameters.breakOutRoomStarted && !parameters.breakOutRoomEnded\"\r\n      [(durationSeconds)]=\"breakoutDurationSeconds\"\r\n      selectClass=\"form-control breakout-modal__input\"\r\n      buttonClass=\"btn breakout-modal__button breakout-modal__button--info\"\r\n      (extend)=\"handleExtendTimer($event)\"\r\n    ></app-breakout-timer-controls>\r\n\r\n    <div *ngIf=\"isEmbedded()\" class=\"breakout-modal__footer breakout-modal__footer--embedded\">\r\n      <button class=\"btn breakout-modal__button breakout-modal__button--info\" (click)=\"handleSaveRooms()\">\r\n        Save <fa-icon [icon]=\"faSave\"></fa-icon>\r\n      </button>\r\n      <button *ngIf=\"startBreakoutButtonVisible\" class=\"btn breakout-modal__button breakout-modal__button--primary\" (click)=\"handleStartBreakout()\">\r\n        {{ parameters.breakOutRoomStarted && !parameters.breakOutRoomEnded ? 'Update' : 'Start' }} <fa-icon [icon]=\"parameters.breakOutRoomStarted && !parameters.breakOutRoomEnded ? faSyncAlt : faPlay\"></fa-icon>\r\n      </button>\r\n      <button *ngIf=\"stopBreakoutButtonVisible\" class=\"btn breakout-modal__button breakout-modal__button--danger\" (click)=\"handleStopBreakout()\">\r\n        End <fa-icon [icon]=\"faStop\"></fa-icon>\r\n      </button>\r\n    </div>\r\n\r\n    <div *ngIf=\"!isEmbedded() && startBreakoutButtonVisible\" class=\"breakout-modal__footer\">\r\n      <button class=\"btn breakout-modal__button breakout-modal__button--primary\" (click)=\"handleStartBreakout()\">\r\n        {{ parameters.breakOutRoomStarted && !parameters.breakOutRoomEnded ? 'Update Breakout' : 'Start Breakout' }} <fa-icon [icon]=\"parameters.breakOutRoomStarted && !parameters.breakOutRoomEnded ? faSyncAlt : faPlay\"></fa-icon>\r\n      </button>\r\n    </div>\r\n\r\n    <div *ngIf=\"!isEmbedded() && stopBreakoutButtonVisible\" class=\"breakout-modal__footer\">\r\n      <button class=\"btn breakout-modal__button breakout-modal__button--danger\" (click)=\"handleStopBreakout()\">\r\n        Stop Breakout <fa-icon [icon]=\"faStop\"></fa-icon>\r\n      </button>\r\n    </div>\r\n  </div>\r\n  <app-edit-room-modal [editRoomModalVisible]=\"editRoomModalVisible\" [currentRoom]=\"currentRoom!\" [participantsRef]=\"participantsRef\" [currentRoomIndex]=\"parameters.currentRoomIndex!\" [isDarkMode]=\"resolvedIsDarkMode\" [renderMode]=\"isEmbedded() ? 'inline' : 'modal'\" (setEditRoomModalVisible)=\"editRoomModalVisible = $event\" (addParticipant)=\"handleAddParticipant($event)\" (removeParticipant)=\"handleRemoveParticipant($event)\"></app-edit-room-modal>\r\n</div>\r\n", styles: [".modal-content.breakout-modal__content{display:flex;flex-direction:column;gap:14px}.breakout-modal__content--embedded{gap:16px;height:100%;padding-bottom:12px}.breakout-modal__header{display:flex;justify-content:space-between;align-items:center;gap:12px}.breakout-modal__header h2{margin:0;font-size:1.15rem;font-weight:800}.modal-container--dark .breakout-modal__header h2,.modal-container--dark .close-btn{color:#e2e8f0}.modal-container--light .breakout-modal__header h2,.modal-container--light .close-btn{color:#0f172a}.close-btn{width:36px;height:36px;border:none;border-radius:50%;background:#94a3b81f;cursor:pointer}.breakout-modal__divider{height:1px;border:none;margin:0;background:#94a3b838}.breakout-modal__controls-card{display:flex;flex-direction:column;gap:14px;padding:16px;border-radius:20px;border:1px solid rgba(148,163,184,.18);background:#ffffff85;box-shadow:0 16px 30px #0f172a14}.modal-container--dark .breakout-modal__controls-card{background:#0f172a61}.breakout-modal__summary{display:flex;flex-direction:column;gap:8px}.breakout-modal__summary-badge{display:inline-flex;align-items:center;width:fit-content;padding:6px 10px;border-radius:999px;background:#2563eb24;color:#1d4ed8;font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}.breakout-modal__summary p{margin:0;font-size:.88rem;line-height:1.55}.modal-container--dark .breakout-modal__summary p{color:#e2e8f0cc}.modal-container--light .breakout-modal__summary p{color:#0f172ab8}.breakout-modal__field{display:flex;flex-direction:column;gap:8px}.breakout-modal__field label{font-size:.9rem;font-weight:700}.breakout-modal__input{border-radius:14px;border:1px solid rgba(148,163,184,.24);padding:10px 12px;background:#ffffffbd}.breakout-modal__actions,.breakout-modal__footer{display:flex;gap:10px;flex-wrap:wrap}.breakout-modal__footer--embedded{margin-top:auto;padding-top:4px}.breakout-modal__footer--embedded .breakout-modal__button{flex:1 1 160px;justify-content:center}.breakout-modal__button{border:none;border-radius:999px;padding:10px 16px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;gap:8px}.breakout-modal__button--primary{background:linear-gradient(135deg,#2563eb,#1d4ed8);color:#fff}.breakout-modal__button--secondary{background:#47556924;color:inherit}.breakout-modal__button--success{background:linear-gradient(135deg,#16a34a,#15803d);color:#fff}.breakout-modal__button--info{background:linear-gradient(135deg,#0891b2,#0e7490);color:#fff}.breakout-modal__button--danger{background:linear-gradient(135deg,#dc2626,#b91c1c);color:#fff}.breakout-modal__rooms{padding:12px 0;min-height:0}@media(max-width:640px){.breakout-modal__controls-card{padding:14px}.breakout-modal__footer--embedded .breakout-modal__button,.breakout-modal__actions .breakout-modal__button{width:100%}}\n"], dependencies: [{ kind: "ngmodule", type: CommonModule }, { kind: "directive", type: i1.NgIf, selector: "[ngIf]", inputs: ["ngIf", "ngIfThen", "ngIfElse"] }, { kind: "directive", type: i1.NgTemplateOutlet, selector: "[ngTemplateOutlet]", inputs: ["ngTemplateOutletContext", "ngTemplateOutlet", "ngTemplateOutletInjector"] }, { kind: "directive", type: i1.NgStyle, selector: "[ngStyle]", inputs: ["ngStyle"] }, { kind: "ngmodule", type: FormsModule }, { kind: "directive", type: i2$1.NgSelectOption, selector: "option", inputs: ["ngValue", "value"] }, { kind: "directive", type: i2$1.ɵNgSelectMultipleOption, selector: "option", inputs: ["ngValue", "value"] }, { kind: "directive", type: i2$1.DefaultValueAccessor, selector: "input:not([type=checkbox])[formControlName],textarea[formControlName],input:not([type=checkbox])[formControl],textarea[formControl],input:not([type=checkbox])[ngModel],textarea[ngModel],[ngDefaultControl]" }, { kind: "directive", type: i2$1.NumberValueAccessor, selector: "input[type=number][formControlName],input[type=number][formControl],input[type=number][ngModel]" }, { kind: "directive", type: i2$1.SelectControlValueAccessor, selector: "select:not([multiple])[formControlName],select:not([multiple])[formControl],select:not([multiple])[ngModel]", inputs: ["compareWith"] }, { kind: "directive", type: i2$1.NgControlStatus, selector: "[formControlName],[ngModel],[formControl]" }, { kind: "directive", type: i2$1.NgModel, selector: "[ngModel]:not([formControlName]):not([formControl])", inputs: ["name", "disabled", "ngModel", "ngModelOptions"], outputs: ["ngModelChange"], exportAs: ["ngModel"] }, { kind: "ngmodule", type: FontAwesomeModule }, { kind: "component", type: i2.FaIconComponent, selector: "fa-icon", inputs: ["icon", "title", "animation", "mask", "flip", "size", "pull", "border", "inverse", "symbol", "rotate", "fixedWidth", "transform", "a11yRole"] }, { kind: "component", type: RoomListComponent, selector: "app-room-list", inputs: ["rooms", "isDarkMode", "editingRoomIndex"], outputs: ["editRoom", "deleteRoom", "removeParticipant"] }, { kind: "component", type: EditRoomModalComponent, selector: "app-edit-room-modal", inputs: ["editRoomModalVisible", "currentRoom", "participantsRef", "currentRoomIndex", "position", "backgroundColor", "isDarkMode", "overlayStyle", "contentStyle", "customTemplate", "renderMode"], outputs: ["setEditRoomModalVisible", "addParticipant", "removeParticipant"] }, { kind: "component", type: BreakoutTimerControlsComponent, selector: "app-breakout-timer-controls", inputs: ["running", "durationSeconds", "selectClass", "buttonClass"], outputs: ["durationSecondsChange", "extend"] }] });
 }
 i0.ɵɵngDeclareClassMetadata({ minVersion: "12.0.0", version: "19.2.20", ngImport: i0, type: BreakoutRoomsModal, decorators: [{
             type: Component,
@@ -18062,7 +18538,8 @@ i0.ɵɵngDeclareClassMetadata({ minVersion: "12.0.0", version: "19.2.20", ngImpo
                         FontAwesomeModule,
                         RoomListComponent,
                         EditRoomModalComponent,
-                    ], template: "<ng-container *ngIf=\"isVisibleState() && customTemplate\">\r\n  <ng-container\r\n    *ngTemplateOutlet=\"\r\n      customTemplate;\r\n      context: {\r\n        isVisible: isVisibleState(),\r\n        parameters: parameters,\r\n        position: position,\r\n        backgroundColor: backgroundColor,\r\n        onBreakoutRoomsClose: onBreakoutRoomsClose\r\n      }\r\n    \"\r\n  >\r\n  </ng-container>\r\n</ng-container>\r\n\r\n<div\r\n  *ngIf=\"isVisibleState() && !customTemplate\"\r\n  class=\"modal-container\"\r\n  [class.modal-container--dark]=\"resolvedIsDarkMode\"\r\n  [class.modal-container--light]=\"!resolvedIsDarkMode\"\r\n  [ngStyle]=\"getCombinedOverlayStyle()\"\r\n>\r\n  <div\r\n    class=\"modal-content breakout-modal__content\"\r\n    [class.breakout-modal__content--embedded]=\"isEmbedded()\"\r\n    [ngStyle]=\"getCombinedContentStyle()\"\r\n  >\r\n    <div *ngIf=\"showHeader\" class=\"modal-header breakout-modal__header\">\r\n      <h2>Breakout Rooms <fa-icon [icon]=\"faDoorOpen\"></fa-icon></h2>\r\n      <button class=\"close-btn\" (click)=\"onBreakoutRoomsClose()\">\r\n        <fa-icon [icon]=\"faTimes\"></fa-icon>\r\n      </button>\r\n    </div>\r\n    <hr *ngIf=\"showHeader\" class=\"breakout-modal__divider\">\r\n    <div class=\"breakout-modal__controls-card\">\r\n      <div *ngIf=\"isEmbedded()\" class=\"breakout-modal__summary\">\r\n        <span class=\"breakout-modal__summary-badge\">Shared sidebar</span>\r\n        <p>Build rooms, review assignments, then save before starting or updating breakout sessions.</p>\r\n      </div>\r\n\r\n      <div class=\"form-group breakout-modal__field\">\r\n        <label for=\"numRooms\">Number of Rooms <fa-icon [icon]=\"faUsers\"></fa-icon></label>\r\n        <input type=\"number\" class=\"form-control breakout-modal__input\" id=\"numRooms\" [(ngModel)]=\"numRooms\">\r\n      </div>\r\n\r\n      <div class=\"form-group breakout-modal__actions\">\r\n        <button class=\"btn breakout-modal__button breakout-modal__button--primary\" (click)=\"handleRandomAssign()\">Random Assign <fa-icon [icon]=\"faRandom\"></fa-icon></button>\r\n        <button *ngIf=\"!isEmbedded()\" class=\"btn breakout-modal__button breakout-modal__button--secondary\" (click)=\"handleManualAssign()\">Manual Assign <fa-icon [icon]=\"faHandPointer\"></fa-icon></button>\r\n        <button class=\"btn breakout-modal__button breakout-modal__button--success\" (click)=\"handleAddRoom()\">Add Room <fa-icon [icon]=\"faPlus\"></fa-icon></button>\r\n        <button *ngIf=\"!isEmbedded()\" class=\"btn breakout-modal__button breakout-modal__button--info\" (click)=\"handleSaveRooms()\">Save Rooms <fa-icon [icon]=\"faSave\"></fa-icon></button>\r\n      </div>\r\n\r\n      <div class=\"form-group breakout-modal__field\">\r\n        <label for=\"newParticipantAction\">New Participant Action <fa-icon [icon]=\"faUsers\"></fa-icon></label>\r\n        <select class=\"form-control breakout-modal__input\" id=\"newParticipantAction\" [(ngModel)]=\"newParticipantAction\">\r\n          <option value=\"autoAssignNewRoom\">Add to new room</option>\r\n          <option value=\"autoAssignAvailableRoom\">Add to open room</option>\r\n          <option value=\"manualAssign\">No action</option>\r\n        </select>\r\n      </div>\r\n    </div>\r\n\r\n    <div #roomsContainer class=\"breakout-modal__rooms\">\r\n      <app-room-list [rooms]=\"breakoutRoomsRef\" [isDarkMode]=\"resolvedIsDarkMode\" [editingRoomIndex]=\"editRoomModalVisible ? parameters.currentRoomIndex : null\" (editRoom)=\"handleEditRoom($event)\" (deleteRoom)=\"handleDeleteRoom($event)\" (removeParticipant)=\"handleRemoveParticipant($event)\"></app-room-list>\r\n    </div>\r\n\r\n    <div *ngIf=\"isEmbedded()\" class=\"breakout-modal__footer breakout-modal__footer--embedded\">\r\n      <button class=\"btn breakout-modal__button breakout-modal__button--info\" (click)=\"handleSaveRooms()\">\r\n        Save <fa-icon [icon]=\"faSave\"></fa-icon>\r\n      </button>\r\n      <button *ngIf=\"startBreakoutButtonVisible\" class=\"btn breakout-modal__button breakout-modal__button--primary\" (click)=\"handleStartBreakout()\">\r\n        {{ parameters.breakOutRoomStarted && !parameters.breakOutRoomEnded ? 'Update' : 'Start' }} <fa-icon [icon]=\"parameters.breakOutRoomStarted && !parameters.breakOutRoomEnded ? faSyncAlt : faPlay\"></fa-icon>\r\n      </button>\r\n      <button *ngIf=\"stopBreakoutButtonVisible\" class=\"btn breakout-modal__button breakout-modal__button--danger\" (click)=\"handleStopBreakout()\">\r\n        End <fa-icon [icon]=\"faStop\"></fa-icon>\r\n      </button>\r\n    </div>\r\n\r\n    <div *ngIf=\"!isEmbedded() && startBreakoutButtonVisible\" class=\"breakout-modal__footer\">\r\n      <button class=\"btn breakout-modal__button breakout-modal__button--primary\" (click)=\"handleStartBreakout()\">\r\n        {{ parameters.breakOutRoomStarted && !parameters.breakOutRoomEnded ? 'Update Breakout' : 'Start Breakout' }} <fa-icon [icon]=\"parameters.breakOutRoomStarted && !parameters.breakOutRoomEnded ? faSyncAlt : faPlay\"></fa-icon>\r\n      </button>\r\n    </div>\r\n\r\n    <div *ngIf=\"!isEmbedded() && stopBreakoutButtonVisible\" class=\"breakout-modal__footer\">\r\n      <button class=\"btn breakout-modal__button breakout-modal__button--danger\" (click)=\"handleStopBreakout()\">\r\n        Stop Breakout <fa-icon [icon]=\"faStop\"></fa-icon>\r\n      </button>\r\n    </div>\r\n  </div>\r\n  <app-edit-room-modal [editRoomModalVisible]=\"editRoomModalVisible\" [currentRoom]=\"currentRoom!\" [participantsRef]=\"participantsRef\" [currentRoomIndex]=\"parameters.currentRoomIndex!\" [isDarkMode]=\"resolvedIsDarkMode\" [renderMode]=\"isEmbedded() ? 'inline' : 'modal'\" (setEditRoomModalVisible)=\"editRoomModalVisible = $event\" (addParticipant)=\"handleAddParticipant($event)\" (removeParticipant)=\"handleRemoveParticipant($event)\"></app-edit-room-modal>\r\n</div>\r\n", styles: [".modal-content.breakout-modal__content{display:flex;flex-direction:column;gap:14px}.breakout-modal__content--embedded{gap:16px;height:100%;padding-bottom:12px}.breakout-modal__header{display:flex;justify-content:space-between;align-items:center;gap:12px}.breakout-modal__header h2{margin:0;font-size:1.15rem;font-weight:800}.modal-container--dark .breakout-modal__header h2,.modal-container--dark .close-btn{color:#e2e8f0}.modal-container--light .breakout-modal__header h2,.modal-container--light .close-btn{color:#0f172a}.close-btn{width:36px;height:36px;border:none;border-radius:50%;background:#94a3b81f;cursor:pointer}.breakout-modal__divider{height:1px;border:none;margin:0;background:#94a3b838}.breakout-modal__controls-card{display:flex;flex-direction:column;gap:14px;padding:16px;border-radius:20px;border:1px solid rgba(148,163,184,.18);background:#ffffff85;box-shadow:0 16px 30px #0f172a14}.modal-container--dark .breakout-modal__controls-card{background:#0f172a61}.breakout-modal__summary{display:flex;flex-direction:column;gap:8px}.breakout-modal__summary-badge{display:inline-flex;align-items:center;width:fit-content;padding:6px 10px;border-radius:999px;background:#2563eb24;color:#1d4ed8;font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}.breakout-modal__summary p{margin:0;font-size:.88rem;line-height:1.55}.modal-container--dark .breakout-modal__summary p{color:#e2e8f0cc}.modal-container--light .breakout-modal__summary p{color:#0f172ab8}.breakout-modal__field{display:flex;flex-direction:column;gap:8px}.breakout-modal__field label{font-size:.9rem;font-weight:700}.breakout-modal__input{border-radius:14px;border:1px solid rgba(148,163,184,.24);padding:10px 12px;background:#ffffffbd}.breakout-modal__actions,.breakout-modal__footer{display:flex;gap:10px;flex-wrap:wrap}.breakout-modal__footer--embedded{margin-top:auto;padding-top:4px}.breakout-modal__footer--embedded .breakout-modal__button{flex:1 1 160px;justify-content:center}.breakout-modal__button{border:none;border-radius:999px;padding:10px 16px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;gap:8px}.breakout-modal__button--primary{background:linear-gradient(135deg,#2563eb,#1d4ed8);color:#fff}.breakout-modal__button--secondary{background:#47556924;color:inherit}.breakout-modal__button--success{background:linear-gradient(135deg,#16a34a,#15803d);color:#fff}.breakout-modal__button--info{background:linear-gradient(135deg,#0891b2,#0e7490);color:#fff}.breakout-modal__button--danger{background:linear-gradient(135deg,#dc2626,#b91c1c);color:#fff}.breakout-modal__rooms{padding:12px 0;min-height:0}@media(max-width:640px){.breakout-modal__controls-card{padding:14px}.breakout-modal__footer--embedded .breakout-modal__button,.breakout-modal__actions .breakout-modal__button{width:100%}}\n"] }]
+                        BreakoutTimerControlsComponent,
+                    ], template: "<ng-container *ngIf=\"isVisibleState() && customTemplate\">\r\n  <ng-container\r\n    *ngTemplateOutlet=\"\r\n      customTemplate;\r\n      context: {\r\n        isVisible: isVisibleState(),\r\n        parameters: parameters,\r\n        position: position,\r\n        backgroundColor: backgroundColor,\r\n        onBreakoutRoomsClose: onBreakoutRoomsClose\r\n      }\r\n    \"\r\n  >\r\n  </ng-container>\r\n</ng-container>\r\n\r\n<div\r\n  *ngIf=\"isVisibleState() && !customTemplate\"\r\n  class=\"modal-container\"\r\n  [class.modal-container--dark]=\"resolvedIsDarkMode\"\r\n  [class.modal-container--light]=\"!resolvedIsDarkMode\"\r\n  [ngStyle]=\"getCombinedOverlayStyle()\"\r\n>\r\n  <div\r\n    class=\"modal-content breakout-modal__content\"\r\n    [class.breakout-modal__content--embedded]=\"isEmbedded()\"\r\n    [ngStyle]=\"getCombinedContentStyle()\"\r\n  >\r\n    <div *ngIf=\"showHeader\" class=\"modal-header breakout-modal__header\">\r\n      <h2>Breakout Rooms <fa-icon [icon]=\"faDoorOpen\"></fa-icon></h2>\r\n      <button class=\"close-btn\" (click)=\"onBreakoutRoomsClose()\">\r\n        <fa-icon [icon]=\"faTimes\"></fa-icon>\r\n      </button>\r\n    </div>\r\n    <hr *ngIf=\"showHeader\" class=\"breakout-modal__divider\">\r\n    <div class=\"breakout-modal__controls-card\">\r\n      <div *ngIf=\"isEmbedded()\" class=\"breakout-modal__summary\">\r\n        <span class=\"breakout-modal__summary-badge\">Shared sidebar</span>\r\n        <p>Build rooms, review assignments, then save before starting or updating breakout sessions.</p>\r\n      </div>\r\n\r\n      <div class=\"form-group breakout-modal__field\">\r\n        <label for=\"numRooms\">Number of Rooms <fa-icon [icon]=\"faUsers\"></fa-icon></label>\r\n        <input type=\"number\" class=\"form-control breakout-modal__input\" id=\"numRooms\" [(ngModel)]=\"numRooms\">\r\n      </div>\r\n\r\n      <div class=\"form-group breakout-modal__actions\">\r\n        <button class=\"btn breakout-modal__button breakout-modal__button--primary\" (click)=\"handleRandomAssign()\">Random Assign <fa-icon [icon]=\"faRandom\"></fa-icon></button>\r\n        <button *ngIf=\"!isEmbedded()\" class=\"btn breakout-modal__button breakout-modal__button--secondary\" (click)=\"handleManualAssign()\">Manual Assign <fa-icon [icon]=\"faHandPointer\"></fa-icon></button>\r\n        <button class=\"btn breakout-modal__button breakout-modal__button--success\" (click)=\"handleAddRoom()\">Add Room <fa-icon [icon]=\"faPlus\"></fa-icon></button>\r\n        <button *ngIf=\"!isEmbedded()\" class=\"btn breakout-modal__button breakout-modal__button--info\" (click)=\"handleSaveRooms()\">Save Rooms <fa-icon [icon]=\"faSave\"></fa-icon></button>\r\n      </div>\r\n\r\n      <div class=\"form-group breakout-modal__field\">\r\n        <label for=\"newParticipantAction\">New Participant Action <fa-icon [icon]=\"faUsers\"></fa-icon></label>\r\n        <select class=\"form-control breakout-modal__input\" id=\"newParticipantAction\" [(ngModel)]=\"newParticipantAction\">\r\n          <option value=\"autoAssignNewRoom\">Add to new room</option>\r\n          <option value=\"autoAssignAvailableRoom\">Add to open room</option>\r\n          <option value=\"manualAssign\">No action</option>\r\n        </select>\r\n      </div>\r\n    </div>\r\n\r\n    <div #roomsContainer class=\"breakout-modal__rooms\">\r\n      <app-room-list [rooms]=\"breakoutRoomsRef\" [isDarkMode]=\"resolvedIsDarkMode\" [editingRoomIndex]=\"editRoomModalVisible ? parameters.currentRoomIndex : null\" (editRoom)=\"handleEditRoom($event)\" (deleteRoom)=\"handleDeleteRoom($event)\" (removeParticipant)=\"handleRemoveParticipant($event)\"></app-room-list>\r\n    </div>\r\n\r\n    <app-breakout-timer-controls\r\n      [running]=\"parameters.breakOutRoomStarted && !parameters.breakOutRoomEnded\"\r\n      [(durationSeconds)]=\"breakoutDurationSeconds\"\r\n      selectClass=\"form-control breakout-modal__input\"\r\n      buttonClass=\"btn breakout-modal__button breakout-modal__button--info\"\r\n      (extend)=\"handleExtendTimer($event)\"\r\n    ></app-breakout-timer-controls>\r\n\r\n    <div *ngIf=\"isEmbedded()\" class=\"breakout-modal__footer breakout-modal__footer--embedded\">\r\n      <button class=\"btn breakout-modal__button breakout-modal__button--info\" (click)=\"handleSaveRooms()\">\r\n        Save <fa-icon [icon]=\"faSave\"></fa-icon>\r\n      </button>\r\n      <button *ngIf=\"startBreakoutButtonVisible\" class=\"btn breakout-modal__button breakout-modal__button--primary\" (click)=\"handleStartBreakout()\">\r\n        {{ parameters.breakOutRoomStarted && !parameters.breakOutRoomEnded ? 'Update' : 'Start' }} <fa-icon [icon]=\"parameters.breakOutRoomStarted && !parameters.breakOutRoomEnded ? faSyncAlt : faPlay\"></fa-icon>\r\n      </button>\r\n      <button *ngIf=\"stopBreakoutButtonVisible\" class=\"btn breakout-modal__button breakout-modal__button--danger\" (click)=\"handleStopBreakout()\">\r\n        End <fa-icon [icon]=\"faStop\"></fa-icon>\r\n      </button>\r\n    </div>\r\n\r\n    <div *ngIf=\"!isEmbedded() && startBreakoutButtonVisible\" class=\"breakout-modal__footer\">\r\n      <button class=\"btn breakout-modal__button breakout-modal__button--primary\" (click)=\"handleStartBreakout()\">\r\n        {{ parameters.breakOutRoomStarted && !parameters.breakOutRoomEnded ? 'Update Breakout' : 'Start Breakout' }} <fa-icon [icon]=\"parameters.breakOutRoomStarted && !parameters.breakOutRoomEnded ? faSyncAlt : faPlay\"></fa-icon>\r\n      </button>\r\n    </div>\r\n\r\n    <div *ngIf=\"!isEmbedded() && stopBreakoutButtonVisible\" class=\"breakout-modal__footer\">\r\n      <button class=\"btn breakout-modal__button breakout-modal__button--danger\" (click)=\"handleStopBreakout()\">\r\n        Stop Breakout <fa-icon [icon]=\"faStop\"></fa-icon>\r\n      </button>\r\n    </div>\r\n  </div>\r\n  <app-edit-room-modal [editRoomModalVisible]=\"editRoomModalVisible\" [currentRoom]=\"currentRoom!\" [participantsRef]=\"participantsRef\" [currentRoomIndex]=\"parameters.currentRoomIndex!\" [isDarkMode]=\"resolvedIsDarkMode\" [renderMode]=\"isEmbedded() ? 'inline' : 'modal'\" (setEditRoomModalVisible)=\"editRoomModalVisible = $event\" (addParticipant)=\"handleAddParticipant($event)\" (removeParticipant)=\"handleRemoveParticipant($event)\"></app-edit-room-modal>\r\n</div>\r\n", styles: [".modal-content.breakout-modal__content{display:flex;flex-direction:column;gap:14px}.breakout-modal__content--embedded{gap:16px;height:100%;padding-bottom:12px}.breakout-modal__header{display:flex;justify-content:space-between;align-items:center;gap:12px}.breakout-modal__header h2{margin:0;font-size:1.15rem;font-weight:800}.modal-container--dark .breakout-modal__header h2,.modal-container--dark .close-btn{color:#e2e8f0}.modal-container--light .breakout-modal__header h2,.modal-container--light .close-btn{color:#0f172a}.close-btn{width:36px;height:36px;border:none;border-radius:50%;background:#94a3b81f;cursor:pointer}.breakout-modal__divider{height:1px;border:none;margin:0;background:#94a3b838}.breakout-modal__controls-card{display:flex;flex-direction:column;gap:14px;padding:16px;border-radius:20px;border:1px solid rgba(148,163,184,.18);background:#ffffff85;box-shadow:0 16px 30px #0f172a14}.modal-container--dark .breakout-modal__controls-card{background:#0f172a61}.breakout-modal__summary{display:flex;flex-direction:column;gap:8px}.breakout-modal__summary-badge{display:inline-flex;align-items:center;width:fit-content;padding:6px 10px;border-radius:999px;background:#2563eb24;color:#1d4ed8;font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase}.breakout-modal__summary p{margin:0;font-size:.88rem;line-height:1.55}.modal-container--dark .breakout-modal__summary p{color:#e2e8f0cc}.modal-container--light .breakout-modal__summary p{color:#0f172ab8}.breakout-modal__field{display:flex;flex-direction:column;gap:8px}.breakout-modal__field label{font-size:.9rem;font-weight:700}.breakout-modal__input{border-radius:14px;border:1px solid rgba(148,163,184,.24);padding:10px 12px;background:#ffffffbd}.breakout-modal__actions,.breakout-modal__footer{display:flex;gap:10px;flex-wrap:wrap}.breakout-modal__footer--embedded{margin-top:auto;padding-top:4px}.breakout-modal__footer--embedded .breakout-modal__button{flex:1 1 160px;justify-content:center}.breakout-modal__button{border:none;border-radius:999px;padding:10px 16px;font-weight:700;display:inline-flex;align-items:center;justify-content:center;gap:8px}.breakout-modal__button--primary{background:linear-gradient(135deg,#2563eb,#1d4ed8);color:#fff}.breakout-modal__button--secondary{background:#47556924;color:inherit}.breakout-modal__button--success{background:linear-gradient(135deg,#16a34a,#15803d);color:#fff}.breakout-modal__button--info{background:linear-gradient(135deg,#0891b2,#0e7490);color:#fff}.breakout-modal__button--danger{background:linear-gradient(135deg,#dc2626,#b91c1c);color:#fff}.breakout-modal__rooms{padding:12px 0;min-height:0}@media(max-width:640px){.breakout-modal__controls-card{padding:14px}.breakout-modal__footer--embedded .breakout-modal__button,.breakout-modal__actions .breakout-modal__button{width:100%}}\n"] }]
         }], propDecorators: { isVisible: [{
                 type: Input
             }], parameters: [{
@@ -22267,6 +22744,11 @@ class Pagination {
             class="pagination__badge pagination__badge--star"
             [icon]="faStar"
           ></fa-icon>
+          <app-breakout-countdown
+            *ngIf="isBreakoutRoom(item) && isCurrentBreakoutRoom(item)"
+            class="pagination__badge"
+            fontSize="0.8em"
+          ></app-breakout-countdown>
         </button>
       </ng-container>
       <button
@@ -22281,11 +22763,11 @@ class Pagination {
         <fa-icon [icon]="direction === 'vertical' ? faChevronDown : faChevronRight"></fa-icon>
       </button>
     </div>
-  `, isInline: true, styles: [".pagination{display:flex;align-items:center;justify-content:center;box-sizing:border-box;gap:6px;padding:2px 6px;border-radius:14px;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;backdrop-filter:blur(12px);box-shadow:0 8px 18px #0f172a24}.pagination::-webkit-scrollbar{display:none}.pagination__button{min-width:30px;height:30px;padding:0 9px;display:inline-flex;align-items:center;justify-content:center;gap:6px;border:none;border-radius:12px;cursor:pointer;transition:transform .16s ease,box-shadow .16s ease,background-color .16s ease;flex:0 0 auto}.pagination__button--active{transform:translateY(-1px)}.pagination__label{font-family:var(--ms-modern-font-family, \"Segoe UI\", \"Aptos\", \"Trebuchet MS\", sans-serif);font-size:.76rem;font-weight:800;letter-spacing:.04em;white-space:nowrap}.pagination__badge{font-size:.72rem}.pagination__badge--star{color:#f59e0b}.pagination__button--arrow{min-width:28px;width:28px;padding:0;background:transparent;box-shadow:none}.pagination__room-icon{font-size:.74rem}\n"], dependencies: [{ kind: "ngmodule", type: CommonModule }, { kind: "directive", type: i1.NgClass, selector: "[ngClass]", inputs: ["class", "ngClass"] }, { kind: "directive", type: i1.NgForOf, selector: "[ngFor][ngForOf]", inputs: ["ngForOf", "ngForTrackBy", "ngForTemplate"] }, { kind: "directive", type: i1.NgIf, selector: "[ngIf]", inputs: ["ngIf", "ngIfThen", "ngIfElse"] }, { kind: "directive", type: i1.NgStyle, selector: "[ngStyle]", inputs: ["ngStyle"] }, { kind: "ngmodule", type: FontAwesomeModule }, { kind: "component", type: i2.FaIconComponent, selector: "fa-icon", inputs: ["icon", "title", "animation", "mask", "flip", "size", "pull", "border", "inverse", "symbol", "rotate", "fixedWidth", "transform", "a11yRole"] }] });
+  `, isInline: true, styles: [".pagination{display:flex;align-items:center;justify-content:center;box-sizing:border-box;gap:6px;padding:2px 6px;border-radius:14px;overflow-x:auto;overflow-y:hidden;scrollbar-width:none;backdrop-filter:blur(12px);box-shadow:0 8px 18px #0f172a24}.pagination::-webkit-scrollbar{display:none}.pagination__button{min-width:30px;height:30px;padding:0 9px;display:inline-flex;align-items:center;justify-content:center;gap:6px;border:none;border-radius:12px;cursor:pointer;transition:transform .16s ease,box-shadow .16s ease,background-color .16s ease;flex:0 0 auto}.pagination__button--active{transform:translateY(-1px)}.pagination__label{font-family:var(--ms-modern-font-family, \"Segoe UI\", \"Aptos\", \"Trebuchet MS\", sans-serif);font-size:.76rem;font-weight:800;letter-spacing:.04em;white-space:nowrap}.pagination__badge{font-size:.72rem}.pagination__badge--star{color:#f59e0b}.pagination__button--arrow{min-width:28px;width:28px;padding:0;background:transparent;box-shadow:none}.pagination__room-icon{font-size:.74rem}\n"], dependencies: [{ kind: "ngmodule", type: CommonModule }, { kind: "directive", type: i1.NgClass, selector: "[ngClass]", inputs: ["class", "ngClass"] }, { kind: "directive", type: i1.NgForOf, selector: "[ngFor][ngForOf]", inputs: ["ngForOf", "ngForTrackBy", "ngForTemplate"] }, { kind: "directive", type: i1.NgIf, selector: "[ngIf]", inputs: ["ngIf", "ngIfThen", "ngIfElse"] }, { kind: "directive", type: i1.NgStyle, selector: "[ngStyle]", inputs: ["ngStyle"] }, { kind: "ngmodule", type: FontAwesomeModule }, { kind: "component", type: i2.FaIconComponent, selector: "fa-icon", inputs: ["icon", "title", "animation", "mask", "flip", "size", "pull", "border", "inverse", "symbol", "rotate", "fixedWidth", "transform", "a11yRole"] }, { kind: "component", type: BreakoutCountdownComponent, selector: "app-breakout-countdown", inputs: ["prefix", "fontSize"] }] });
 }
 i0.ɵɵngDeclareClassMetadata({ minVersion: "12.0.0", version: "19.2.20", ngImport: i0, type: Pagination, decorators: [{
             type: Component,
-            args: [{ selector: 'app-pagination', imports: [CommonModule, FontAwesomeModule], template: `
+            args: [{ selector: 'app-pagination', imports: [CommonModule, FontAwesomeModule, BreakoutCountdownComponent], template: `
     <div class="pagination" [ngStyle]="getContainerStyle()">
       <button
         *ngIf="shouldShowNavigationArrows()"
@@ -22334,6 +22816,11 @@ i0.ɵɵngDeclareClassMetadata({ minVersion: "12.0.0", version: "19.2.20", ngImpo
             class="pagination__badge pagination__badge--star"
             [icon]="faStar"
           ></fa-icon>
+          <app-breakout-countdown
+            *ngIf="isBreakoutRoom(item) && isCurrentBreakoutRoom(item)"
+            class="pagination__badge"
+            fontSize="0.8em"
+          ></app-breakout-countdown>
         </button>
       </ng-container>
       <button
@@ -26220,7 +26707,7 @@ class PreJoinPage {
         catch (error) {
             this.parameters.updateIsLoadingModalVisible(false);
             this.pending.next(false);
-            this.error = `Unable to connect. ${error.message}`;
+            this.error = describeMediaSocketError(error, `Unable to connect. ${error.message}`);
         }
     }
     static ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "19.2.20", ngImport: i0, type: PreJoinPage, deps: [{ token: i2$1.FormBuilder }, { token: 'parameters', optional: true }, { token: 'credentials', optional: true }, { token: 'localLink', optional: true }, { token: 'connectMediaSFU', optional: true }, { token: 'returnUI', optional: true }, { token: 'noUIPreJoinOptions', optional: true }, { token: 'createMediaSFURoom', optional: true }, { token: 'joinMediaSFURoom', optional: true }, { token: CheckLimitsAndMakeRequest }, { token: CreateRoomOnMediaSFU }, { token: JoinRoomOnMediaSFU }], target: i0.ɵɵFactoryTarget.Component });
@@ -26614,14 +27101,19 @@ class WelcomePage {
             }
         }
         catch (error) {
+            // Say why (rejected credentials, no minutes, offline, unreachable) instead of a generic failure.
             this.parameters.showAlert?.({
-                message: 'Unable to connect. Check your credentials and try again.',
+                message: describeMediaSocketError(error),
                 type: 'danger',
-                duration: 3000,
+                duration: isMediaSocketConnectError(error) ? 6000 : 3000,
             });
-            unsuccessfulAttempts += 1;
-            this.cookieService.set('unsuccessfulAttempts', unsuccessfulAttempts.toString());
-            this.cookieService.set('lastRequestTimestamp', Date.now().toString());
+            // Only a refusal or an unknown failure counts toward the attempt limit; a device/network problem is not a
+            // credential guess.
+            if (!isNetworkOnlyMediaSocketError(error)) {
+                unsuccessfulAttempts += 1;
+                this.cookieService.set('unsuccessfulAttempts', unsuccessfulAttempts.toString());
+                this.cookieService.set('lastRequestTimestamp', Date.now().toString());
+            }
             this.parameters.updateIsLoadingModalVisible(false);
         }
     }
@@ -26741,6 +27233,490 @@ i0.ɵɵngDeclareClassMetadata({ minVersion: "12.0.0", version: "19.2.20", ngImpo
                 }] }] });
 
 /**
+ * Translation language capabilities.
+ *
+ * GENERATED FILE - do not edit by hand. Regenerated from MediaSFU's translation language
+ * measurements (measured 2026-10-20).
+ *
+ * Each language is rated three ways, per managed preset and per measured provider:
+ * - speak:    how well a speaker who sets this language is transcribed (speech-to-text)
+ * - captions: how well translated captions read in this language (translation model)
+ * - voice:    whether translated speech in this language uses a natural voice (text-to-speech)
+ *
+ * Use listenerGroup() to group listener languages, speakerListing() to build speaker lists,
+ * and AUTO_DETECT_LANGUAGES to decide when automatic language detection is reliable.
+ */
+const LANGUAGE_CAPABILITIES_MEASURED_AT = '2026-10-20';
+/** Languages covered by the measurement, in table order. */
+const MEASURED_LANGUAGE_CODES = [
+    'en', 'es', 'fr', 'de', 'it', 'pt', 'ru', 'zh', 'ja', 'ko', 'ar', 'hi', 'bn', 'pa', 'te', 'mr', 'ta', 'ur',
+    'gu', 'kn', 'ml', 'ne', 'si', 'nl', 'pl', 'tr', 'cs', 'el', 'hu', 'ro', 'sv', 'da', 'fi', 'no', 'sk', 'uk',
+    'bg', 'hr', 'et', 'lt', 'lv', 'sl', 'sr', 'bs', 'mk', 'is', 'ga', 'cy', 'mt', 'lb', 'sq', 'be', 'he', 'fa',
+    'ps', 'ku', 'vi', 'th', 'id', 'ms', 'tl', 'km', 'lo', 'my', 'sw', 'yo', 'ig', 'ha', 'zu', 'xh', 'af', 'st',
+    'tn', 'sn', 'am', 'so', 'rw', 'mg', 'ny', 'ee', 'tw', 'gaa', 'ka', 'hy', 'az', 'eu', 'gl', 'ca', 'la', 'eo',
+    'kk', 'tg', 'ky', 'tk', 'mn', 'uz',
+];
+/** Provider stacks behind the managed presets. */
+const LANGUAGE_CAPABILITY_PRESET_STACKS = {
+    system: { stt: 'deepgram:nova-3', llm: 'groq:openai/gpt-oss-120b:low', llmFallback: 'gemini:gemini-3.5-flash-lite', tts: 'default' },
+    demo: { stt: 'deepgram:nova-3', llm: 'groq:openai/gpt-oss-20b', tts: 'default' },
+};
+const LISTENER_GROUP_LABELS = {
+    'natural-voice': 'Natural voice',
+    'captions-basic-voice': 'Captions + basic voice',
+    'captions-only': 'Captions only',
+    'captions-preview': 'Captions (preview)',
+    hidden: 'Not available',
+};
+const LISTENER_GROUP_NOTES = {
+    'natural-voice': 'Translated voice and captions',
+    'captions-basic-voice': 'Captions, with a simpler voice',
+    'captions-only': 'Live captions in your language',
+    'captions-preview': 'Early caption support',
+    hidden: '',
+};
+const GENDER_SETS = {
+    fm: ['female', 'male'],
+    f: ['female'],
+    m: ['male'],
+    n: ['neutral'],
+};
+const voiceRows = (rows) => {
+    const out = {};
+    for (const [code, [voice, genders]] of Object.entries(rows)) {
+        out[code] = genders && GENDER_SETS[genders] ? { voice, genders: GENDER_SETS[genders] } : { voice };
+    }
+    return out;
+};
+/** Measured tiers per provider id, then language code. Used to rate custom provider stacks. */
+const PROVIDER_CAPABILITIES = {
+    stt: {
+        'deepgram:nova-3': {
+            en: 'excellent', es: 'excellent', fr: 'good', de: 'excellent', it: 'excellent', pt: 'excellent',
+            ru: 'excellent', zh: 'excellent', ja: 'excellent', ko: 'good', ar: 'excellent', hi: 'excellent',
+            bn: 'good', pa: 'good', te: 'good', mr: 'basic', ta: 'basic', ur: 'excellent', gu: 'excellent',
+            kn: 'excellent', ml: 'none', ne: 'none', nl: 'excellent', pl: 'excellent', tr: 'excellent',
+            cs: 'excellent', el: 'good', hu: 'excellent', ro: 'excellent', sv: 'good', da: 'basic', fi: 'good',
+            no: 'excellent', sk: 'excellent', uk: 'excellent', bg: 'good', hr: 'excellent', et: 'excellent',
+            lt: 'good', lv: 'excellent', sl: 'excellent', sr: 'excellent', bs: 'excellent', mk: 'basic', is: 'none',
+            ga: 'none', cy: 'good', mt: 'none', lb: 'none', be: 'good', he: 'basic', fa: 'good', ps: 'basic',
+            ku: 'none', vi: 'excellent', th: 'excellent', id: 'excellent', ms: 'excellent', tl: 'excellent',
+            km: 'none', lo: 'none', my: 'none', sw: 'good', yo: 'none', ig: 'none', ha: 'none', zu: 'none',
+            xh: 'none', af: 'good', sn: 'none', am: 'none', so: 'none', ny: 'none', ka: 'good', hy: 'good',
+            az: 'none', eu: 'excellent', gl: 'excellent', ca: 'good', kk: 'excellent', tg: 'none', ky: 'none',
+            mn: 'good', uz: 'none',
+        },
+        'deepgram:nova-3:auto': {
+            en: 'excellent', es: 'excellent', fr: 'good', de: 'excellent', it: 'excellent', pt: 'excellent',
+            ru: 'excellent', zh: 'excellent', ja: 'excellent', ko: 'good', ar: 'none', hi: 'excellent', bn: 'none',
+            pa: 'none', te: 'none', mr: 'none', ta: 'none', ur: 'none', gu: 'none', kn: 'none', ml: 'none',
+            ne: 'none', nl: 'excellent', pl: 'excellent', tr: 'excellent', cs: 'excellent', el: 'good',
+            hu: 'excellent', ro: 'none', sv: 'good', da: 'basic', fi: 'good', no: 'excellent', sk: 'excellent',
+            uk: 'excellent', bg: 'good', hr: 'none', et: 'excellent', lt: 'excellent', lv: 'excellent', sl: 'none',
+            sr: 'none', bs: 'none', mk: 'none', is: 'none', ga: 'none', cy: 'none', mt: 'none', lb: 'none',
+            be: 'none', he: 'none', fa: 'none', ps: 'none', ku: 'none', vi: 'excellent', th: 'good',
+            id: 'excellent', ms: 'good', tl: 'none', km: 'none', lo: 'none', my: 'none', sw: 'none', yo: 'none',
+            ig: 'none', ha: 'none', zu: 'none', xh: 'none', af: 'none', sn: 'none', am: 'none', so: 'none',
+            ny: 'none', ka: 'none', hy: 'none', az: 'none', eu: 'none', gl: 'basic', ca: 'none', kk: 'none',
+            tg: 'none', ky: 'none', mn: 'none', uz: 'none',
+        },
+        'openai:gpt-4o-transcribe': {
+            en: 'excellent', es: 'excellent', fr: 'good', de: 'excellent', it: 'excellent', pt: 'excellent',
+            ru: 'excellent', zh: 'excellent', ja: 'excellent', ko: 'excellent', ar: 'excellent', hi: 'good',
+            bn: 'good', pa: 'good', te: 'basic', mr: 'none', ta: 'basic', ur: 'excellent', gu: 'excellent',
+            kn: 'excellent', ml: 'good', ne: 'excellent', nl: 'excellent', pl: 'excellent', tr: 'excellent',
+            cs: 'excellent', el: 'excellent', hu: 'excellent', ro: 'excellent', sv: 'excellent', da: 'excellent',
+            fi: 'excellent', no: 'excellent', sk: 'excellent', uk: 'excellent', bg: 'excellent', hr: 'excellent',
+            et: 'excellent', lt: 'excellent', lv: 'excellent', sl: 'excellent', sr: 'excellent', bs: 'excellent',
+            mk: 'excellent', is: 'excellent', ga: 'none', cy: 'basic', mt: 'good', lb: 'good', be: 'excellent',
+            he: 'good', fa: 'good', ps: 'basic', ku: 'none', vi: 'excellent', th: 'excellent', id: 'excellent',
+            ms: 'excellent', tl: 'excellent', km: 'excellent', lo: 'basic', my: 'basic', sw: 'good', yo: 'none',
+            ig: 'none', ha: 'basic', zu: 'none', xh: 'none', af: 'excellent', sn: 'none', am: 'none', so: 'none',
+            ny: 'none', ka: 'good', hy: 'excellent', az: 'excellent', eu: 'basic', gl: 'excellent', ca: 'excellent',
+            kk: 'excellent', tg: 'good', ky: 'excellent', mn: 'basic', uz: 'none',
+        },
+    },
+    llm: {
+        'openai:gpt-4o-mini': {
+            en: 'excellent', es: 'excellent', fr: 'excellent', de: 'excellent', it: 'excellent', pt: 'excellent',
+            ru: 'excellent', zh: 'excellent', ja: 'excellent', ko: 'excellent', ar: 'excellent', hi: 'excellent',
+            bn: 'good', pa: 'good', te: 'good', mr: 'excellent', ta: 'good', ur: 'excellent', gu: 'excellent',
+            kn: 'good', ml: 'excellent', ne: 'good', si: 'good', nl: 'excellent', pl: 'excellent', tr: 'excellent',
+            cs: 'excellent', el: 'excellent', hu: 'excellent', ro: 'excellent', sv: 'excellent', da: 'excellent',
+            fi: 'excellent', no: 'excellent', sk: 'excellent', uk: 'excellent', bg: 'excellent', hr: 'excellent',
+            et: 'good', lt: 'excellent', lv: 'excellent', sl: 'excellent', sr: 'excellent', bs: 'excellent',
+            mk: 'excellent', is: 'excellent', ga: 'basic', cy: 'excellent', mt: 'excellent', lb: 'good', sq: 'good',
+            be: 'excellent', he: 'excellent', fa: 'excellent', ps: 'good', ku: 'basic', vi: 'excellent',
+            th: 'excellent', id: 'good', ms: 'excellent', tl: 'excellent', km: 'basic', lo: 'none', my: 'basic',
+            sw: 'excellent', yo: 'basic', ig: 'good', ha: 'good', zu: 'basic', xh: 'good', af: 'excellent',
+            st: 'none', tn: 'none', sn: 'basic', am: 'none', so: 'good', rw: 'basic', mg: 'good', ny: 'none',
+            ee: 'none', tw: 'none', gaa: 'none', ka: 'good', hy: 'good', az: 'excellent', eu: 'good',
+            gl: 'excellent', ca: 'excellent', la: 'good', eo: 'excellent', kk: 'excellent', tg: 'good',
+            ky: 'excellent', tk: 'good', mn: 'good', uz: 'excellent',
+        },
+        'groq:openai/gpt-oss-20b': {
+            en: 'excellent', es: 'good', fr: 'excellent', de: 'excellent', it: 'excellent', pt: 'good',
+            ru: 'excellent', zh: 'excellent', ja: 'good', ko: 'excellent', ar: 'excellent', hi: 'excellent',
+            bn: 'excellent', pa: 'excellent', te: 'excellent', mr: 'excellent', ta: 'good', ur: 'good',
+            gu: 'excellent', kn: 'excellent', ml: 'excellent', ne: 'excellent', si: 'good', nl: 'excellent',
+            pl: 'basic', tr: 'basic', cs: 'excellent', el: 'excellent', hu: 'excellent', ro: 'excellent',
+            sv: 'excellent', da: 'excellent', fi: 'excellent', no: 'excellent', sk: 'good', uk: 'excellent',
+            bg: 'excellent', hr: 'good', et: 'basic', lt: 'good', lv: 'basic', sl: 'excellent', sr: 'excellent',
+            bs: 'excellent', mk: 'good', is: 'excellent', ga: 'none', cy: 'none', mt: 'basic', lb: 'none',
+            sq: 'good', be: 'good', he: 'good', fa: 'excellent', ps: 'good', ku: 'none', vi: 'good', th: 'good',
+            id: 'excellent', ms: 'excellent', tl: 'basic', km: 'none', lo: 'none', my: 'none', sw: 'good',
+            yo: 'basic', ig: 'good', ha: 'none', zu: 'basic', xh: 'basic', af: 'excellent', st: 'none', tn: 'none',
+            sn: 'basic', am: 'none', so: 'none', rw: 'basic', mg: 'basic', ny: 'none', ee: 'none', tw: 'none',
+            gaa: 'none', ka: 'good', hy: 'good', az: 'good', eu: 'good', gl: 'good', ca: 'excellent', la: 'basic',
+            eo: 'good', kk: 'excellent', tg: 'none', ky: 'excellent', tk: 'basic', mn: 'none', uz: 'basic',
+        },
+        'groq:openai/gpt-oss-20b:low': {
+            en: 'excellent', es: 'excellent', fr: 'excellent', de: 'excellent', it: 'excellent', pt: 'good',
+            ru: 'good', zh: 'excellent', ja: 'excellent', ko: 'good', ar: 'good', hi: 'excellent', bn: 'good',
+            pa: 'good', te: 'excellent', mr: 'excellent', ta: 'good', ur: 'excellent', gu: 'excellent',
+            kn: 'excellent', ml: 'excellent', ne: 'excellent', si: 'good', nl: 'excellent', pl: 'basic',
+            tr: 'basic', cs: 'excellent', el: 'good', hu: 'excellent', ro: 'good', sv: 'excellent', da: 'excellent',
+            fi: 'good', no: 'excellent', sk: 'good', uk: 'excellent', bg: 'excellent', hr: 'excellent', et: 'good',
+            lt: 'good', lv: 'basic', sl: 'good', sr: 'excellent', bs: 'excellent', mk: 'excellent', is: 'basic',
+            ga: 'none', cy: 'basic', mt: 'basic', lb: 'good', sq: 'good', be: 'excellent', he: 'good', fa: 'good',
+            ps: 'basic', ku: 'none', vi: 'good', th: 'good', id: 'good', ms: 'excellent', tl: 'excellent',
+            km: 'none', lo: 'none', my: 'none', sw: 'basic', yo: 'none', ig: 'good', ha: 'none', zu: 'basic',
+            xh: 'none', af: 'good', st: 'none', tn: 'none', sn: 'basic', am: 'none', so: 'basic', rw: 'none',
+            mg: 'good', ny: 'none', ee: 'none', tw: 'none', gaa: 'none', ka: 'basic', hy: 'good', az: 'good',
+            eu: 'basic', gl: 'basic', ca: 'good', la: 'none', eo: 'good', kk: 'excellent', tg: 'none', ky: 'good',
+            tk: 'good', mn: 'none', uz: 'good',
+        },
+        'groq:openai/gpt-oss-120b:low': {
+            en: 'excellent', es: 'excellent', fr: 'excellent', de: 'excellent', it: 'excellent', pt: 'excellent',
+            ru: 'excellent', zh: 'good', ja: 'good', ko: 'excellent', ar: 'excellent', hi: 'excellent',
+            bn: 'excellent', pa: 'basic', te: 'excellent', mr: 'excellent', ta: 'good', ur: 'good', gu: 'excellent',
+            kn: 'excellent', ml: 'excellent', ne: 'excellent', si: 'good', nl: 'excellent', pl: 'excellent',
+            tr: 'excellent', cs: 'excellent', el: 'excellent', hu: 'excellent', ro: 'good', sv: 'excellent',
+            da: 'excellent', fi: 'excellent', no: 'good', sk: 'excellent', uk: 'excellent', bg: 'excellent',
+            hr: 'excellent', et: 'excellent', lt: 'excellent', lv: 'excellent', sl: 'excellent', sr: 'excellent',
+            bs: 'excellent', mk: 'good', is: 'good', ga: 'none', cy: 'good', mt: 'good', lb: 'good', sq: 'good',
+            be: 'good', he: 'excellent', fa: 'excellent', ps: 'good', ku: 'none', vi: 'basic', th: 'excellent',
+            id: 'excellent', ms: 'excellent', tl: 'basic', km: 'none', lo: 'none', my: 'none', sw: 'good',
+            yo: 'good', ig: 'basic', ha: 'good', zu: 'basic', xh: 'basic', af: 'excellent', st: 'none', tn: 'none',
+            sn: 'basic', am: 'none', so: 'basic', rw: 'good', mg: 'basic', ny: 'none', ee: 'none', tw: 'none',
+            gaa: 'none', ka: 'good', hy: 'basic', az: 'excellent', eu: 'none', gl: 'excellent', ca: 'excellent',
+            la: 'good', eo: 'excellent', kk: 'excellent', tg: 'basic', ky: 'good', tk: 'basic', mn: 'good',
+            uz: 'good',
+        },
+        'gemini:gemini-2.5-flash-lite': {
+            en: 'excellent', es: 'excellent', fr: 'excellent', de: 'excellent', it: 'excellent', pt: 'excellent',
+            ru: 'excellent', zh: 'excellent', ja: 'good', ko: 'excellent', ar: 'excellent', hi: 'excellent',
+            bn: 'good', pa: 'basic', te: 'good', mr: 'excellent', ta: 'excellent', ur: 'good', gu: 'excellent',
+            kn: 'good', ml: 'good', ne: 'excellent', si: 'good', nl: 'excellent', pl: 'excellent', tr: 'excellent',
+            cs: 'excellent', el: 'excellent', hu: 'excellent', ro: 'good', sv: 'excellent', da: 'excellent',
+            fi: 'excellent', no: 'excellent', sk: 'excellent', uk: 'excellent', bg: 'excellent', hr: 'excellent',
+            et: 'good', lt: 'excellent', lv: 'excellent', sl: 'good', sr: 'excellent', bs: 'good', mk: 'excellent',
+            is: 'good', ga: 'excellent', cy: 'excellent', mt: 'excellent', lb: 'excellent', sq: 'excellent',
+            be: 'excellent', he: 'excellent', fa: 'excellent', ps: 'good', ku: 'good', vi: 'good', th: 'excellent',
+            id: 'excellent', ms: 'good', tl: 'good', km: 'good', lo: 'good', my: 'excellent', sw: 'good',
+            yo: 'none', ig: 'good', ha: 'excellent', zu: 'basic', xh: 'good', af: 'excellent', st: 'basic',
+            tn: 'none', sn: 'basic', am: 'basic', so: 'basic', rw: 'basic', mg: 'good', ny: 'none', ee: 'none',
+            tw: 'none', gaa: 'none', ka: 'good', hy: 'good', az: 'excellent', eu: 'basic', gl: 'excellent',
+            ca: 'excellent', la: 'excellent', eo: 'excellent', kk: 'excellent', tg: 'excellent', ky: 'excellent',
+            tk: 'excellent', mn: 'excellent', uz: 'excellent',
+        },
+        'gemini:gemini-3.5-flash-lite': {
+            en: 'excellent', es: 'excellent', fr: 'excellent', de: 'excellent', it: 'excellent', pt: 'excellent',
+            ru: 'excellent', zh: 'good', ja: 'excellent', ko: 'excellent', ar: 'excellent', hi: 'excellent',
+            bn: 'good', pa: 'excellent', te: 'excellent', mr: 'good', ta: 'good', ur: 'excellent', gu: 'excellent',
+            kn: 'excellent', ml: 'excellent', ne: 'excellent', si: 'excellent', nl: 'excellent', pl: 'excellent',
+            tr: 'excellent', cs: 'excellent', el: 'excellent', hu: 'excellent', ro: 'excellent', sv: 'excellent',
+            da: 'excellent', fi: 'excellent', no: 'excellent', sk: 'excellent', uk: 'excellent', bg: 'excellent',
+            hr: 'excellent', et: 'excellent', lt: 'excellent', lv: 'excellent', sl: 'excellent', sr: 'excellent',
+            bs: 'excellent', mk: 'excellent', is: 'excellent', ga: 'excellent', cy: 'excellent', mt: 'excellent',
+            lb: 'good', sq: 'excellent', be: 'excellent', he: 'excellent', fa: 'excellent', ps: 'good',
+            ku: 'excellent', vi: 'excellent', th: 'good', id: 'excellent', ms: 'good', tl: 'good', km: 'good',
+            lo: 'excellent', my: 'excellent', sw: 'good', yo: 'good', ig: 'good', ha: 'excellent', zu: 'good',
+            xh: 'excellent', af: 'excellent', st: 'basic', tn: 'basic', sn: 'excellent', am: 'basic',
+            so: 'excellent', rw: 'basic', mg: 'good', ny: 'good', ee: 'none', tw: 'none', gaa: 'none',
+            ka: 'excellent', hy: 'excellent', az: 'excellent', eu: 'excellent', gl: 'excellent', ca: 'excellent',
+            la: 'excellent', eo: 'excellent', kk: 'excellent', tg: 'excellent', ky: 'good', tk: 'excellent',
+            mn: 'excellent', uz: 'excellent',
+        },
+    },
+    tts: {
+        'default': voiceRows({
+            en: ['natural', 'fm'], es: ['natural', 'fm'], fr: ['natural', 'fm'], de: ['natural', 'fm'],
+            it: ['natural', 'fm'], pt: ['natural', 'fm'], ru: ['natural', 'fm'], zh: ['natural', 'fm'],
+            ja: ['natural', 'fm'], ko: ['natural', 'fm'], ar: ['natural', 'fm'], hi: ['natural', 'fm'],
+            bn: ['natural', 'fm'], pa: ['natural', 'fm'], te: ['natural', 'fm'], mr: ['natural', 'fm'],
+            ta: ['basic', 'fm'], ur: ['natural', 'fm'], gu: ['natural', 'fm'], kn: ['natural', 'fm'],
+            ml: ['basic', 'f'], ne: ['none'], si: ['unknown'], nl: ['natural', 'fm'], pl: ['natural', 'fm'],
+            tr: ['natural', 'fm'], cs: ['natural', 'fm'], el: ['natural', 'fm'], hu: ['natural', 'fm'],
+            ro: ['basic'], sv: ['natural', 'fm'], da: ['natural', 'fm'], fi: ['natural', 'fm'],
+            no: ['natural', 'fm'], sk: ['natural', 'm'], uk: ['none'], bg: ['basic'], hr: ['natural', 'fm'],
+            et: ['natural', 'fm'], lt: ['basic'], lv: ['natural', 'fm'], sl: ['basic'], sr: ['natural', 'fm'],
+            bs: ['basic'], mk: ['none'], is: ['none'], ga: ['none'], cy: ['basic'], mt: ['none'], lb: ['none'],
+            sq: ['basic'], be: ['basic'], he: ['basic', 'fm'], fa: ['natural', 'fm'], ps: ['basic'], ku: ['none'],
+            vi: ['none'], th: ['natural', 'fm'], id: ['natural', 'fm'], ms: ['natural', 'fm'],
+            tl: ['natural', 'fm'], km: ['none'], lo: ['none'], my: ['none'], sw: ['natural', 'fm'], yo: ['basic'],
+            ig: ['none'], ha: ['none'], zu: ['none'], xh: ['none'], af: ['basic', 'fm'], st: ['none'], tn: ['none'],
+            sn: ['basic'], am: ['none'], so: ['none'], rw: ['none'], mg: ['none'], ny: ['none'], ee: ['none'],
+            tw: ['none'], gaa: ['none'], ka: ['basic'], hy: ['basic'], az: ['basic', 'fm'], eu: ['basic'],
+            gl: ['basic'], ca: ['natural', 'fm'], la: ['basic'], eo: ['none'], kk: ['basic'], tg: ['none'],
+            ky: ['none'], tk: ['none'], mn: ['basic'], uz: ['none'],
+        }),
+        'openai:gpt-4o-mini-tts': voiceRows({
+            en: ['basic', 'fm'], es: ['basic', 'fm'], fr: ['basic', 'fm'], de: ['basic', 'fm'], it: ['basic', 'fm'],
+            pt: ['basic', 'fm'], ru: ['basic', 'fm'], zh: ['basic', 'fm'], ja: ['basic', 'fm'], ko: ['basic', 'fm'],
+            ar: ['basic', 'fm'], hi: ['basic', 'fm'], bn: ['none'], pa: ['none'], te: ['none'], mr: ['basic', 'fm'],
+            ta: ['basic', 'fm'], ur: ['basic', 'fm'], gu: ['none'], kn: ['basic', 'fm'], ml: ['none'],
+            ne: ['basic', 'fm'], si: ['none'], nl: ['basic', 'fm'], pl: ['basic', 'fm'], tr: ['basic', 'fm'],
+            cs: ['basic', 'fm'], el: ['basic', 'fm'], hu: ['basic', 'fm'], ro: ['basic', 'fm'], sv: ['basic', 'fm'],
+            da: ['basic', 'fm'], fi: ['basic', 'fm'], no: ['basic', 'fm'], sk: ['basic', 'fm'], uk: ['basic', 'fm'],
+            bg: ['basic', 'fm'], hr: ['basic', 'fm'], et: ['basic', 'fm'], lt: ['basic', 'fm'], lv: ['basic', 'fm'],
+            sl: ['basic', 'fm'], sr: ['basic', 'fm'], bs: ['basic', 'fm'], mk: ['basic', 'fm'], is: ['basic', 'fm'],
+            ga: ['none'], cy: ['basic', 'fm'], mt: ['none'], lb: ['none'], sq: ['none'], be: ['none', 'fm'],
+            he: ['basic', 'fm'], fa: ['basic', 'fm'], ps: ['none'], ku: ['none'], vi: ['basic', 'fm'],
+            th: ['basic', 'fm'], id: ['basic', 'fm'], ms: ['basic', 'fm'], tl: ['basic', 'fm'], km: ['none'],
+            lo: ['none'], my: ['none'], sw: ['basic', 'fm'], yo: ['none'], ig: ['none'], ha: ['none'], zu: ['none'],
+            xh: ['none'], af: ['basic', 'fm'], st: ['none'], tn: ['none'], sn: ['none'], am: ['none'], so: ['none'],
+            rw: ['none'], mg: ['none'], ny: ['none'], ee: ['none'], tw: ['none'], gaa: ['none'], ka: ['none'],
+            hy: ['basic', 'fm'], az: ['basic', 'fm'], eu: ['none'], gl: ['basic', 'fm'], ca: ['basic', 'fm'],
+            la: ['none'], eo: ['none'], kk: ['basic', 'fm'], tg: ['none'], ky: ['none'], tk: ['none'], mn: ['none'],
+            uz: ['none'],
+        }),
+        'elevenlabs:eleven_flash_v2_5': voiceRows({
+            en: ['basic', 'fm'], es: ['basic', 'fm'], fr: ['basic', 'fm'], de: ['basic', 'fm'], it: ['basic', 'fm'],
+            pt: ['basic', 'fm'], ru: ['basic', 'fm'], zh: ['none', 'fm'], ja: ['basic', 'fm'], ko: ['basic', 'fm'],
+            ar: ['basic', 'fm'], hi: ['basic', 'fm'], bn: ['none'], pa: ['none'], te: ['none'], mr: ['none'],
+            ta: ['basic', 'fm'], ur: ['none'], gu: ['none'], kn: ['none'], ml: ['none'], ne: ['none'], si: ['none'],
+            nl: ['basic', 'fm'], pl: ['basic', 'fm'], tr: ['basic', 'fm'], cs: ['basic', 'fm'], el: ['basic', 'fm'],
+            hu: ['basic', 'fm'], ro: ['basic', 'fm'], sv: ['basic', 'fm'], da: ['basic', 'fm'], fi: ['basic', 'fm'],
+            no: ['basic', 'fm'], sk: ['basic', 'fm'], uk: ['basic', 'fm'], bg: ['basic', 'fm'], hr: ['basic', 'fm'],
+            et: ['none'], lt: ['none'], lv: ['none'], sl: ['none'], sr: ['none'], bs: ['none'], mk: ['none'],
+            is: ['none'], ga: ['none'], cy: ['none'], mt: ['none'], lb: ['none'], sq: ['none'], be: ['none'],
+            he: ['none'], fa: ['none'], ps: ['none'], ku: ['none'], vi: ['basic', 'fm'], th: ['none'],
+            id: ['basic', 'fm'], ms: ['basic', 'fm'], tl: ['basic', 'fm'], km: ['none'], lo: ['none'], my: ['none'],
+            sw: ['none'], yo: ['none'], ig: ['none'], ha: ['none'], zu: ['none'], xh: ['none'], af: ['none'],
+            st: ['none'], tn: ['none'], sn: ['none'], am: ['none'], so: ['none'], rw: ['none'], mg: ['none'],
+            ny: ['none'], ee: ['none'], tw: ['none'], gaa: ['none'], ka: ['none'], hy: ['none'], az: ['none'],
+            eu: ['none'], gl: ['none'], ca: ['none'], la: ['none'], eo: ['none'], kk: ['none'], tg: ['none'],
+            ky: ['none'], tk: ['none'], mn: ['none'], uz: ['none'],
+        }),
+        'google:cloud-tts': voiceRows({
+            en: ['natural', 'fm'], es: ['natural', 'fm'], fr: ['natural', 'fm'], de: ['natural', 'fm'],
+            it: ['natural', 'fm'], pt: ['natural', 'fm'], ru: ['natural', 'fm'], zh: ['natural', 'fm'],
+            ja: ['natural', 'fm'], ko: ['natural', 'fm'], ar: ['natural', 'fm'], hi: ['natural', 'fm'],
+            bn: ['natural', 'fm'], pa: ['natural', 'fm'], te: ['natural', 'fm'], mr: ['natural', 'fm'],
+            ta: ['natural', 'fm'], ur: ['natural', 'fm'], gu: ['natural', 'fm'], kn: ['natural', 'fm'],
+            ml: ['natural', 'fm'], ne: ['none'], si: ['none'], nl: ['natural', 'fm'], pl: ['natural', 'fm'],
+            tr: ['natural', 'fm'], cs: ['natural', 'fm'], el: ['natural', 'fm'], hu: ['natural', 'fm'],
+            ro: ['natural', 'fm'], sv: ['basic', 'fm'], da: ['natural', 'fm'], fi: ['natural', 'fm'],
+            no: ['natural', 'fm'], sk: ['natural', 'fm'], uk: ['natural', 'fm'], bg: ['natural', 'fm'],
+            hr: ['natural', 'fm'], et: ['natural', 'fm'], lt: ['natural', 'fm'], lv: ['natural', 'fm'],
+            sl: ['natural', 'fm'], sr: ['natural', 'fm'], bs: ['none'], mk: ['none'], is: ['natural', 'f'],
+            ga: ['none'], cy: ['none'], mt: ['none'], lb: ['none'], sq: ['none'], be: ['none'],
+            he: ['natural', 'fm'], fa: ['none'], ps: ['none'], ku: ['none'], vi: ['natural', 'fm'],
+            th: ['natural', 'fm'], id: ['natural', 'fm'], ms: ['natural', 'fm'], tl: ['natural', 'fm'],
+            km: ['none'], lo: ['none'], my: ['none'], sw: ['natural', 'fm'], yo: ['none'], ig: ['none'],
+            ha: ['none'], zu: ['none'], xh: ['none'], af: ['natural', 'f'], st: ['none'], tn: ['none'],
+            sn: ['none'], am: ['basic', 'fm'], so: ['none'], rw: ['none'], mg: ['none'], ny: ['none'], ee: ['none'],
+            tw: ['none'], gaa: ['none'], ka: ['none'], hy: ['none'], az: ['none'], eu: ['basic', 'f'],
+            gl: ['natural', 'f'], ca: ['natural', 'f'], la: ['none'], eo: ['none'], kk: ['none'], tg: ['none'],
+            ky: ['none'], tk: ['none'], mn: ['none'], uz: ['none'],
+        }),
+    },
+};
+/** Languages that automatic language detection recognises reliably (rated good or better). */
+const AUTO_DETECT_LANGUAGES = [
+    'en', 'es', 'fr', 'de', 'it', 'pt', 'ru', 'zh', 'ja', 'ko', 'hi', 'nl', 'pl', 'tr', 'cs', 'el', 'hu', 'sv',
+    'fi', 'no', 'sk', 'uk', 'bg', 'et', 'lt', 'lv', 'vi', 'th', 'id', 'ms',
+];
+const PROVIDER_ALIASES = {
+    stt: { deepgram: 'deepgram:nova-3', 'nova-3': 'deepgram:nova-3', 'gpt-4o-transcribe': 'openai:gpt-4o-transcribe' },
+    llm: { 'gpt-4o-mini': 'openai:gpt-4o-mini', 'gpt-oss-20b': 'groq:openai/gpt-oss-20b', 'openai/gpt-oss-20b': 'groq:openai/gpt-oss-20b', 'gemini-3.5-flash-lite': 'gemini:gemini-3.5-flash-lite', 'gemini-2.5-flash-lite': 'gemini:gemini-2.5-flash-lite' },
+    tts: { system: 'default', mediasfu: 'default', 'gpt-4o-mini-tts': 'openai:gpt-4o-mini-tts', eleven_flash_v2_5: 'elevenlabs:eleven_flash_v2_5' },
+};
+const PRESET_TTS_ROUTE_DEFAULT = 'fish:s2.1-pro';
+const PRESET_TTS_ROUTES = {
+    en: 'deepgram:aura-2', es: 'deepgram:aura-2', fr: 'deepgram:aura-2', de: 'deepgram:aura-2',
+    it: 'deepgram:aura-2', ja: 'deepgram:aura-2', nl: 'deepgram:aura-2',
+};
+const PRESET_OVERRIDES = {
+    system: {},
+    demo: {},
+};
+const normalizeCapabilityCode = (code) => typeof code === 'string' ? (code.trim().toLowerCase().split(/[-_]/)[0] ?? '') : '';
+const resolveProviderId = (stage, id) => {
+    if (!id || typeof id !== 'string')
+        return undefined;
+    const trimmed = id.trim();
+    if (PROVIDER_CAPABILITIES[stage][trimmed])
+        return trimmed;
+    const alias = PROVIDER_ALIASES[stage][trimmed.toLowerCase()];
+    return alias && PROVIDER_CAPABILITIES[stage][alias] ? alias : undefined;
+};
+const isGoodCaptions = (tier) => tier === 'excellent' || tier === 'good';
+/** Main LLM captions, unless they are below good and the fallback LLM's are good. */
+const withCaptionFallback = (main, fallback) => !isGoodCaptions(main) && fallback && isGoodCaptions(fallback) ? fallback : main;
+const unmeasuredCapability = (providers) => ({
+    speak: 'none',
+    captions: 'none',
+    voice: 'unknown',
+    providers: { ...providers },
+    measuredAt: '',
+});
+const buildPreset = (preset) => {
+    const stack = LANGUAGE_CAPABILITY_PRESET_STACKS[preset];
+    const out = {};
+    for (const code of MEASURED_LANGUAGE_CODES) {
+        const voice = PROVIDER_CAPABILITIES.tts[stack.tts]?.[code];
+        const capability = {
+            speak: PROVIDER_CAPABILITIES.stt[stack.stt]?.[code] ?? 'none',
+            captions: withCaptionFallback(PROVIDER_CAPABILITIES.llm[stack.llm]?.[code] ?? 'none', stack.llmFallback ? PROVIDER_CAPABILITIES.llm[stack.llmFallback]?.[code] : undefined),
+            voice: voice?.voice ?? 'unknown',
+            ...(voice?.genders ? { voiceGenders: voice.genders } : {}),
+            providers: {
+                stt: stack.stt,
+                llm: stack.llm,
+                ...(stack.llmFallback ? { llmFallback: stack.llmFallback } : {}),
+                tts: PRESET_TTS_ROUTES[code] ?? PRESET_TTS_ROUTE_DEFAULT,
+            },
+            measuredAt: LANGUAGE_CAPABILITIES_MEASURED_AT,
+            ...PRESET_OVERRIDES[preset][code],
+        };
+        if (capability.voiceGenders && !capability.voiceGenders.length)
+            delete capability.voiceGenders;
+        out[code] = capability;
+    }
+    return out;
+};
+/** Ratings per managed preset, then language code. */
+const LANGUAGE_CAPABILITIES = {
+    system: buildPreset('system'),
+    demo: buildPreset('demo'),
+};
+/** True when the language was part of the measurement. */
+function isLanguageMeasured(code) {
+    return Object.prototype.hasOwnProperty.call(LANGUAGE_CAPABILITIES.system, normalizeCapabilityCode(code));
+}
+/**
+ * Rating for a language on a managed preset ('system' by default) or on a custom provider stack.
+ * For a custom stack, each stage uses the measured provider when known and the system preset otherwise.
+ * An optional llmFallback supplies captions where the main LLM is below good and the fallback is good.
+ */
+function getLanguageCapability(code, stack = 'system') {
+    const normalized = normalizeCapabilityCode(code);
+    if (typeof stack === 'string' || !stack) {
+        const preset = stack === 'demo' ? 'demo' : 'system';
+        return LANGUAGE_CAPABILITIES[preset][normalized] ?? unmeasuredCapability(LANGUAGE_CAPABILITY_PRESET_STACKS[preset]);
+    }
+    const base = LANGUAGE_CAPABILITIES.system[normalized] ?? unmeasuredCapability(LANGUAGE_CAPABILITY_PRESET_STACKS.system);
+    const stt = resolveProviderId('stt', stack.stt);
+    const llm = resolveProviderId('llm', stack.llm);
+    const llmFallback = resolveProviderId('llm', stack.llmFallback);
+    const tts = resolveProviderId('tts', stack.tts);
+    const speak = stt ? PROVIDER_CAPABILITIES.stt[stt]?.[normalized] : undefined;
+    const mainCaptions = llm ? PROVIDER_CAPABILITIES.llm[llm]?.[normalized] : undefined;
+    const fallbackCaptions = llmFallback ? PROVIDER_CAPABILITIES.llm[llmFallback]?.[normalized] : undefined;
+    const voice = tts ? PROVIDER_CAPABILITIES.tts[tts]?.[normalized] : undefined;
+    const voiceGenders = voice ? voice.genders : base.voiceGenders;
+    const fallbackLabel = llmFallback ? stack.llmFallback : mainCaptions ? undefined : base.providers.llmFallback;
+    return {
+        speak: speak ?? base.speak,
+        captions: withCaptionFallback(mainCaptions ?? base.captions, fallbackCaptions),
+        voice: voice?.voice ?? base.voice,
+        ...(voiceGenders && voiceGenders.length ? { voiceGenders } : {}),
+        providers: {
+            stt: speak ? stack.stt : base.providers.stt,
+            llm: mainCaptions ? stack.llm : base.providers.llm,
+            ...(fallbackLabel ? { llmFallback: fallbackLabel } : {}),
+            tts: voice ? stack.tts : base.providers.tts,
+        },
+        measuredAt: base.measuredAt,
+    };
+}
+/** Where a language belongs in a listener (translated language) picker. */
+function listenerGroup(c) {
+    if (c.captions === 'excellent' || c.captions === 'good') {
+        if (c.voice === 'natural')
+            return 'natural-voice';
+        if (c.voice === 'basic')
+            return 'captions-basic-voice';
+        return 'captions-only';
+    }
+    if (c.captions === 'basic')
+        return 'captions-preview';
+    return 'hidden';
+}
+/** Whether a language belongs in a speaker (spoken language) picker: 'beta' languages are listed with a label. */
+function speakerListing(c) {
+    if (c.speak === 'excellent' || c.speak === 'good')
+        return 'yes';
+    if (c.speak === 'basic')
+        return 'beta';
+    return 'no';
+}
+/** True when automatic language detection recognises this language reliably. */
+function supportsAutoDetect(code) {
+    return AUTO_DETECT_LANGUAGES.includes(normalizeCapabilityCode(code));
+}
+/** Legacy single rating derived from a capability (matches LANGUAGE_METADATA ttsSupport for the system preset). */
+function capabilityTtsSupport(c) {
+    switch (listenerGroup(c)) {
+        case 'natural-voice':
+            return c.captions === 'excellent' ? 'excellent' : 'good';
+        case 'captions-basic-voice':
+            return 'moderate';
+        case 'captions-only':
+            return 'limited';
+        default:
+            return 'unknown';
+    }
+}
+const LISTENER_GROUP_ORDER = ['natural-voice', 'captions-basic-voice', 'captions-only', 'captions-preview'];
+/**
+ * Groups listener languages in display order: natural voice, captions + basic voice, captions only, then
+ * preview. Languages without usable captions are left out. Languages outside the measurement are placed in
+ * the preview group so a host-provided language is never dropped silently. Empty groups are omitted.
+ */
+function groupListenerLanguages(languages, stack = 'system') {
+    const buckets = new Map();
+    for (const lang of languages) {
+        if (!lang || lang.code === 'auto')
+            continue;
+        const group = isLanguageMeasured(lang.code)
+            ? listenerGroup(getLanguageCapability(lang.code, stack))
+            : 'captions-preview';
+        if (group === 'hidden')
+            continue;
+        const bucket = buckets.get(group) ?? [];
+        bucket.push(lang);
+        buckets.set(group, bucket);
+    }
+    return LISTENER_GROUP_ORDER.filter((group) => buckets.has(group)).map((group) => ({
+        group,
+        label: LISTENER_GROUP_LABELS[group],
+        note: LISTENER_GROUP_NOTES[group],
+        languages: buckets.get(group),
+    }));
+}
+/**
+ * Speaker languages that transcribe well enough to list. Each entry carries `beta: true` when the language
+ * is supported at a basic level. Languages outside the measurement are kept and marked beta.
+ */
+function filterSpeakerLanguages(languages, stack = 'system') {
+    const out = [];
+    for (const lang of languages) {
+        if (!lang || lang.code === 'auto')
+            continue;
+        const listing = isLanguageMeasured(lang.code)
+            ? speakerListing(getLanguageCapability(lang.code, stack))
+            : 'beta';
+        if (listing === 'no')
+            continue;
+        out.push({ ...lang, beta: listing === 'beta' });
+    }
+    return out;
+}
+
+/**
  * Central Language Definitions for Translation Pipeline (Frontend)
  *
  * This module provides a single source of truth for all supported languages,
@@ -26770,20 +27746,20 @@ const LANGUAGE_METADATA = {
     'it': { name: 'Italian', nativeName: 'Italiano', region: 'europe', ttsSupport: 'excellent' },
     'pt': { name: 'Portuguese', nativeName: 'Português', region: 'global', ttsSupport: 'excellent' },
     'ru': { name: 'Russian', nativeName: 'Русский', region: 'europe', ttsSupport: 'excellent' },
-    'zh': { name: 'Chinese', nativeName: '中文', region: 'asia', ttsSupport: 'excellent' },
-    'ja': { name: 'Japanese', nativeName: '日本語', region: 'asia', ttsSupport: 'excellent' },
+    'zh': { name: 'Chinese', nativeName: '中文', region: 'asia', ttsSupport: 'good' },
+    'ja': { name: 'Japanese', nativeName: '日本語', region: 'asia', ttsSupport: 'good' },
     'ko': { name: 'Korean', nativeName: '한국어', region: 'asia', ttsSupport: 'excellent' },
     'ar': { name: 'Arabic', nativeName: 'العربية', region: 'mena', ttsSupport: 'excellent' },
     // South Asian Languages
-    'hi': { name: 'Hindi', nativeName: 'हिन्दी', region: 'south-asia', ttsSupport: 'good' },
-    'bn': { name: 'Bengali', nativeName: 'বাংলা', region: 'south-asia', ttsSupport: 'good' },
-    'pa': { name: 'Punjabi', nativeName: 'ਪੰਜਾਬੀ', region: 'south-asia', ttsSupport: 'moderate' },
-    'te': { name: 'Telugu', nativeName: 'తెలుగు', region: 'south-asia', ttsSupport: 'good' },
-    'mr': { name: 'Marathi', nativeName: 'मराठी', region: 'south-asia', ttsSupport: 'good' },
-    'ta': { name: 'Tamil', nativeName: 'தமிழ்', region: 'south-asia', ttsSupport: 'good' },
+    'hi': { name: 'Hindi', nativeName: 'हिन्दी', region: 'south-asia', ttsSupport: 'excellent' },
+    'bn': { name: 'Bengali', nativeName: 'বাংলা', region: 'south-asia', ttsSupport: 'excellent' },
+    'pa': { name: 'Punjabi', nativeName: 'ਪੰਜਾਬੀ', region: 'south-asia', ttsSupport: 'excellent' },
+    'te': { name: 'Telugu', nativeName: 'తెలుగు', region: 'south-asia', ttsSupport: 'excellent' },
+    'mr': { name: 'Marathi', nativeName: 'मराठी', region: 'south-asia', ttsSupport: 'excellent' },
+    'ta': { name: 'Tamil', nativeName: 'தமிழ்', region: 'south-asia', ttsSupport: 'moderate' },
     'ur': { name: 'Urdu', nativeName: 'اردو', region: 'south-asia', ttsSupport: 'good' },
-    'gu': { name: 'Gujarati', nativeName: 'ગુજરાતી', region: 'south-asia', ttsSupport: 'moderate' },
-    'kn': { name: 'Kannada', nativeName: 'ಕನ್ನಡ', region: 'south-asia', ttsSupport: 'moderate' },
+    'gu': { name: 'Gujarati', nativeName: 'ગુજરાતી', region: 'south-asia', ttsSupport: 'excellent' },
+    'kn': { name: 'Kannada', nativeName: 'ಕನ್ನಡ', region: 'south-asia', ttsSupport: 'excellent' },
     'ml': { name: 'Malayalam', nativeName: 'മലയാളം', region: 'south-asia', ttsSupport: 'moderate' },
     'ne': { name: 'Nepali', nativeName: 'नेपाली', region: 'south-asia', ttsSupport: 'limited' },
     'si': { name: 'Sinhala', nativeName: 'සිංහල', region: 'south-asia', ttsSupport: 'limited' },
@@ -26791,78 +27767,78 @@ const LANGUAGE_METADATA = {
     'nl': { name: 'Dutch', nativeName: 'Nederlands', region: 'europe', ttsSupport: 'excellent' },
     'pl': { name: 'Polish', nativeName: 'Polski', region: 'europe', ttsSupport: 'excellent' },
     'tr': { name: 'Turkish', nativeName: 'Türkçe', region: 'europe', ttsSupport: 'excellent' },
-    'cs': { name: 'Czech', nativeName: 'Čeština', region: 'europe', ttsSupport: 'good' },
-    'el': { name: 'Greek', nativeName: 'Ελληνικά', region: 'europe', ttsSupport: 'good' },
-    'hu': { name: 'Hungarian', nativeName: 'Magyar', region: 'europe', ttsSupport: 'good' },
-    'ro': { name: 'Romanian', nativeName: 'Română', region: 'europe', ttsSupport: 'good' },
+    'cs': { name: 'Czech', nativeName: 'Čeština', region: 'europe', ttsSupport: 'excellent' },
+    'el': { name: 'Greek', nativeName: 'Ελληνικά', region: 'europe', ttsSupport: 'excellent' },
+    'hu': { name: 'Hungarian', nativeName: 'Magyar', region: 'europe', ttsSupport: 'excellent' },
+    'ro': { name: 'Romanian', nativeName: 'Română', region: 'europe', ttsSupport: 'moderate' },
     'sv': { name: 'Swedish', nativeName: 'Svenska', region: 'europe', ttsSupport: 'excellent' },
-    'da': { name: 'Danish', nativeName: 'Dansk', region: 'europe', ttsSupport: 'good' },
-    'fi': { name: 'Finnish', nativeName: 'Suomi', region: 'europe', ttsSupport: 'good' },
+    'da': { name: 'Danish', nativeName: 'Dansk', region: 'europe', ttsSupport: 'excellent' },
+    'fi': { name: 'Finnish', nativeName: 'Suomi', region: 'europe', ttsSupport: 'excellent' },
     'no': { name: 'Norwegian', nativeName: 'Norsk', region: 'europe', ttsSupport: 'good' },
-    'sk': { name: 'Slovak', nativeName: 'Slovenčina', region: 'europe', ttsSupport: 'moderate' },
-    'uk': { name: 'Ukrainian', nativeName: 'Українська', region: 'europe', ttsSupport: 'good' },
+    'sk': { name: 'Slovak', nativeName: 'Slovenčina', region: 'europe', ttsSupport: 'excellent' },
+    'uk': { name: 'Ukrainian', nativeName: 'Українська', region: 'europe', ttsSupport: 'limited' },
     'bg': { name: 'Bulgarian', nativeName: 'Български', region: 'europe', ttsSupport: 'moderate' },
-    'hr': { name: 'Croatian', nativeName: 'Hrvatski', region: 'europe', ttsSupport: 'moderate' },
-    'et': { name: 'Estonian', nativeName: 'Eesti', region: 'europe', ttsSupport: 'moderate' },
+    'hr': { name: 'Croatian', nativeName: 'Hrvatski', region: 'europe', ttsSupport: 'excellent' },
+    'et': { name: 'Estonian', nativeName: 'Eesti', region: 'europe', ttsSupport: 'excellent' },
     'lt': { name: 'Lithuanian', nativeName: 'Lietuvių', region: 'europe', ttsSupport: 'moderate' },
-    'lv': { name: 'Latvian', nativeName: 'Latviešu', region: 'europe', ttsSupport: 'moderate' },
+    'lv': { name: 'Latvian', nativeName: 'Latviešu', region: 'europe', ttsSupport: 'excellent' },
     'sl': { name: 'Slovenian', nativeName: 'Slovenščina', region: 'europe', ttsSupport: 'moderate' },
-    'sr': { name: 'Serbian', nativeName: 'Српски', region: 'europe', ttsSupport: 'moderate' },
-    'bs': { name: 'Bosnian', nativeName: 'Bosanski', region: 'europe', ttsSupport: 'limited' },
+    'sr': { name: 'Serbian', nativeName: 'Српски', region: 'europe', ttsSupport: 'excellent' },
+    'bs': { name: 'Bosnian', nativeName: 'Bosanski', region: 'europe', ttsSupport: 'moderate' },
     'mk': { name: 'Macedonian', nativeName: 'Македонски', region: 'europe', ttsSupport: 'limited' },
-    'is': { name: 'Icelandic', nativeName: 'Íslenska', region: 'europe', ttsSupport: 'moderate' },
+    'is': { name: 'Icelandic', nativeName: 'Íslenska', region: 'europe', ttsSupport: 'limited' },
     'ga': { name: 'Irish', nativeName: 'Gaeilge', region: 'europe', ttsSupport: 'limited' },
     'cy': { name: 'Welsh', nativeName: 'Cymraeg', region: 'europe', ttsSupport: 'moderate' },
     'mt': { name: 'Maltese', nativeName: 'Malti', region: 'europe', ttsSupport: 'limited' },
     'lb': { name: 'Luxembourgish', nativeName: 'Lëtzebuergesch', region: 'europe', ttsSupport: 'limited' },
-    'sq': { name: 'Albanian', nativeName: 'Shqip', region: 'europe', ttsSupport: 'limited' },
-    'be': { name: 'Belarusian', nativeName: 'Беларуская', region: 'europe', ttsSupport: 'limited' },
+    'sq': { name: 'Albanian', nativeName: 'Shqip', region: 'europe', ttsSupport: 'moderate' },
+    'be': { name: 'Belarusian', nativeName: 'Беларуская', region: 'europe', ttsSupport: 'moderate' },
     // Middle Eastern Languages
-    'he': { name: 'Hebrew', nativeName: 'עברית', region: 'mena', ttsSupport: 'good' },
-    'fa': { name: 'Persian', nativeName: 'فارسی', region: 'mena', ttsSupport: 'moderate' },
-    'ps': { name: 'Pashto', nativeName: 'پښتو', region: 'mena', ttsSupport: 'limited' },
+    'he': { name: 'Hebrew', nativeName: 'עברית', region: 'mena', ttsSupport: 'moderate' },
+    'fa': { name: 'Persian', nativeName: 'فارسی', region: 'mena', ttsSupport: 'excellent' },
+    'ps': { name: 'Pashto', nativeName: 'پښتو', region: 'mena', ttsSupport: 'moderate' },
     'ku': { name: 'Kurdish', nativeName: 'Kurdî', region: 'mena', ttsSupport: 'limited' },
     // Southeast Asian Languages
-    'vi': { name: 'Vietnamese', nativeName: 'Tiếng Việt', region: 'asia', ttsSupport: 'good' },
-    'th': { name: 'Thai', nativeName: 'ไทย', region: 'asia', ttsSupport: 'good' },
-    'id': { name: 'Indonesian', nativeName: 'Bahasa Indonesia', region: 'asia', ttsSupport: 'good' },
-    'ms': { name: 'Malay', nativeName: 'Bahasa Melayu', region: 'asia', ttsSupport: 'good' },
-    'tl': { name: 'Filipino', nativeName: 'Tagalog', region: 'asia', ttsSupport: 'moderate' },
+    'vi': { name: 'Vietnamese', nativeName: 'Tiếng Việt', region: 'asia', ttsSupport: 'limited' },
+    'th': { name: 'Thai', nativeName: 'ไทย', region: 'asia', ttsSupport: 'excellent' },
+    'id': { name: 'Indonesian', nativeName: 'Bahasa Indonesia', region: 'asia', ttsSupport: 'excellent' },
+    'ms': { name: 'Malay', nativeName: 'Bahasa Melayu', region: 'asia', ttsSupport: 'excellent' },
+    'tl': { name: 'Filipino', nativeName: 'Tagalog', region: 'asia', ttsSupport: 'good' },
     'km': { name: 'Khmer', nativeName: 'ខ្មែរ', region: 'asia', ttsSupport: 'limited' },
     'lo': { name: 'Lao', nativeName: 'ລາວ', region: 'asia', ttsSupport: 'limited' },
     'my': { name: 'Burmese', nativeName: 'မြန်မာစာ', region: 'asia', ttsSupport: 'limited' },
     // African Languages
-    'sw': { name: 'Swahili', nativeName: 'Kiswahili', region: 'africa', ttsSupport: 'moderate' },
-    'yo': { name: 'Yoruba', nativeName: 'Yorùbá', region: 'africa', ttsSupport: 'limited' },
+    'sw': { name: 'Swahili', nativeName: 'Kiswahili', region: 'africa', ttsSupport: 'good' },
+    'yo': { name: 'Yoruba', nativeName: 'Yorùbá', region: 'africa', ttsSupport: 'moderate' },
     'ig': { name: 'Igbo', nativeName: 'Igbo', region: 'africa', ttsSupport: 'limited' },
     'ha': { name: 'Hausa', nativeName: 'Hausa', region: 'africa', ttsSupport: 'limited' },
-    'zu': { name: 'Zulu', nativeName: 'isiZulu', region: 'africa', ttsSupport: 'moderate' },
+    'zu': { name: 'Zulu', nativeName: 'isiZulu', region: 'africa', ttsSupport: 'limited' },
     'xh': { name: 'Xhosa', nativeName: 'isiXhosa', region: 'africa', ttsSupport: 'limited' },
-    'af': { name: 'Afrikaans', nativeName: 'Afrikaans', region: 'africa', ttsSupport: 'good' },
-    'st': { name: 'Sesotho', nativeName: 'Sesotho', region: 'africa', ttsSupport: 'limited' },
-    'tn': { name: 'Setswana', nativeName: 'Setswana', region: 'africa', ttsSupport: 'limited' },
-    'sn': { name: 'Shona', nativeName: 'chiShona', region: 'africa', ttsSupport: 'limited' },
-    'am': { name: 'Amharic', nativeName: 'አማርኛ', region: 'africa', ttsSupport: 'moderate' },
+    'af': { name: 'Afrikaans', nativeName: 'Afrikaans', region: 'africa', ttsSupport: 'moderate' },
+    'st': { name: 'Sesotho', nativeName: 'Sesotho', region: 'africa', ttsSupport: 'unknown' },
+    'tn': { name: 'Setswana', nativeName: 'Setswana', region: 'africa', ttsSupport: 'unknown' },
+    'sn': { name: 'Shona', nativeName: 'chiShona', region: 'africa', ttsSupport: 'moderate' },
+    'am': { name: 'Amharic', nativeName: 'አማርኛ', region: 'africa', ttsSupport: 'unknown' },
     'so': { name: 'Somali', nativeName: 'Soomaali', region: 'africa', ttsSupport: 'limited' },
     'rw': { name: 'Kinyarwanda', nativeName: 'Ikinyarwanda', region: 'africa', ttsSupport: 'limited' },
     'mg': { name: 'Malagasy', nativeName: 'Malagasy', region: 'africa', ttsSupport: 'limited' },
     'ny': { name: 'Chichewa', nativeName: 'Chichewa', region: 'africa', ttsSupport: 'limited' },
-    'ee': { name: 'Ewe', nativeName: 'Eʋegbe', region: 'africa', ttsSupport: 'limited' },
-    'tw': { name: 'Twi', nativeName: 'Twi', region: 'africa', ttsSupport: 'limited' },
-    'gaa': { name: 'Ga', nativeName: 'Gã', region: 'africa', ttsSupport: 'limited' },
+    'ee': { name: 'Ewe', nativeName: 'Eʋegbe', region: 'africa', ttsSupport: 'unknown' },
+    'tw': { name: 'Twi', nativeName: 'Twi', region: 'africa', ttsSupport: 'unknown' },
+    'gaa': { name: 'Ga', nativeName: 'Gã', region: 'africa', ttsSupport: 'unknown' },
     // Caucasian Languages
     'ka': { name: 'Georgian', nativeName: 'ქართული', region: 'caucasus', ttsSupport: 'moderate' },
     'hy': { name: 'Armenian', nativeName: 'Հայերեն', region: 'caucasus', ttsSupport: 'moderate' },
     'az': { name: 'Azerbaijani', nativeName: 'Azərbaycanca', region: 'caucasus', ttsSupport: 'moderate' },
     // Regional European Languages
-    'eu': { name: 'Basque', nativeName: 'Euskara', region: 'europe', ttsSupport: 'limited' },
+    'eu': { name: 'Basque', nativeName: 'Euskara', region: 'europe', ttsSupport: 'moderate' },
     'gl': { name: 'Galician', nativeName: 'Galego', region: 'europe', ttsSupport: 'moderate' },
-    'ca': { name: 'Catalan', nativeName: 'Català', region: 'europe', ttsSupport: 'good' },
-    'la': { name: 'Latin', nativeName: 'Latina', region: 'europe', ttsSupport: 'limited' },
+    'ca': { name: 'Catalan', nativeName: 'Català', region: 'europe', ttsSupport: 'excellent' },
+    'la': { name: 'Latin', nativeName: 'Latina', region: 'europe', ttsSupport: 'moderate' },
     'eo': { name: 'Esperanto', nativeName: 'Esperanto', region: 'constructed', ttsSupport: 'limited' },
     // Central Asian
     'kk': { name: 'Kazakh', nativeName: 'Қазақша', region: 'central-asia', ttsSupport: 'moderate' },
-    'uz': { name: 'Uzbek', nativeName: "O'zbek", region: 'central-asia', ttsSupport: 'moderate' },
+    'uz': { name: 'Uzbek', nativeName: "O'zbek", region: 'central-asia', ttsSupport: 'limited' },
     'tg': { name: 'Tajik', nativeName: 'Тоҷикӣ', region: 'central-asia', ttsSupport: 'limited' },
     'ky': { name: 'Kyrgyz', nativeName: 'Кыргызча', region: 'central-asia', ttsSupport: 'limited' },
     'tk': { name: 'Turkmen', nativeName: 'Türkmen', region: 'central-asia', ttsSupport: 'limited' },
@@ -27118,18 +28094,21 @@ const GEMINI_VOICES = {
     },
 };
 const TTS_PROVIDERS = {
+    fish: { name: 'Fish Audio', supportsSSML: false, multilingual: true },
+    sarvam: { name: 'Sarvam Bulbul', supportsSSML: false, multilingual: true },
+    xai: { name: 'xAI', supportsSSML: false, multilingual: true },
     deepgram: { name: 'Deepgram Aura', supportsSSML: false, isDefault: true },
     openai: { name: 'OpenAI TTS', supportsSSML: false, multilingual: true },
     azure: { name: 'Azure Neural TTS', supportsSSML: true },
     google: { name: 'Google Cloud TTS', supportsSSML: true },
-    aws: { name: 'AWS Polly', supportsSSML: true },
+    aws: { name: 'AWS Polly (adapter required)', supportsSSML: true },
     elevenlabs: { name: 'ElevenLabs', supportsSSML: false, multilingual: true },
     playht: { name: 'PlayHT', supportsSSML: false, multilingual: true },
     cartesia: { name: 'Cartesia Sonic', supportsSSML: false, multilingual: true },
     rime: { name: 'Rime AI', supportsSSML: false, multilingual: true },
     kokoro: { name: 'Kokoro (HuggingFace)', supportsSSML: false, multilingual: true },
     gemini: { name: 'Google Gemini TTS', supportsSSML: false, multilingual: true },
-    assemblyai: { name: 'AssemblyAI', supportsSSML: false },
+    assemblyai: { name: 'AssemblyAI (no built-in TTS adapter)', supportsSSML: false },
 };
 // ============================================================================
 // HELPER FUNCTIONS
@@ -27284,9 +28263,7 @@ function getDefaultVoice(langCode, gender = 'female', provider = 'deepgram') {
             voiceMap = AWS_POLLY_VOICES;
             break;
         default: {
-            // Default to Deepgram for unknown providers
-            const defaultVoices = DEEPGRAM_VOICES.premade[effectiveGender] || DEEPGRAM_VOICES.premade['female'];
-            return defaultVoices?.[0]?.id || null;
+            return null; // Credentialed providers are discovered by the server.
         }
     }
     const langVoices = voiceMap[normalized];
@@ -27338,7 +28315,7 @@ function getAvailableVoices(langCode, provider = 'deepgram') {
             voiceMap = AWS_POLLY_VOICES;
             break;
         default:
-            return DEEPGRAM_VOICES.premade;
+            return { male: [], female: [] }; // Never substitute another provider's IDs.
     }
     return voiceMap[normalized] || { male: [], female: [] };
 }
@@ -27433,29 +28410,36 @@ function setVoiceCacheTTL(ttlMs) {
  * @param language - Language code (optional, default 'en')
  * @returns Promise with voices
  */
-function fetchVoicesViaSocket(socket, provider = 'deepgram', language = 'en') {
+function fetchVoicesViaSocket(socket, provider = 'deepgram', language = 'en', roomName) {
     return new Promise((resolve) => {
-        const timeout = setTimeout(() => {
-            // On timeout, return static voices as fallback
-            const staticVoices = getAvailableVoices(language, provider);
-            resolve({
-                provider: provider.toString(),
-                language,
-                voices: {
-                    male: Array.isArray(staticVoices.male)
-                        ? staticVoices.male.map(v => typeof v === 'string' ? { id: v, name: v, gender: 'male', provider: provider.toString(), language } : v)
-                        : [],
-                    female: Array.isArray(staticVoices.female)
-                        ? staticVoices.female.map(v => typeof v === 'string' ? { id: v, name: v, gender: 'female', provider: provider.toString(), language } : v)
-                        : [],
-                },
-                error: 'Request timed out, using static voices',
-            });
-        }, 5000);
-        socket.emit('translation:getVoices', { provider, language }, (response) => {
+        let settled = false;
+        const finish = (response) => {
+            if (settled)
+                return;
+            settled = true;
             clearTimeout(timeout);
-            resolve(response);
-        });
+            if (!response || typeof response !== 'object' || typeof response.provider !== 'string') {
+                response = { provider: '', language, voices: { male: [], female: [], neutral: [] }, status: 'unavailable', error: 'Invalid voice response' };
+            }
+            const valid = (rows, gender) => Array.isArray(rows)
+                ? rows.flatMap(v => {
+                    const voice = typeof v === 'string' ? { id: v, name: v } : v;
+                    return voice && typeof voice.id === 'string' && typeof voice.name === 'string'
+                        ? [{ ...voice, gender, provider: response.provider, language }] : [];
+                }) : [];
+            resolve({ ...response, language, voices: {
+                    male: valid(response.voices?.male, 'male'), female: valid(response.voices?.female, 'female'),
+                    neutral: valid(response.voices?.neutral, 'neutral'),
+                } });
+        };
+        const timeout = setTimeout(() => finish({ provider: '', language,
+            voices: { male: [], female: [], neutral: [] }, status: 'unavailable', error: 'Voice request timed out' }), 20000);
+        try {
+            socket.emit('translation:getVoices', { provider, language, ...(roomName ? { roomName } : {}) }, finish);
+        }
+        catch (_) {
+            finish({ provider: '', language, voices: { male: [], female: [], neutral: [] }, status: 'unavailable', error: 'Voice request unavailable' });
+        }
     });
 }
 /**
@@ -27510,6 +28494,11 @@ class TranslationSettingsModal {
     isDarkMode = false;
     renderMode = 'modal';
     showHeader = true;
+    /**
+     * Provider stack used to rate languages: 'system' (default), 'demo', or a custom `{ stt, llm, tts }` stack.
+     * Overrides `translationConfig.languageCapabilityStack` when both are set.
+     */
+    languageCapabilityStack;
     faTimes = faTimes;
     faClosedCaptioning = faClosedCaptioning;
     faHeadphones = faHeadphones;
@@ -27525,11 +28514,21 @@ class TranslationSettingsModal {
     perSpeakerMode = false;
     localShowSubtitlesOnCards = true;
     isSaving = false;
-    allLanguageOptions = getSupportedLanguages('en', true).map((language) => ({
+    // Full SDK list (minus 'auto'); the pickers filter it by measured quality for the room's provider stack.
+    allLanguageOptions = getSupportedLanguages('en', false).map((language) => ({
         code: language.code,
         name: language.name,
     }));
+    autoDetectHint = `Reliable for ${AUTO_DETECT_LANGUAGES.length} languages, including ${AUTO_DETECT_LANGUAGES
+        .slice(0, 4)
+        .map((code) => getLanguageName(code))
+        .join(', ')}. For other languages, choose yours for accurate translation.`;
+    expandedLanguageLists = new Set();
+    languageListCache = new Map();
     ngOnChanges(changes) {
+        if (changes['translationConfig'] || changes['languageCapabilityStack']) {
+            this.languageListCache.clear();
+        }
         if ((changes['isVisible'] && this.isVisibleState()) || changes['translationConfig']) {
             this.syncLocalState();
         }
@@ -27579,6 +28578,32 @@ class TranslationSettingsModal {
     get listenLanguageOptions() {
         return this.filterLanguageOptions('listen');
     }
+    /** Provider stack the language ratings follow ('system' unless the app or room says otherwise). */
+    get capabilityStack() {
+        const configStack = this.translationConfig
+            ?.languageCapabilityStack;
+        return this.languageCapabilityStack || configStack || 'system';
+    }
+    /**
+     * Spoken languages that transcribe well enough to list; basic support is marked beta.
+     * Falls back to the room's list if the rating would leave nothing to pick.
+     */
+    get speakerLanguageOptions() {
+        return this.memoizeLanguageList('speaker', this.translationConfig, () => {
+            const roomLanguages = this.filterLanguageOptions('spoken');
+            const listed = filterSpeakerLanguages(roomLanguages, this.capabilityStack);
+            return listed.length > 0 || roomLanguages.length === 0
+                ? listed
+                : roomLanguages.map((language) => ({ ...language, beta: false }));
+        });
+    }
+    /** Listener languages grouped by what the listener gets (voice, captions); preview sits behind "Show more". */
+    get listenLanguageGroups() {
+        return this.memoizeLanguageList('listen', this.translationConfig, () => this.buildLanguageGroups(this.filterLanguageOptions('listen')));
+    }
+    get spokenAutoDetectOffered() {
+        return this.translationConfig?.autoDetectSpokenLanguage === true || this.localSpokenLanguage === 'auto';
+    }
     get listeningParticipants() {
         return this.participants.filter((participant) => participant.name && participant.name !== this.member);
     }
@@ -27591,6 +28616,7 @@ class TranslationSettingsModal {
         this.localListenPreferences = new Map(this.listenPreferences);
         this.perSpeakerMode = this.listenPreferences.size > 0 && !this.myDefaultListenLanguage;
         this.localShowSubtitlesOnCards = this.showSubtitlesOnCards;
+        this.expandedLanguageLists = new Set();
     }
     closeModal() {
         this.onClose?.();
@@ -27616,6 +28642,40 @@ class TranslationSettingsModal {
         return channel.languages
             .map((code) => ({ code, name: getLanguageName(code) }))
             .sort((left, right) => left.name.localeCompare(right.name));
+    }
+    getSpeakerOptionGroups(participant) {
+        const channel = this.getChannelAvailability(participant);
+        if (!channel) {
+            return [];
+        }
+        return this.memoizeLanguageList(this.getSpeakerListKey(participant), channel, () => this.buildLanguageGroups(this.getSpeakerOptions(participant)));
+    }
+    getSpeakerListKey(participant) {
+        return `speaker:${this.resolveSpeakerId(participant)}`;
+    }
+    getSpeakerLanguageLabel(language) {
+        return language.beta ? `${language.name} (beta)` : language.name;
+    }
+    isLanguageListExpanded(listKey, groups, value) {
+        return (this.expandedLanguageLists.has(listKey) ||
+            groups.some((group) => group.collapsed && group.languages.some((language) => language.code === value)));
+    }
+    visibleLanguageGroups(listKey, groups, value) {
+        const expanded = this.isLanguageListExpanded(listKey, groups, value);
+        return groups.filter((group) => group.languages.length > 0 && (!group.collapsed || expanded));
+    }
+    hasCollapsedLanguageGroups(groups) {
+        return groups.some((group) => group.collapsed && group.languages.length > 0);
+    }
+    toggleLanguageList(listKey, groups, value) {
+        const next = new Set(this.expandedLanguageLists);
+        if (this.isLanguageListExpanded(listKey, groups, value)) {
+            next.delete(listKey);
+        }
+        else {
+            next.add(listKey);
+        }
+        this.expandedLanguageLists = next;
     }
     hasSpeakerOptions(participant) {
         return this.getSpeakerOptions(participant).length > 0;
@@ -27754,6 +28814,26 @@ class TranslationSettingsModal {
         }
         return this.allLanguageOptions;
     }
+    buildLanguageGroups(languages) {
+        return groupListenerLanguages(languages, this.capabilityStack).map((group) => ({
+            key: group.group,
+            label: group.label,
+            note: group.note,
+            optgroupLabel: group.note ? `${group.label} \u00b7 ${group.note}` : group.label,
+            languages: group.languages,
+            collapsed: group.group === 'captions-preview',
+        }));
+    }
+    memoizeLanguageList(key, source, compute) {
+        const stack = this.capabilityStack;
+        const cached = this.languageListCache.get(key);
+        if (cached && cached.source === source && cached.stack === stack) {
+            return cached.value;
+        }
+        const value = compute();
+        this.languageListCache.set(key, { source, stack, value });
+        return value;
+    }
     normalizeSelectableValue(value) {
         if (!value || value === this.originalAudioValue) {
             return null;
@@ -27782,11 +28862,11 @@ class TranslationSettingsModal {
             .filter((value) => typeof value === 'string' && value.trim().length > 0)));
     }
     static ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "19.2.20", ngImport: i0, type: TranslationSettingsModal, deps: [], target: i0.ɵɵFactoryTarget.Component });
-    static ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "14.0.0", version: "19.2.20", type: TranslationSettingsModal, isStandalone: true, selector: "app-translation-settings-modal", inputs: { isVisible: "isVisible", onClose: "onClose", translationSupported: "translationSupported", translationConfig: "translationConfig", member: "member", islevel: "islevel", audioProducerId: "audioProducerId", participants: "participants", mySpokenLanguage: "mySpokenLanguage", mySpokenLanguageEnabled: "mySpokenLanguageEnabled", myDefaultOutputLanguage: "myDefaultOutputLanguage", myDefaultListenLanguage: "myDefaultListenLanguage", listenPreferences: "listenPreferences", availableTranslationChannels: "availableTranslationChannels", updateMySpokenLanguage: "updateMySpokenLanguage", updateMySpokenLanguageEnabled: "updateMySpokenLanguageEnabled", updateMyDefaultOutputLanguage: "updateMyDefaultOutputLanguage", updateMyDefaultListenLanguage: "updateMyDefaultListenLanguage", updateListenPreferences: "updateListenPreferences", socket: "socket", roomName: "roomName", showAlert: "showAlert", showSubtitlesOnCards: "showSubtitlesOnCards", updateShowSubtitlesOnCards: "updateShowSubtitlesOnCards", canUsePersonalTranslation: "canUsePersonalTranslation", personalTranslationUsername: "personalTranslationUsername", overlayStyle: "overlayStyle", contentStyle: "contentStyle", isDarkMode: "isDarkMode", renderMode: "renderMode", showHeader: "showHeader" }, usesOnChanges: true, ngImport: i0, template: "<div\n  *ngIf=\"isVisibleState()\"\n  class=\"translation-modal-overlay\"\n  [class.translation-modal-overlay--embedded]=\"isEmbedded()\"\n  [ngStyle]=\"resolvedOverlayStyle()\"\n>\n  <div\n    class=\"translation-modal\"\n    [class.translation-modal--dark]=\"isDarkMode\"\n    [class.translation-modal--embedded]=\"isEmbedded()\"\n    [ngStyle]=\"resolvedContentStyle()\"\n  >\n    <div *ngIf=\"showHeader\" class=\"translation-modal__header\">\n      <div class=\"translation-modal__title-wrap\">\n        <span class=\"translation-modal__eyebrow\">Language routing</span>\n        <div class=\"translation-modal__title\">\n          <fa-icon [icon]=\"faLanguage\"></fa-icon>\n          <span>Translation Settings</span>\n        </div>\n        <p class=\"translation-modal__subtitle\">\n          Configure how your voice is translated out and how translated audio is routed back in.\n        </p>\n      </div>\n      <button type=\"button\" class=\"translation-modal__close\" (click)=\"closeModal()\" aria-label=\"Close translation settings\">\n        <fa-icon [icon]=\"faTimes\"></fa-icon>\n      </button>\n    </div>\n\n    <div class=\"translation-modal__body\" [class.translation-modal__body--embedded]=\"isEmbedded()\">\n      <div *ngIf=\"!translationAvailable\" class=\"translation-modal__notice translation-modal__notice--warning\">\n        Translation is not enabled for this room yet.\n      </div>\n\n      <div *ngIf=\"canUsePersonalTranslation\" class=\"translation-modal__notice\">\n        Personal translation is available{{ personalTranslationUsername ? ' for ' + personalTranslationUsername : '' }}.\n      </div>\n\n      <div class=\"translation-modal__tabs\" role=\"tablist\" aria-label=\"Translation settings tabs\">\n        <button\n          type=\"button\"\n          class=\"translation-modal__tab\"\n          [class.translation-modal__tab--active]=\"activeTab === 'speaking'\"\n          [attr.aria-selected]=\"activeTab === 'speaking'\"\n          (click)=\"activeTab = 'speaking'\"\n        >\n          <fa-icon [icon]=\"faMicrophone\"></fa-icon>\n          <span>My Voice Output</span>\n        </button>\n\n        <button\n          type=\"button\"\n          class=\"translation-modal__tab\"\n          [class.translation-modal__tab--active]=\"activeTab === 'listening'\"\n          [attr.aria-selected]=\"activeTab === 'listening'\"\n          (click)=\"activeTab = 'listening'\"\n        >\n          <fa-icon [icon]=\"faHeadphones\"></fa-icon>\n          <span>Listen To</span>\n        </button>\n      </div>\n\n      <div *ngIf=\"activeTab === 'speaking'\" class=\"translation-modal__section translation-modal__section--card\">\n        <div class=\"translation-modal__section-heading\">\n          <h3>My Voice Output</h3>\n          <p>\n            Choose your spoken language and decide whether your microphone should be translated for other participants.\n          </p>\n        </div>\n\n        <label class=\"translation-modal__toggle\">\n          <input type=\"checkbox\" [(ngModel)]=\"localSpokenEnabled\" [disabled]=\"!translationAvailable\" />\n          <span>Speak in a different language (translate my voice)</span>\n        </label>\n\n        <label class=\"translation-modal__field\">\n          <span>Spoken Language</span>\n          <select\n            [(ngModel)]=\"localSpokenLanguage\"\n            [disabled]=\"!translationAvailable || (translationConfig?.allowSpokenLanguageChange === false)\"\n          >\n            <option *ngFor=\"let language of spokenLanguageOptions\" [value]=\"language.code\">\n              {{ language.name }}\n            </option>\n          </select>\n        </label>\n\n        <label class=\"translation-modal__field\">\n          <span>Output Language</span>\n          <select [(ngModel)]=\"localDefaultOutputLanguage\" [disabled]=\"!translationAvailable\">\n            <option [value]=\"originalAudioValue\">Same as spoken language</option>\n            <option *ngFor=\"let language of listenLanguageOptions\" [value]=\"language.code\">\n              {{ language.name }}\n            </option>\n          </select>\n        </label>\n      </div>\n\n      <div *ngIf=\"activeTab === 'listening'\" class=\"translation-modal__section translation-modal__section--card\">\n        <div class=\"translation-modal__section-heading\">\n          <h3>Listen To</h3>\n          <p>\n            Pick a default translated feed for the room, or switch to per-speaker routing when individual channels are available.\n          </p>\n        </div>\n\n        <label class=\"translation-modal__toggle\">\n          <input type=\"checkbox\" [(ngModel)]=\"perSpeakerMode\" [disabled]=\"!translationAvailable || (translationConfig?.allowListenLanguageChange === false)\" />\n          <span>Use per-speaker translation preferences</span>\n        </label>\n\n        <label class=\"translation-modal__field\" *ngIf=\"!perSpeakerMode\">\n          <span>Default Listening Language</span>\n          <select\n            [(ngModel)]=\"localDefaultListenLanguage\"\n            [disabled]=\"!translationAvailable || (translationConfig?.allowListenLanguageChange === false)\"\n          >\n            <option [value]=\"originalAudioValue\">Original audio</option>\n            <option *ngFor=\"let language of listenLanguageOptions\" [value]=\"language.code\">\n              {{ language.name }}\n            </option>\n          </select>\n        </label>\n\n        <div *ngIf=\"perSpeakerMode\" class=\"translation-modal__speaker-list\">\n          <div *ngFor=\"let participant of listeningParticipants\" class=\"translation-modal__speaker-row\">\n            <div class=\"translation-modal__speaker-meta\">\n              <span class=\"translation-modal__speaker-name\">{{ getSpeakerName(participant) }}</span>\n              <span class=\"translation-modal__speaker-status\" *ngIf=\"!hasSpeakerOptions(participant)\">\n                No channels announced yet\n              </span>\n            </div>\n\n            <select\n              [ngModel]=\"getSpeakerSelection(participant)\"\n              (ngModelChange)=\"updateSpeakerPreference(participant, $event)\"\n              [disabled]=\"!hasSpeakerOptions(participant) || !translationAvailable\"\n            >\n              <option [value]=\"originalAudioValue\">Original audio</option>\n              <option *ngFor=\"let language of getSpeakerOptions(participant)\" [value]=\"language.code\">\n                {{ language.name }}\n              </option>\n            </select>\n          </div>\n        </div>\n      </div>\n\n      <div *ngIf=\"updateShowSubtitlesOnCards\" class=\"translation-modal__section translation-modal__section--card\">\n        <div class=\"translation-modal__section-heading\">\n          <h3>\n            <fa-icon [icon]=\"faClosedCaptioning\"></fa-icon>\n            <span>Show Subtitles on Video</span>\n          </h3>\n          <p>Display translated speech as subtitles on participant cards.</p>\n        </div>\n\n        <label class=\"translation-modal__toggle\">\n          <input type=\"checkbox\" [(ngModel)]=\"localShowSubtitlesOnCards\" />\n          <span>Show translated speech as live subtitles on participant cards</span>\n        </label>\n      </div>\n    </div>\n\n    <div class=\"translation-modal__footer\">\n      <button type=\"button\" class=\"translation-modal__secondary\" (click)=\"closeModal()\">Cancel</button>\n      <button\n        type=\"button\"\n        class=\"translation-modal__primary\"\n        (click)=\"saveSettings()\"\n        [disabled]=\"isSaving || (!translationAvailable && !updateShowSubtitlesOnCards)\"\n      >\n        {{ isSaving ? 'Saving...' : 'Apply Changes' }}\n      </button>\n    </div>\n  </div>\n</div>\n", styles: [".translation-modal-overlay{position:fixed;inset:0;z-index:1100;display:flex;align-items:center;justify-content:center;background:#0f172a73;padding:16px}.translation-modal{--tm-surface-bg: linear-gradient(180deg, rgba(255, 255, 255, .96) 0%, rgba(248, 250, 252, .94) 100%);--tm-border: rgba(148, 163, 184, .24);--tm-shadow: 0 24px 64px rgba(15, 23, 42, .22);--tm-divider: #e5e7eb;--tm-eyebrow: #64748b;--tm-text-primary: #0f172a;--tm-text-secondary: #475569;--tm-text-muted: #64748b;--tm-close-bg: rgba(255, 255, 255, .5);--tm-close-border: rgba(148, 163, 184, .24);--tm-close-color: #475569;--tm-tab-shell: rgba(15, 23, 42, .06);--tm-tab-active-bg: rgba(255, 255, 255, .92);--tm-card-border: rgba(148, 163, 184, .2);--tm-card-bg: rgba(255, 255, 255, .72);--tm-field-border: #cbd5e1;--tm-field-bg: #ffffff;--tm-field-text: #0f172a;--tm-toggle-text: #1e293b;--tm-notice-bg: #eff6ff;--tm-notice-text: #1d4ed8;--tm-warning-bg: #fff7ed;--tm-warning-text: #c2410c;--tm-secondary-bg: #e2e8f0;--tm-secondary-text: #0f172a;width:min(640px,100%);max-height:85vh;display:flex;flex-direction:column;background:var(--tm-surface-bg);border:1px solid var(--tm-border);border-radius:24px;box-shadow:var(--tm-shadow);backdrop-filter:blur(16px);overflow:hidden}.translation-modal--dark{--tm-surface-bg: linear-gradient(180deg, rgba(11, 21, 38, .98) 0%, rgba(15, 27, 49, .96) 100%);--tm-border: rgba(96, 165, 250, .2);--tm-shadow: 0 24px 64px rgba(2, 8, 23, .42);--tm-divider: rgba(148, 163, 184, .18);--tm-eyebrow: rgba(148, 163, 184, .9);--tm-text-primary: #f8fafc;--tm-text-secondary: rgba(226, 232, 240, .82);--tm-text-muted: rgba(148, 163, 184, .88);--tm-close-bg: rgba(15, 23, 42, .52);--tm-close-border: rgba(148, 163, 184, .2);--tm-close-color: rgba(226, 232, 240, .92);--tm-tab-shell: rgba(255, 255, 255, .08);--tm-tab-active-bg: rgba(11, 21, 38, .88);--tm-card-border: rgba(96, 165, 250, .16);--tm-card-bg: rgba(15, 27, 49, .62);--tm-field-border: rgba(148, 163, 184, .24);--tm-field-bg: rgba(9, 15, 28, .82);--tm-field-text: #f8fafc;--tm-toggle-text: rgba(226, 232, 240, .92);--tm-notice-bg: rgba(30, 64, 175, .16);--tm-notice-text: #93c5fd;--tm-warning-bg: rgba(120, 53, 15, .32);--tm-warning-text: #fdba74;--tm-secondary-bg: rgba(148, 163, 184, .16);--tm-secondary-text: #f8fafc}.translation-modal__header,.translation-modal__footer{display:flex;align-items:center;justify-content:space-between;padding:16px 20px;border-bottom:1px solid var(--tm-divider)}.translation-modal__footer{border-top:1px solid var(--tm-divider);border-bottom:none;justify-content:flex-end;gap:12px}.translation-modal__title-wrap{min-width:0;display:flex;flex-direction:column;gap:6px}.translation-modal__eyebrow{color:var(--tm-eyebrow);font-size:.72rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase}.translation-modal__title{display:flex;align-items:center;gap:10px;font-size:1.05rem;font-weight:700;color:var(--tm-text-primary)}.translation-modal__subtitle{margin:0;color:var(--tm-text-secondary);font-size:.84rem;line-height:1.55}.translation-modal__close{border:none;background:var(--tm-close-bg);color:var(--tm-close-color);cursor:pointer;font-size:1rem;width:38px;height:38px;border-radius:999px;border:1px solid var(--tm-close-border)}.translation-modal__body{overflow-y:auto;padding:20px;display:flex;flex-direction:column;gap:16px}.translation-modal__body--embedded{padding:18px 18px 20px}.translation-modal__tabs{display:flex;gap:8px;padding:4px;border-radius:16px;background:var(--tm-tab-shell)}.translation-modal__tab{flex:1;min-height:44px;display:inline-flex;align-items:center;justify-content:center;gap:8px;border:none;border-radius:13px;background:transparent;color:var(--tm-text-secondary);font-size:.9rem;font-weight:700;cursor:pointer;transition:background .16s ease,color .16s ease,box-shadow .16s ease}.translation-modal__tab--active{background:var(--tm-tab-active-bg);color:var(--tm-text-primary);box-shadow:0 1px 4px #0f172a1f}.translation-modal__section{display:flex;flex-direction:column;gap:12px}.translation-modal__section--card{padding:16px;border-radius:20px;border:1px solid var(--tm-card-border);background:var(--tm-card-bg)}.translation-modal__section-heading{display:flex;flex-direction:column;gap:6px}.translation-modal__section h3{margin:0;color:var(--tm-text-primary);font-size:.98rem}.translation-modal__section-heading h3{display:flex;align-items:center;gap:8px}.translation-modal__section-heading p{margin:0;color:var(--tm-text-muted);font-size:.84rem;line-height:1.5}.translation-modal__field{display:flex;flex-direction:column;gap:6px;color:var(--tm-text-secondary);font-size:.92rem}.translation-modal__field select,.translation-modal__speaker-row select{border:1px solid var(--tm-field-border);border-radius:10px;padding:10px 12px;font-size:.92rem;background:var(--tm-field-bg);color:var(--tm-field-text)}.translation-modal__toggle{display:flex;align-items:center;gap:10px;color:var(--tm-toggle-text);font-size:.93rem}.translation-modal__toggle input{width:16px;height:16px;accent-color:#14b8a6}.translation-modal__speaker-list{display:flex;flex-direction:column;gap:12px}.translation-modal__speaker-row{display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:12px;align-items:center}.translation-modal__speaker-meta{display:flex;flex-direction:column;gap:4px}.translation-modal__speaker-name{color:var(--tm-text-primary);font-weight:600}.translation-modal__speaker-status{color:var(--tm-text-muted);font-size:.82rem}.translation-modal__notice{border-radius:14px;padding:12px 14px;background:var(--tm-notice-bg);color:var(--tm-notice-text);font-size:.9rem}.translation-modal__notice--warning{background:var(--tm-warning-bg);color:var(--tm-warning-text)}.translation-modal__primary,.translation-modal__secondary{border:none;border-radius:999px;padding:10px 16px;font-size:.92rem;font-weight:700;cursor:pointer}.translation-modal__primary{background:linear-gradient(135deg,#0f766e,#14b8a6);color:#fff}.translation-modal__primary:disabled{opacity:.6;cursor:not-allowed}.translation-modal__secondary{background:var(--tm-secondary-bg);color:var(--tm-secondary-text)}@media(max-width:640px){.translation-modal__speaker-row{grid-template-columns:1fr}}\n"], dependencies: [{ kind: "ngmodule", type: CommonModule }, { kind: "directive", type: i1.NgForOf, selector: "[ngFor][ngForOf]", inputs: ["ngForOf", "ngForTrackBy", "ngForTemplate"] }, { kind: "directive", type: i1.NgIf, selector: "[ngIf]", inputs: ["ngIf", "ngIfThen", "ngIfElse"] }, { kind: "directive", type: i1.NgStyle, selector: "[ngStyle]", inputs: ["ngStyle"] }, { kind: "ngmodule", type: FormsModule }, { kind: "directive", type: i2$1.NgSelectOption, selector: "option", inputs: ["ngValue", "value"] }, { kind: "directive", type: i2$1.ɵNgSelectMultipleOption, selector: "option", inputs: ["ngValue", "value"] }, { kind: "directive", type: i2$1.CheckboxControlValueAccessor, selector: "input[type=checkbox][formControlName],input[type=checkbox][formControl],input[type=checkbox][ngModel]" }, { kind: "directive", type: i2$1.SelectControlValueAccessor, selector: "select:not([multiple])[formControlName],select:not([multiple])[formControl],select:not([multiple])[ngModel]", inputs: ["compareWith"] }, { kind: "directive", type: i2$1.NgControlStatus, selector: "[formControlName],[ngModel],[formControl]" }, { kind: "directive", type: i2$1.NgModel, selector: "[ngModel]:not([formControlName]):not([formControl])", inputs: ["name", "disabled", "ngModel", "ngModelOptions"], outputs: ["ngModelChange"], exportAs: ["ngModel"] }, { kind: "ngmodule", type: FontAwesomeModule }, { kind: "component", type: i2.FaIconComponent, selector: "fa-icon", inputs: ["icon", "title", "animation", "mask", "flip", "size", "pull", "border", "inverse", "symbol", "rotate", "fixedWidth", "transform", "a11yRole"] }] });
+    static ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "14.0.0", version: "19.2.20", type: TranslationSettingsModal, isStandalone: true, selector: "app-translation-settings-modal", inputs: { isVisible: "isVisible", onClose: "onClose", translationSupported: "translationSupported", translationConfig: "translationConfig", member: "member", islevel: "islevel", audioProducerId: "audioProducerId", participants: "participants", mySpokenLanguage: "mySpokenLanguage", mySpokenLanguageEnabled: "mySpokenLanguageEnabled", myDefaultOutputLanguage: "myDefaultOutputLanguage", myDefaultListenLanguage: "myDefaultListenLanguage", listenPreferences: "listenPreferences", availableTranslationChannels: "availableTranslationChannels", updateMySpokenLanguage: "updateMySpokenLanguage", updateMySpokenLanguageEnabled: "updateMySpokenLanguageEnabled", updateMyDefaultOutputLanguage: "updateMyDefaultOutputLanguage", updateMyDefaultListenLanguage: "updateMyDefaultListenLanguage", updateListenPreferences: "updateListenPreferences", socket: "socket", roomName: "roomName", showAlert: "showAlert", showSubtitlesOnCards: "showSubtitlesOnCards", updateShowSubtitlesOnCards: "updateShowSubtitlesOnCards", canUsePersonalTranslation: "canUsePersonalTranslation", personalTranslationUsername: "personalTranslationUsername", overlayStyle: "overlayStyle", contentStyle: "contentStyle", isDarkMode: "isDarkMode", renderMode: "renderMode", showHeader: "showHeader", languageCapabilityStack: "languageCapabilityStack" }, usesOnChanges: true, ngImport: i0, template: "<div\n  *ngIf=\"isVisibleState()\"\n  class=\"translation-modal-overlay\"\n  [class.translation-modal-overlay--embedded]=\"isEmbedded()\"\n  [ngStyle]=\"resolvedOverlayStyle()\"\n>\n  <div\n    class=\"translation-modal\"\n    [class.translation-modal--dark]=\"isDarkMode\"\n    [class.translation-modal--embedded]=\"isEmbedded()\"\n    [ngStyle]=\"resolvedContentStyle()\"\n  >\n    <div *ngIf=\"showHeader\" class=\"translation-modal__header\">\n      <div class=\"translation-modal__title-wrap\">\n        <span class=\"translation-modal__eyebrow\">Language routing</span>\n        <div class=\"translation-modal__title\">\n          <fa-icon [icon]=\"faLanguage\"></fa-icon>\n          <span>Translation Settings</span>\n        </div>\n        <p class=\"translation-modal__subtitle\">\n          Configure how your voice is translated out and how translated audio is routed back in.\n        </p>\n      </div>\n      <button type=\"button\" class=\"translation-modal__close\" (click)=\"closeModal()\" aria-label=\"Close translation settings\">\n        <fa-icon [icon]=\"faTimes\"></fa-icon>\n      </button>\n    </div>\n\n    <div class=\"translation-modal__body\" [class.translation-modal__body--embedded]=\"isEmbedded()\">\n      <div *ngIf=\"!translationAvailable\" class=\"translation-modal__notice translation-modal__notice--warning\">\n        Translation is not enabled for this room yet.\n      </div>\n\n      <div *ngIf=\"canUsePersonalTranslation\" class=\"translation-modal__notice\">\n        Personal translation is available{{ personalTranslationUsername ? ' for ' + personalTranslationUsername : '' }}.\n      </div>\n\n      <div class=\"translation-modal__tabs\" role=\"tablist\" aria-label=\"Translation settings tabs\">\n        <button\n          type=\"button\"\n          class=\"translation-modal__tab\"\n          [class.translation-modal__tab--active]=\"activeTab === 'speaking'\"\n          [attr.aria-selected]=\"activeTab === 'speaking'\"\n          (click)=\"activeTab = 'speaking'\"\n        >\n          <fa-icon [icon]=\"faMicrophone\"></fa-icon>\n          <span>My Voice Output</span>\n        </button>\n\n        <button\n          type=\"button\"\n          class=\"translation-modal__tab\"\n          [class.translation-modal__tab--active]=\"activeTab === 'listening'\"\n          [attr.aria-selected]=\"activeTab === 'listening'\"\n          (click)=\"activeTab = 'listening'\"\n        >\n          <fa-icon [icon]=\"faHeadphones\"></fa-icon>\n          <span>Listen To</span>\n        </button>\n      </div>\n\n      <div *ngIf=\"activeTab === 'speaking'\" class=\"translation-modal__section translation-modal__section--card\">\n        <div class=\"translation-modal__section-heading\">\n          <h3>My Voice Output</h3>\n          <p>\n            Choose your spoken language and decide whether your microphone should be translated for other participants.\n          </p>\n        </div>\n\n        <label class=\"translation-modal__toggle\">\n          <input type=\"checkbox\" [(ngModel)]=\"localSpokenEnabled\" [disabled]=\"!translationAvailable\" />\n          <span>Speak in a different language (translate my voice)</span>\n        </label>\n\n        <div class=\"translation-modal__field-group\">\n          <label class=\"translation-modal__field\">\n            <span>Spoken Language</span>\n            <select\n              [(ngModel)]=\"localSpokenLanguage\"\n              [disabled]=\"!translationAvailable || (translationConfig?.allowSpokenLanguageChange === false)\"\n            >\n              <option *ngIf=\"spokenAutoDetectOffered\" value=\"auto\">Auto-detect</option>\n              <option *ngFor=\"let language of speakerLanguageOptions\" [value]=\"language.code\">\n                {{ getSpeakerLanguageLabel(language) }}\n              </option>\n            </select>\n          </label>\n          <p *ngIf=\"spokenAutoDetectOffered\" class=\"translation-modal__hint\">{{ autoDetectHint }}</p>\n        </div>\n\n        <div class=\"translation-modal__field-group\">\n          <label class=\"translation-modal__field\">\n            <span>Output Language</span>\n            <select [(ngModel)]=\"localDefaultOutputLanguage\" [disabled]=\"!translationAvailable\">\n              <option [value]=\"originalAudioValue\">Same as spoken language</option>\n              <optgroup\n                *ngFor=\"let group of visibleLanguageGroups('output', listenLanguageGroups, localDefaultOutputLanguage)\"\n                [label]=\"group.optgroupLabel\"\n              >\n                <option *ngFor=\"let language of group.languages\" [value]=\"language.code\">\n                  {{ language.name }}\n                </option>\n              </optgroup>\n            </select>\n          </label>\n          <button\n            *ngIf=\"hasCollapsedLanguageGroups(listenLanguageGroups)\"\n            type=\"button\"\n            class=\"translation-modal__more-toggle\"\n            (click)=\"toggleLanguageList('output', listenLanguageGroups, localDefaultOutputLanguage)\"\n          >\n            {{ isLanguageListExpanded('output', listenLanguageGroups, localDefaultOutputLanguage) ? 'Show fewer languages' : 'Show more languages' }}\n          </button>\n        </div>\n      </div>\n\n      <div *ngIf=\"activeTab === 'listening'\" class=\"translation-modal__section translation-modal__section--card\">\n        <div class=\"translation-modal__section-heading\">\n          <h3>Listen To</h3>\n          <p>\n            Pick a default translated feed for the room, or switch to per-speaker routing when individual channels are available.\n          </p>\n        </div>\n\n        <label class=\"translation-modal__toggle\">\n          <input type=\"checkbox\" [(ngModel)]=\"perSpeakerMode\" [disabled]=\"!translationAvailable || (translationConfig?.allowListenLanguageChange === false)\" />\n          <span>Use per-speaker translation preferences</span>\n        </label>\n\n        <div class=\"translation-modal__field-group\" *ngIf=\"!perSpeakerMode\">\n          <label class=\"translation-modal__field\">\n            <span>Default Listening Language</span>\n            <select\n              [(ngModel)]=\"localDefaultListenLanguage\"\n              [disabled]=\"!translationAvailable || (translationConfig?.allowListenLanguageChange === false)\"\n            >\n              <option [value]=\"originalAudioValue\">Original audio</option>\n              <optgroup\n                *ngFor=\"let group of visibleLanguageGroups('listen', listenLanguageGroups, localDefaultListenLanguage)\"\n                [label]=\"group.optgroupLabel\"\n              >\n                <option *ngFor=\"let language of group.languages\" [value]=\"language.code\">\n                  {{ language.name }}\n                </option>\n              </optgroup>\n            </select>\n          </label>\n          <button\n            *ngIf=\"hasCollapsedLanguageGroups(listenLanguageGroups)\"\n            type=\"button\"\n            class=\"translation-modal__more-toggle\"\n            (click)=\"toggleLanguageList('listen', listenLanguageGroups, localDefaultListenLanguage)\"\n          >\n            {{ isLanguageListExpanded('listen', listenLanguageGroups, localDefaultListenLanguage) ? 'Show fewer languages' : 'Show more languages' }}\n          </button>\n        </div>\n\n        <div *ngIf=\"perSpeakerMode\" class=\"translation-modal__speaker-list\">\n          <div *ngFor=\"let participant of listeningParticipants\" class=\"translation-modal__speaker-row\">\n            <div class=\"translation-modal__speaker-meta\">\n              <span class=\"translation-modal__speaker-name\">{{ getSpeakerName(participant) }}</span>\n              <span class=\"translation-modal__speaker-status\" *ngIf=\"!hasSpeakerOptions(participant)\">\n                No channels announced yet\n              </span>\n            </div>\n\n            <div class=\"translation-modal__speaker-control\">\n              <select\n                [ngModel]=\"getSpeakerSelection(participant)\"\n                (ngModelChange)=\"updateSpeakerPreference(participant, $event)\"\n                [disabled]=\"!hasSpeakerOptions(participant) || !translationAvailable\"\n              >\n                <option [value]=\"originalAudioValue\">Original audio</option>\n                <optgroup\n                  *ngFor=\"let group of visibleLanguageGroups(getSpeakerListKey(participant), getSpeakerOptionGroups(participant), getSpeakerSelection(participant))\"\n                  [label]=\"group.optgroupLabel\"\n                >\n                  <option *ngFor=\"let language of group.languages\" [value]=\"language.code\">\n                    {{ language.name }}\n                  </option>\n                </optgroup>\n              </select>\n              <button\n                *ngIf=\"hasCollapsedLanguageGroups(getSpeakerOptionGroups(participant))\"\n                type=\"button\"\n                class=\"translation-modal__more-toggle\"\n                (click)=\"toggleLanguageList(getSpeakerListKey(participant), getSpeakerOptionGroups(participant), getSpeakerSelection(participant))\"\n              >\n                {{ isLanguageListExpanded(getSpeakerListKey(participant), getSpeakerOptionGroups(participant), getSpeakerSelection(participant)) ? 'Show fewer languages' : 'Show more languages' }}\n              </button>\n            </div>\n          </div>\n        </div>\n      </div>\n\n      <div *ngIf=\"updateShowSubtitlesOnCards\" class=\"translation-modal__section translation-modal__section--card\">\n        <div class=\"translation-modal__section-heading\">\n          <h3>\n            <fa-icon [icon]=\"faClosedCaptioning\"></fa-icon>\n            <span>Show Subtitles on Video</span>\n          </h3>\n          <p>Display translated speech as subtitles on participant cards.</p>\n        </div>\n\n        <label class=\"translation-modal__toggle\">\n          <input type=\"checkbox\" [(ngModel)]=\"localShowSubtitlesOnCards\" />\n          <span>Show translated speech as live subtitles on participant cards</span>\n        </label>\n      </div>\n    </div>\n\n    <div class=\"translation-modal__footer\">\n      <button type=\"button\" class=\"translation-modal__secondary\" (click)=\"closeModal()\">Cancel</button>\n      <button\n        type=\"button\"\n        class=\"translation-modal__primary\"\n        (click)=\"saveSettings()\"\n        [disabled]=\"isSaving || (!translationAvailable && !updateShowSubtitlesOnCards)\"\n      >\n        {{ isSaving ? 'Saving...' : 'Apply Changes' }}\n      </button>\n    </div>\n  </div>\n</div>\n", styles: [".translation-modal-overlay{position:fixed;inset:0;z-index:1100;display:flex;align-items:center;justify-content:center;background:#0f172a73;padding:16px}.translation-modal{--tm-surface-bg: linear-gradient(180deg, rgba(255, 255, 255, .96) 0%, rgba(248, 250, 252, .94) 100%);--tm-border: rgba(148, 163, 184, .24);--tm-shadow: 0 24px 64px rgba(15, 23, 42, .22);--tm-divider: #e5e7eb;--tm-eyebrow: #64748b;--tm-text-primary: #0f172a;--tm-text-secondary: #475569;--tm-text-muted: #64748b;--tm-close-bg: rgba(255, 255, 255, .5);--tm-close-border: rgba(148, 163, 184, .24);--tm-close-color: #475569;--tm-tab-shell: rgba(15, 23, 42, .06);--tm-tab-active-bg: rgba(255, 255, 255, .92);--tm-card-border: rgba(148, 163, 184, .2);--tm-card-bg: rgba(255, 255, 255, .72);--tm-field-border: #cbd5e1;--tm-field-bg: #ffffff;--tm-field-text: #0f172a;--tm-toggle-text: #1e293b;--tm-notice-bg: #eff6ff;--tm-notice-text: #1d4ed8;--tm-warning-bg: #fff7ed;--tm-warning-text: #c2410c;--tm-secondary-bg: #e2e8f0;--tm-secondary-text: #0f172a;width:min(640px,100%);max-height:85vh;display:flex;flex-direction:column;background:var(--tm-surface-bg);border:1px solid var(--tm-border);border-radius:24px;box-shadow:var(--tm-shadow);backdrop-filter:blur(16px);overflow:hidden}.translation-modal--dark{--tm-surface-bg: linear-gradient(180deg, rgba(11, 21, 38, .98) 0%, rgba(15, 27, 49, .96) 100%);--tm-border: rgba(96, 165, 250, .2);--tm-shadow: 0 24px 64px rgba(2, 8, 23, .42);--tm-divider: rgba(148, 163, 184, .18);--tm-eyebrow: rgba(148, 163, 184, .9);--tm-text-primary: #f8fafc;--tm-text-secondary: rgba(226, 232, 240, .82);--tm-text-muted: rgba(148, 163, 184, .88);--tm-close-bg: rgba(15, 23, 42, .52);--tm-close-border: rgba(148, 163, 184, .2);--tm-close-color: rgba(226, 232, 240, .92);--tm-tab-shell: rgba(255, 255, 255, .08);--tm-tab-active-bg: rgba(11, 21, 38, .88);--tm-card-border: rgba(96, 165, 250, .16);--tm-card-bg: rgba(15, 27, 49, .62);--tm-field-border: rgba(148, 163, 184, .24);--tm-field-bg: rgba(9, 15, 28, .82);--tm-field-text: #f8fafc;--tm-toggle-text: rgba(226, 232, 240, .92);--tm-notice-bg: rgba(30, 64, 175, .16);--tm-notice-text: #93c5fd;--tm-warning-bg: rgba(120, 53, 15, .32);--tm-warning-text: #fdba74;--tm-secondary-bg: rgba(148, 163, 184, .16);--tm-secondary-text: #f8fafc}.translation-modal__header,.translation-modal__footer{display:flex;align-items:center;justify-content:space-between;padding:16px 20px;border-bottom:1px solid var(--tm-divider)}.translation-modal__footer{border-top:1px solid var(--tm-divider);border-bottom:none;justify-content:flex-end;gap:12px}.translation-modal__title-wrap{min-width:0;display:flex;flex-direction:column;gap:6px}.translation-modal__eyebrow{color:var(--tm-eyebrow);font-size:.72rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase}.translation-modal__title{display:flex;align-items:center;gap:10px;font-size:1.05rem;font-weight:700;color:var(--tm-text-primary)}.translation-modal__subtitle{margin:0;color:var(--tm-text-secondary);font-size:.84rem;line-height:1.55}.translation-modal__close{border:none;background:var(--tm-close-bg);color:var(--tm-close-color);cursor:pointer;font-size:1rem;width:38px;height:38px;border-radius:999px;border:1px solid var(--tm-close-border)}.translation-modal__body{overflow-y:auto;padding:20px;display:flex;flex-direction:column;gap:16px}.translation-modal__body--embedded{padding:18px 18px 20px}.translation-modal__tabs{display:flex;gap:8px;padding:4px;border-radius:16px;background:var(--tm-tab-shell)}.translation-modal__tab{flex:1;min-height:44px;display:inline-flex;align-items:center;justify-content:center;gap:8px;border:none;border-radius:13px;background:transparent;color:var(--tm-text-secondary);font-size:.9rem;font-weight:700;cursor:pointer;transition:background .16s ease,color .16s ease,box-shadow .16s ease}.translation-modal__tab--active{background:var(--tm-tab-active-bg);color:var(--tm-text-primary);box-shadow:0 1px 4px #0f172a1f}.translation-modal__section{display:flex;flex-direction:column;gap:12px}.translation-modal__section--card{padding:16px;border-radius:20px;border:1px solid var(--tm-card-border);background:var(--tm-card-bg)}.translation-modal__section-heading{display:flex;flex-direction:column;gap:6px}.translation-modal__section h3{margin:0;color:var(--tm-text-primary);font-size:.98rem}.translation-modal__section-heading h3{display:flex;align-items:center;gap:8px}.translation-modal__section-heading p{margin:0;color:var(--tm-text-muted);font-size:.84rem;line-height:1.5}.translation-modal__field{display:flex;flex-direction:column;gap:6px;color:var(--tm-text-secondary);font-size:.92rem}.translation-modal__field select,.translation-modal__speaker-row select{border:1px solid var(--tm-field-border);border-radius:10px;padding:10px 12px;font-size:.92rem;background:var(--tm-field-bg);color:var(--tm-field-text)}.translation-modal__field-group,.translation-modal__speaker-control{display:flex;flex-direction:column;align-items:stretch;gap:6px;min-width:0}.translation-modal__hint{margin:0;color:var(--tm-text-muted);font-size:.82rem;line-height:1.5}.translation-modal__more-toggle{align-self:flex-start;padding:0;border:none;background:transparent;color:#0f766e;font-size:.82rem;font-weight:600;cursor:pointer}.translation-modal--dark .translation-modal__more-toggle{color:#5eead4}.translation-modal__toggle{display:flex;align-items:center;gap:10px;color:var(--tm-toggle-text);font-size:.93rem}.translation-modal__toggle input{width:16px;height:16px;accent-color:#14b8a6}.translation-modal__speaker-list{display:flex;flex-direction:column;gap:12px}.translation-modal__speaker-row{display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:12px;align-items:center}.translation-modal__speaker-meta{display:flex;flex-direction:column;gap:4px}.translation-modal__speaker-name{color:var(--tm-text-primary);font-weight:600}.translation-modal__speaker-status{color:var(--tm-text-muted);font-size:.82rem}.translation-modal__notice{border-radius:14px;padding:12px 14px;background:var(--tm-notice-bg);color:var(--tm-notice-text);font-size:.9rem}.translation-modal__notice--warning{background:var(--tm-warning-bg);color:var(--tm-warning-text)}.translation-modal__primary,.translation-modal__secondary{border:none;border-radius:999px;padding:10px 16px;font-size:.92rem;font-weight:700;cursor:pointer}.translation-modal__primary{background:linear-gradient(135deg,#0f766e,#14b8a6);color:#fff}.translation-modal__primary:disabled{opacity:.6;cursor:not-allowed}.translation-modal__secondary{background:var(--tm-secondary-bg);color:var(--tm-secondary-text)}@media(max-width:640px){.translation-modal__speaker-row{grid-template-columns:1fr}}\n"], dependencies: [{ kind: "ngmodule", type: CommonModule }, { kind: "directive", type: i1.NgForOf, selector: "[ngFor][ngForOf]", inputs: ["ngForOf", "ngForTrackBy", "ngForTemplate"] }, { kind: "directive", type: i1.NgIf, selector: "[ngIf]", inputs: ["ngIf", "ngIfThen", "ngIfElse"] }, { kind: "directive", type: i1.NgStyle, selector: "[ngStyle]", inputs: ["ngStyle"] }, { kind: "ngmodule", type: FormsModule }, { kind: "directive", type: i2$1.NgSelectOption, selector: "option", inputs: ["ngValue", "value"] }, { kind: "directive", type: i2$1.ɵNgSelectMultipleOption, selector: "option", inputs: ["ngValue", "value"] }, { kind: "directive", type: i2$1.CheckboxControlValueAccessor, selector: "input[type=checkbox][formControlName],input[type=checkbox][formControl],input[type=checkbox][ngModel]" }, { kind: "directive", type: i2$1.SelectControlValueAccessor, selector: "select:not([multiple])[formControlName],select:not([multiple])[formControl],select:not([multiple])[ngModel]", inputs: ["compareWith"] }, { kind: "directive", type: i2$1.NgControlStatus, selector: "[formControlName],[ngModel],[formControl]" }, { kind: "directive", type: i2$1.NgModel, selector: "[ngModel]:not([formControlName]):not([formControl])", inputs: ["name", "disabled", "ngModel", "ngModelOptions"], outputs: ["ngModelChange"], exportAs: ["ngModel"] }, { kind: "ngmodule", type: FontAwesomeModule }, { kind: "component", type: i2.FaIconComponent, selector: "fa-icon", inputs: ["icon", "title", "animation", "mask", "flip", "size", "pull", "border", "inverse", "symbol", "rotate", "fixedWidth", "transform", "a11yRole"] }] });
 }
 i0.ɵɵngDeclareClassMetadata({ minVersion: "12.0.0", version: "19.2.20", ngImport: i0, type: TranslationSettingsModal, decorators: [{
             type: Component,
-            args: [{ selector: 'app-translation-settings-modal', standalone: true, imports: [CommonModule, FormsModule, FontAwesomeModule], template: "<div\n  *ngIf=\"isVisibleState()\"\n  class=\"translation-modal-overlay\"\n  [class.translation-modal-overlay--embedded]=\"isEmbedded()\"\n  [ngStyle]=\"resolvedOverlayStyle()\"\n>\n  <div\n    class=\"translation-modal\"\n    [class.translation-modal--dark]=\"isDarkMode\"\n    [class.translation-modal--embedded]=\"isEmbedded()\"\n    [ngStyle]=\"resolvedContentStyle()\"\n  >\n    <div *ngIf=\"showHeader\" class=\"translation-modal__header\">\n      <div class=\"translation-modal__title-wrap\">\n        <span class=\"translation-modal__eyebrow\">Language routing</span>\n        <div class=\"translation-modal__title\">\n          <fa-icon [icon]=\"faLanguage\"></fa-icon>\n          <span>Translation Settings</span>\n        </div>\n        <p class=\"translation-modal__subtitle\">\n          Configure how your voice is translated out and how translated audio is routed back in.\n        </p>\n      </div>\n      <button type=\"button\" class=\"translation-modal__close\" (click)=\"closeModal()\" aria-label=\"Close translation settings\">\n        <fa-icon [icon]=\"faTimes\"></fa-icon>\n      </button>\n    </div>\n\n    <div class=\"translation-modal__body\" [class.translation-modal__body--embedded]=\"isEmbedded()\">\n      <div *ngIf=\"!translationAvailable\" class=\"translation-modal__notice translation-modal__notice--warning\">\n        Translation is not enabled for this room yet.\n      </div>\n\n      <div *ngIf=\"canUsePersonalTranslation\" class=\"translation-modal__notice\">\n        Personal translation is available{{ personalTranslationUsername ? ' for ' + personalTranslationUsername : '' }}.\n      </div>\n\n      <div class=\"translation-modal__tabs\" role=\"tablist\" aria-label=\"Translation settings tabs\">\n        <button\n          type=\"button\"\n          class=\"translation-modal__tab\"\n          [class.translation-modal__tab--active]=\"activeTab === 'speaking'\"\n          [attr.aria-selected]=\"activeTab === 'speaking'\"\n          (click)=\"activeTab = 'speaking'\"\n        >\n          <fa-icon [icon]=\"faMicrophone\"></fa-icon>\n          <span>My Voice Output</span>\n        </button>\n\n        <button\n          type=\"button\"\n          class=\"translation-modal__tab\"\n          [class.translation-modal__tab--active]=\"activeTab === 'listening'\"\n          [attr.aria-selected]=\"activeTab === 'listening'\"\n          (click)=\"activeTab = 'listening'\"\n        >\n          <fa-icon [icon]=\"faHeadphones\"></fa-icon>\n          <span>Listen To</span>\n        </button>\n      </div>\n\n      <div *ngIf=\"activeTab === 'speaking'\" class=\"translation-modal__section translation-modal__section--card\">\n        <div class=\"translation-modal__section-heading\">\n          <h3>My Voice Output</h3>\n          <p>\n            Choose your spoken language and decide whether your microphone should be translated for other participants.\n          </p>\n        </div>\n\n        <label class=\"translation-modal__toggle\">\n          <input type=\"checkbox\" [(ngModel)]=\"localSpokenEnabled\" [disabled]=\"!translationAvailable\" />\n          <span>Speak in a different language (translate my voice)</span>\n        </label>\n\n        <label class=\"translation-modal__field\">\n          <span>Spoken Language</span>\n          <select\n            [(ngModel)]=\"localSpokenLanguage\"\n            [disabled]=\"!translationAvailable || (translationConfig?.allowSpokenLanguageChange === false)\"\n          >\n            <option *ngFor=\"let language of spokenLanguageOptions\" [value]=\"language.code\">\n              {{ language.name }}\n            </option>\n          </select>\n        </label>\n\n        <label class=\"translation-modal__field\">\n          <span>Output Language</span>\n          <select [(ngModel)]=\"localDefaultOutputLanguage\" [disabled]=\"!translationAvailable\">\n            <option [value]=\"originalAudioValue\">Same as spoken language</option>\n            <option *ngFor=\"let language of listenLanguageOptions\" [value]=\"language.code\">\n              {{ language.name }}\n            </option>\n          </select>\n        </label>\n      </div>\n\n      <div *ngIf=\"activeTab === 'listening'\" class=\"translation-modal__section translation-modal__section--card\">\n        <div class=\"translation-modal__section-heading\">\n          <h3>Listen To</h3>\n          <p>\n            Pick a default translated feed for the room, or switch to per-speaker routing when individual channels are available.\n          </p>\n        </div>\n\n        <label class=\"translation-modal__toggle\">\n          <input type=\"checkbox\" [(ngModel)]=\"perSpeakerMode\" [disabled]=\"!translationAvailable || (translationConfig?.allowListenLanguageChange === false)\" />\n          <span>Use per-speaker translation preferences</span>\n        </label>\n\n        <label class=\"translation-modal__field\" *ngIf=\"!perSpeakerMode\">\n          <span>Default Listening Language</span>\n          <select\n            [(ngModel)]=\"localDefaultListenLanguage\"\n            [disabled]=\"!translationAvailable || (translationConfig?.allowListenLanguageChange === false)\"\n          >\n            <option [value]=\"originalAudioValue\">Original audio</option>\n            <option *ngFor=\"let language of listenLanguageOptions\" [value]=\"language.code\">\n              {{ language.name }}\n            </option>\n          </select>\n        </label>\n\n        <div *ngIf=\"perSpeakerMode\" class=\"translation-modal__speaker-list\">\n          <div *ngFor=\"let participant of listeningParticipants\" class=\"translation-modal__speaker-row\">\n            <div class=\"translation-modal__speaker-meta\">\n              <span class=\"translation-modal__speaker-name\">{{ getSpeakerName(participant) }}</span>\n              <span class=\"translation-modal__speaker-status\" *ngIf=\"!hasSpeakerOptions(participant)\">\n                No channels announced yet\n              </span>\n            </div>\n\n            <select\n              [ngModel]=\"getSpeakerSelection(participant)\"\n              (ngModelChange)=\"updateSpeakerPreference(participant, $event)\"\n              [disabled]=\"!hasSpeakerOptions(participant) || !translationAvailable\"\n            >\n              <option [value]=\"originalAudioValue\">Original audio</option>\n              <option *ngFor=\"let language of getSpeakerOptions(participant)\" [value]=\"language.code\">\n                {{ language.name }}\n              </option>\n            </select>\n          </div>\n        </div>\n      </div>\n\n      <div *ngIf=\"updateShowSubtitlesOnCards\" class=\"translation-modal__section translation-modal__section--card\">\n        <div class=\"translation-modal__section-heading\">\n          <h3>\n            <fa-icon [icon]=\"faClosedCaptioning\"></fa-icon>\n            <span>Show Subtitles on Video</span>\n          </h3>\n          <p>Display translated speech as subtitles on participant cards.</p>\n        </div>\n\n        <label class=\"translation-modal__toggle\">\n          <input type=\"checkbox\" [(ngModel)]=\"localShowSubtitlesOnCards\" />\n          <span>Show translated speech as live subtitles on participant cards</span>\n        </label>\n      </div>\n    </div>\n\n    <div class=\"translation-modal__footer\">\n      <button type=\"button\" class=\"translation-modal__secondary\" (click)=\"closeModal()\">Cancel</button>\n      <button\n        type=\"button\"\n        class=\"translation-modal__primary\"\n        (click)=\"saveSettings()\"\n        [disabled]=\"isSaving || (!translationAvailable && !updateShowSubtitlesOnCards)\"\n      >\n        {{ isSaving ? 'Saving...' : 'Apply Changes' }}\n      </button>\n    </div>\n  </div>\n</div>\n", styles: [".translation-modal-overlay{position:fixed;inset:0;z-index:1100;display:flex;align-items:center;justify-content:center;background:#0f172a73;padding:16px}.translation-modal{--tm-surface-bg: linear-gradient(180deg, rgba(255, 255, 255, .96) 0%, rgba(248, 250, 252, .94) 100%);--tm-border: rgba(148, 163, 184, .24);--tm-shadow: 0 24px 64px rgba(15, 23, 42, .22);--tm-divider: #e5e7eb;--tm-eyebrow: #64748b;--tm-text-primary: #0f172a;--tm-text-secondary: #475569;--tm-text-muted: #64748b;--tm-close-bg: rgba(255, 255, 255, .5);--tm-close-border: rgba(148, 163, 184, .24);--tm-close-color: #475569;--tm-tab-shell: rgba(15, 23, 42, .06);--tm-tab-active-bg: rgba(255, 255, 255, .92);--tm-card-border: rgba(148, 163, 184, .2);--tm-card-bg: rgba(255, 255, 255, .72);--tm-field-border: #cbd5e1;--tm-field-bg: #ffffff;--tm-field-text: #0f172a;--tm-toggle-text: #1e293b;--tm-notice-bg: #eff6ff;--tm-notice-text: #1d4ed8;--tm-warning-bg: #fff7ed;--tm-warning-text: #c2410c;--tm-secondary-bg: #e2e8f0;--tm-secondary-text: #0f172a;width:min(640px,100%);max-height:85vh;display:flex;flex-direction:column;background:var(--tm-surface-bg);border:1px solid var(--tm-border);border-radius:24px;box-shadow:var(--tm-shadow);backdrop-filter:blur(16px);overflow:hidden}.translation-modal--dark{--tm-surface-bg: linear-gradient(180deg, rgba(11, 21, 38, .98) 0%, rgba(15, 27, 49, .96) 100%);--tm-border: rgba(96, 165, 250, .2);--tm-shadow: 0 24px 64px rgba(2, 8, 23, .42);--tm-divider: rgba(148, 163, 184, .18);--tm-eyebrow: rgba(148, 163, 184, .9);--tm-text-primary: #f8fafc;--tm-text-secondary: rgba(226, 232, 240, .82);--tm-text-muted: rgba(148, 163, 184, .88);--tm-close-bg: rgba(15, 23, 42, .52);--tm-close-border: rgba(148, 163, 184, .2);--tm-close-color: rgba(226, 232, 240, .92);--tm-tab-shell: rgba(255, 255, 255, .08);--tm-tab-active-bg: rgba(11, 21, 38, .88);--tm-card-border: rgba(96, 165, 250, .16);--tm-card-bg: rgba(15, 27, 49, .62);--tm-field-border: rgba(148, 163, 184, .24);--tm-field-bg: rgba(9, 15, 28, .82);--tm-field-text: #f8fafc;--tm-toggle-text: rgba(226, 232, 240, .92);--tm-notice-bg: rgba(30, 64, 175, .16);--tm-notice-text: #93c5fd;--tm-warning-bg: rgba(120, 53, 15, .32);--tm-warning-text: #fdba74;--tm-secondary-bg: rgba(148, 163, 184, .16);--tm-secondary-text: #f8fafc}.translation-modal__header,.translation-modal__footer{display:flex;align-items:center;justify-content:space-between;padding:16px 20px;border-bottom:1px solid var(--tm-divider)}.translation-modal__footer{border-top:1px solid var(--tm-divider);border-bottom:none;justify-content:flex-end;gap:12px}.translation-modal__title-wrap{min-width:0;display:flex;flex-direction:column;gap:6px}.translation-modal__eyebrow{color:var(--tm-eyebrow);font-size:.72rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase}.translation-modal__title{display:flex;align-items:center;gap:10px;font-size:1.05rem;font-weight:700;color:var(--tm-text-primary)}.translation-modal__subtitle{margin:0;color:var(--tm-text-secondary);font-size:.84rem;line-height:1.55}.translation-modal__close{border:none;background:var(--tm-close-bg);color:var(--tm-close-color);cursor:pointer;font-size:1rem;width:38px;height:38px;border-radius:999px;border:1px solid var(--tm-close-border)}.translation-modal__body{overflow-y:auto;padding:20px;display:flex;flex-direction:column;gap:16px}.translation-modal__body--embedded{padding:18px 18px 20px}.translation-modal__tabs{display:flex;gap:8px;padding:4px;border-radius:16px;background:var(--tm-tab-shell)}.translation-modal__tab{flex:1;min-height:44px;display:inline-flex;align-items:center;justify-content:center;gap:8px;border:none;border-radius:13px;background:transparent;color:var(--tm-text-secondary);font-size:.9rem;font-weight:700;cursor:pointer;transition:background .16s ease,color .16s ease,box-shadow .16s ease}.translation-modal__tab--active{background:var(--tm-tab-active-bg);color:var(--tm-text-primary);box-shadow:0 1px 4px #0f172a1f}.translation-modal__section{display:flex;flex-direction:column;gap:12px}.translation-modal__section--card{padding:16px;border-radius:20px;border:1px solid var(--tm-card-border);background:var(--tm-card-bg)}.translation-modal__section-heading{display:flex;flex-direction:column;gap:6px}.translation-modal__section h3{margin:0;color:var(--tm-text-primary);font-size:.98rem}.translation-modal__section-heading h3{display:flex;align-items:center;gap:8px}.translation-modal__section-heading p{margin:0;color:var(--tm-text-muted);font-size:.84rem;line-height:1.5}.translation-modal__field{display:flex;flex-direction:column;gap:6px;color:var(--tm-text-secondary);font-size:.92rem}.translation-modal__field select,.translation-modal__speaker-row select{border:1px solid var(--tm-field-border);border-radius:10px;padding:10px 12px;font-size:.92rem;background:var(--tm-field-bg);color:var(--tm-field-text)}.translation-modal__toggle{display:flex;align-items:center;gap:10px;color:var(--tm-toggle-text);font-size:.93rem}.translation-modal__toggle input{width:16px;height:16px;accent-color:#14b8a6}.translation-modal__speaker-list{display:flex;flex-direction:column;gap:12px}.translation-modal__speaker-row{display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:12px;align-items:center}.translation-modal__speaker-meta{display:flex;flex-direction:column;gap:4px}.translation-modal__speaker-name{color:var(--tm-text-primary);font-weight:600}.translation-modal__speaker-status{color:var(--tm-text-muted);font-size:.82rem}.translation-modal__notice{border-radius:14px;padding:12px 14px;background:var(--tm-notice-bg);color:var(--tm-notice-text);font-size:.9rem}.translation-modal__notice--warning{background:var(--tm-warning-bg);color:var(--tm-warning-text)}.translation-modal__primary,.translation-modal__secondary{border:none;border-radius:999px;padding:10px 16px;font-size:.92rem;font-weight:700;cursor:pointer}.translation-modal__primary{background:linear-gradient(135deg,#0f766e,#14b8a6);color:#fff}.translation-modal__primary:disabled{opacity:.6;cursor:not-allowed}.translation-modal__secondary{background:var(--tm-secondary-bg);color:var(--tm-secondary-text)}@media(max-width:640px){.translation-modal__speaker-row{grid-template-columns:1fr}}\n"] }]
+            args: [{ selector: 'app-translation-settings-modal', standalone: true, imports: [CommonModule, FormsModule, FontAwesomeModule], template: "<div\n  *ngIf=\"isVisibleState()\"\n  class=\"translation-modal-overlay\"\n  [class.translation-modal-overlay--embedded]=\"isEmbedded()\"\n  [ngStyle]=\"resolvedOverlayStyle()\"\n>\n  <div\n    class=\"translation-modal\"\n    [class.translation-modal--dark]=\"isDarkMode\"\n    [class.translation-modal--embedded]=\"isEmbedded()\"\n    [ngStyle]=\"resolvedContentStyle()\"\n  >\n    <div *ngIf=\"showHeader\" class=\"translation-modal__header\">\n      <div class=\"translation-modal__title-wrap\">\n        <span class=\"translation-modal__eyebrow\">Language routing</span>\n        <div class=\"translation-modal__title\">\n          <fa-icon [icon]=\"faLanguage\"></fa-icon>\n          <span>Translation Settings</span>\n        </div>\n        <p class=\"translation-modal__subtitle\">\n          Configure how your voice is translated out and how translated audio is routed back in.\n        </p>\n      </div>\n      <button type=\"button\" class=\"translation-modal__close\" (click)=\"closeModal()\" aria-label=\"Close translation settings\">\n        <fa-icon [icon]=\"faTimes\"></fa-icon>\n      </button>\n    </div>\n\n    <div class=\"translation-modal__body\" [class.translation-modal__body--embedded]=\"isEmbedded()\">\n      <div *ngIf=\"!translationAvailable\" class=\"translation-modal__notice translation-modal__notice--warning\">\n        Translation is not enabled for this room yet.\n      </div>\n\n      <div *ngIf=\"canUsePersonalTranslation\" class=\"translation-modal__notice\">\n        Personal translation is available{{ personalTranslationUsername ? ' for ' + personalTranslationUsername : '' }}.\n      </div>\n\n      <div class=\"translation-modal__tabs\" role=\"tablist\" aria-label=\"Translation settings tabs\">\n        <button\n          type=\"button\"\n          class=\"translation-modal__tab\"\n          [class.translation-modal__tab--active]=\"activeTab === 'speaking'\"\n          [attr.aria-selected]=\"activeTab === 'speaking'\"\n          (click)=\"activeTab = 'speaking'\"\n        >\n          <fa-icon [icon]=\"faMicrophone\"></fa-icon>\n          <span>My Voice Output</span>\n        </button>\n\n        <button\n          type=\"button\"\n          class=\"translation-modal__tab\"\n          [class.translation-modal__tab--active]=\"activeTab === 'listening'\"\n          [attr.aria-selected]=\"activeTab === 'listening'\"\n          (click)=\"activeTab = 'listening'\"\n        >\n          <fa-icon [icon]=\"faHeadphones\"></fa-icon>\n          <span>Listen To</span>\n        </button>\n      </div>\n\n      <div *ngIf=\"activeTab === 'speaking'\" class=\"translation-modal__section translation-modal__section--card\">\n        <div class=\"translation-modal__section-heading\">\n          <h3>My Voice Output</h3>\n          <p>\n            Choose your spoken language and decide whether your microphone should be translated for other participants.\n          </p>\n        </div>\n\n        <label class=\"translation-modal__toggle\">\n          <input type=\"checkbox\" [(ngModel)]=\"localSpokenEnabled\" [disabled]=\"!translationAvailable\" />\n          <span>Speak in a different language (translate my voice)</span>\n        </label>\n\n        <div class=\"translation-modal__field-group\">\n          <label class=\"translation-modal__field\">\n            <span>Spoken Language</span>\n            <select\n              [(ngModel)]=\"localSpokenLanguage\"\n              [disabled]=\"!translationAvailable || (translationConfig?.allowSpokenLanguageChange === false)\"\n            >\n              <option *ngIf=\"spokenAutoDetectOffered\" value=\"auto\">Auto-detect</option>\n              <option *ngFor=\"let language of speakerLanguageOptions\" [value]=\"language.code\">\n                {{ getSpeakerLanguageLabel(language) }}\n              </option>\n            </select>\n          </label>\n          <p *ngIf=\"spokenAutoDetectOffered\" class=\"translation-modal__hint\">{{ autoDetectHint }}</p>\n        </div>\n\n        <div class=\"translation-modal__field-group\">\n          <label class=\"translation-modal__field\">\n            <span>Output Language</span>\n            <select [(ngModel)]=\"localDefaultOutputLanguage\" [disabled]=\"!translationAvailable\">\n              <option [value]=\"originalAudioValue\">Same as spoken language</option>\n              <optgroup\n                *ngFor=\"let group of visibleLanguageGroups('output', listenLanguageGroups, localDefaultOutputLanguage)\"\n                [label]=\"group.optgroupLabel\"\n              >\n                <option *ngFor=\"let language of group.languages\" [value]=\"language.code\">\n                  {{ language.name }}\n                </option>\n              </optgroup>\n            </select>\n          </label>\n          <button\n            *ngIf=\"hasCollapsedLanguageGroups(listenLanguageGroups)\"\n            type=\"button\"\n            class=\"translation-modal__more-toggle\"\n            (click)=\"toggleLanguageList('output', listenLanguageGroups, localDefaultOutputLanguage)\"\n          >\n            {{ isLanguageListExpanded('output', listenLanguageGroups, localDefaultOutputLanguage) ? 'Show fewer languages' : 'Show more languages' }}\n          </button>\n        </div>\n      </div>\n\n      <div *ngIf=\"activeTab === 'listening'\" class=\"translation-modal__section translation-modal__section--card\">\n        <div class=\"translation-modal__section-heading\">\n          <h3>Listen To</h3>\n          <p>\n            Pick a default translated feed for the room, or switch to per-speaker routing when individual channels are available.\n          </p>\n        </div>\n\n        <label class=\"translation-modal__toggle\">\n          <input type=\"checkbox\" [(ngModel)]=\"perSpeakerMode\" [disabled]=\"!translationAvailable || (translationConfig?.allowListenLanguageChange === false)\" />\n          <span>Use per-speaker translation preferences</span>\n        </label>\n\n        <div class=\"translation-modal__field-group\" *ngIf=\"!perSpeakerMode\">\n          <label class=\"translation-modal__field\">\n            <span>Default Listening Language</span>\n            <select\n              [(ngModel)]=\"localDefaultListenLanguage\"\n              [disabled]=\"!translationAvailable || (translationConfig?.allowListenLanguageChange === false)\"\n            >\n              <option [value]=\"originalAudioValue\">Original audio</option>\n              <optgroup\n                *ngFor=\"let group of visibleLanguageGroups('listen', listenLanguageGroups, localDefaultListenLanguage)\"\n                [label]=\"group.optgroupLabel\"\n              >\n                <option *ngFor=\"let language of group.languages\" [value]=\"language.code\">\n                  {{ language.name }}\n                </option>\n              </optgroup>\n            </select>\n          </label>\n          <button\n            *ngIf=\"hasCollapsedLanguageGroups(listenLanguageGroups)\"\n            type=\"button\"\n            class=\"translation-modal__more-toggle\"\n            (click)=\"toggleLanguageList('listen', listenLanguageGroups, localDefaultListenLanguage)\"\n          >\n            {{ isLanguageListExpanded('listen', listenLanguageGroups, localDefaultListenLanguage) ? 'Show fewer languages' : 'Show more languages' }}\n          </button>\n        </div>\n\n        <div *ngIf=\"perSpeakerMode\" class=\"translation-modal__speaker-list\">\n          <div *ngFor=\"let participant of listeningParticipants\" class=\"translation-modal__speaker-row\">\n            <div class=\"translation-modal__speaker-meta\">\n              <span class=\"translation-modal__speaker-name\">{{ getSpeakerName(participant) }}</span>\n              <span class=\"translation-modal__speaker-status\" *ngIf=\"!hasSpeakerOptions(participant)\">\n                No channels announced yet\n              </span>\n            </div>\n\n            <div class=\"translation-modal__speaker-control\">\n              <select\n                [ngModel]=\"getSpeakerSelection(participant)\"\n                (ngModelChange)=\"updateSpeakerPreference(participant, $event)\"\n                [disabled]=\"!hasSpeakerOptions(participant) || !translationAvailable\"\n              >\n                <option [value]=\"originalAudioValue\">Original audio</option>\n                <optgroup\n                  *ngFor=\"let group of visibleLanguageGroups(getSpeakerListKey(participant), getSpeakerOptionGroups(participant), getSpeakerSelection(participant))\"\n                  [label]=\"group.optgroupLabel\"\n                >\n                  <option *ngFor=\"let language of group.languages\" [value]=\"language.code\">\n                    {{ language.name }}\n                  </option>\n                </optgroup>\n              </select>\n              <button\n                *ngIf=\"hasCollapsedLanguageGroups(getSpeakerOptionGroups(participant))\"\n                type=\"button\"\n                class=\"translation-modal__more-toggle\"\n                (click)=\"toggleLanguageList(getSpeakerListKey(participant), getSpeakerOptionGroups(participant), getSpeakerSelection(participant))\"\n              >\n                {{ isLanguageListExpanded(getSpeakerListKey(participant), getSpeakerOptionGroups(participant), getSpeakerSelection(participant)) ? 'Show fewer languages' : 'Show more languages' }}\n              </button>\n            </div>\n          </div>\n        </div>\n      </div>\n\n      <div *ngIf=\"updateShowSubtitlesOnCards\" class=\"translation-modal__section translation-modal__section--card\">\n        <div class=\"translation-modal__section-heading\">\n          <h3>\n            <fa-icon [icon]=\"faClosedCaptioning\"></fa-icon>\n            <span>Show Subtitles on Video</span>\n          </h3>\n          <p>Display translated speech as subtitles on participant cards.</p>\n        </div>\n\n        <label class=\"translation-modal__toggle\">\n          <input type=\"checkbox\" [(ngModel)]=\"localShowSubtitlesOnCards\" />\n          <span>Show translated speech as live subtitles on participant cards</span>\n        </label>\n      </div>\n    </div>\n\n    <div class=\"translation-modal__footer\">\n      <button type=\"button\" class=\"translation-modal__secondary\" (click)=\"closeModal()\">Cancel</button>\n      <button\n        type=\"button\"\n        class=\"translation-modal__primary\"\n        (click)=\"saveSettings()\"\n        [disabled]=\"isSaving || (!translationAvailable && !updateShowSubtitlesOnCards)\"\n      >\n        {{ isSaving ? 'Saving...' : 'Apply Changes' }}\n      </button>\n    </div>\n  </div>\n</div>\n", styles: [".translation-modal-overlay{position:fixed;inset:0;z-index:1100;display:flex;align-items:center;justify-content:center;background:#0f172a73;padding:16px}.translation-modal{--tm-surface-bg: linear-gradient(180deg, rgba(255, 255, 255, .96) 0%, rgba(248, 250, 252, .94) 100%);--tm-border: rgba(148, 163, 184, .24);--tm-shadow: 0 24px 64px rgba(15, 23, 42, .22);--tm-divider: #e5e7eb;--tm-eyebrow: #64748b;--tm-text-primary: #0f172a;--tm-text-secondary: #475569;--tm-text-muted: #64748b;--tm-close-bg: rgba(255, 255, 255, .5);--tm-close-border: rgba(148, 163, 184, .24);--tm-close-color: #475569;--tm-tab-shell: rgba(15, 23, 42, .06);--tm-tab-active-bg: rgba(255, 255, 255, .92);--tm-card-border: rgba(148, 163, 184, .2);--tm-card-bg: rgba(255, 255, 255, .72);--tm-field-border: #cbd5e1;--tm-field-bg: #ffffff;--tm-field-text: #0f172a;--tm-toggle-text: #1e293b;--tm-notice-bg: #eff6ff;--tm-notice-text: #1d4ed8;--tm-warning-bg: #fff7ed;--tm-warning-text: #c2410c;--tm-secondary-bg: #e2e8f0;--tm-secondary-text: #0f172a;width:min(640px,100%);max-height:85vh;display:flex;flex-direction:column;background:var(--tm-surface-bg);border:1px solid var(--tm-border);border-radius:24px;box-shadow:var(--tm-shadow);backdrop-filter:blur(16px);overflow:hidden}.translation-modal--dark{--tm-surface-bg: linear-gradient(180deg, rgba(11, 21, 38, .98) 0%, rgba(15, 27, 49, .96) 100%);--tm-border: rgba(96, 165, 250, .2);--tm-shadow: 0 24px 64px rgba(2, 8, 23, .42);--tm-divider: rgba(148, 163, 184, .18);--tm-eyebrow: rgba(148, 163, 184, .9);--tm-text-primary: #f8fafc;--tm-text-secondary: rgba(226, 232, 240, .82);--tm-text-muted: rgba(148, 163, 184, .88);--tm-close-bg: rgba(15, 23, 42, .52);--tm-close-border: rgba(148, 163, 184, .2);--tm-close-color: rgba(226, 232, 240, .92);--tm-tab-shell: rgba(255, 255, 255, .08);--tm-tab-active-bg: rgba(11, 21, 38, .88);--tm-card-border: rgba(96, 165, 250, .16);--tm-card-bg: rgba(15, 27, 49, .62);--tm-field-border: rgba(148, 163, 184, .24);--tm-field-bg: rgba(9, 15, 28, .82);--tm-field-text: #f8fafc;--tm-toggle-text: rgba(226, 232, 240, .92);--tm-notice-bg: rgba(30, 64, 175, .16);--tm-notice-text: #93c5fd;--tm-warning-bg: rgba(120, 53, 15, .32);--tm-warning-text: #fdba74;--tm-secondary-bg: rgba(148, 163, 184, .16);--tm-secondary-text: #f8fafc}.translation-modal__header,.translation-modal__footer{display:flex;align-items:center;justify-content:space-between;padding:16px 20px;border-bottom:1px solid var(--tm-divider)}.translation-modal__footer{border-top:1px solid var(--tm-divider);border-bottom:none;justify-content:flex-end;gap:12px}.translation-modal__title-wrap{min-width:0;display:flex;flex-direction:column;gap:6px}.translation-modal__eyebrow{color:var(--tm-eyebrow);font-size:.72rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase}.translation-modal__title{display:flex;align-items:center;gap:10px;font-size:1.05rem;font-weight:700;color:var(--tm-text-primary)}.translation-modal__subtitle{margin:0;color:var(--tm-text-secondary);font-size:.84rem;line-height:1.55}.translation-modal__close{border:none;background:var(--tm-close-bg);color:var(--tm-close-color);cursor:pointer;font-size:1rem;width:38px;height:38px;border-radius:999px;border:1px solid var(--tm-close-border)}.translation-modal__body{overflow-y:auto;padding:20px;display:flex;flex-direction:column;gap:16px}.translation-modal__body--embedded{padding:18px 18px 20px}.translation-modal__tabs{display:flex;gap:8px;padding:4px;border-radius:16px;background:var(--tm-tab-shell)}.translation-modal__tab{flex:1;min-height:44px;display:inline-flex;align-items:center;justify-content:center;gap:8px;border:none;border-radius:13px;background:transparent;color:var(--tm-text-secondary);font-size:.9rem;font-weight:700;cursor:pointer;transition:background .16s ease,color .16s ease,box-shadow .16s ease}.translation-modal__tab--active{background:var(--tm-tab-active-bg);color:var(--tm-text-primary);box-shadow:0 1px 4px #0f172a1f}.translation-modal__section{display:flex;flex-direction:column;gap:12px}.translation-modal__section--card{padding:16px;border-radius:20px;border:1px solid var(--tm-card-border);background:var(--tm-card-bg)}.translation-modal__section-heading{display:flex;flex-direction:column;gap:6px}.translation-modal__section h3{margin:0;color:var(--tm-text-primary);font-size:.98rem}.translation-modal__section-heading h3{display:flex;align-items:center;gap:8px}.translation-modal__section-heading p{margin:0;color:var(--tm-text-muted);font-size:.84rem;line-height:1.5}.translation-modal__field{display:flex;flex-direction:column;gap:6px;color:var(--tm-text-secondary);font-size:.92rem}.translation-modal__field select,.translation-modal__speaker-row select{border:1px solid var(--tm-field-border);border-radius:10px;padding:10px 12px;font-size:.92rem;background:var(--tm-field-bg);color:var(--tm-field-text)}.translation-modal__field-group,.translation-modal__speaker-control{display:flex;flex-direction:column;align-items:stretch;gap:6px;min-width:0}.translation-modal__hint{margin:0;color:var(--tm-text-muted);font-size:.82rem;line-height:1.5}.translation-modal__more-toggle{align-self:flex-start;padding:0;border:none;background:transparent;color:#0f766e;font-size:.82rem;font-weight:600;cursor:pointer}.translation-modal--dark .translation-modal__more-toggle{color:#5eead4}.translation-modal__toggle{display:flex;align-items:center;gap:10px;color:var(--tm-toggle-text);font-size:.93rem}.translation-modal__toggle input{width:16px;height:16px;accent-color:#14b8a6}.translation-modal__speaker-list{display:flex;flex-direction:column;gap:12px}.translation-modal__speaker-row{display:grid;grid-template-columns:minmax(0,1fr) 220px;gap:12px;align-items:center}.translation-modal__speaker-meta{display:flex;flex-direction:column;gap:4px}.translation-modal__speaker-name{color:var(--tm-text-primary);font-weight:600}.translation-modal__speaker-status{color:var(--tm-text-muted);font-size:.82rem}.translation-modal__notice{border-radius:14px;padding:12px 14px;background:var(--tm-notice-bg);color:var(--tm-notice-text);font-size:.9rem}.translation-modal__notice--warning{background:var(--tm-warning-bg);color:var(--tm-warning-text)}.translation-modal__primary,.translation-modal__secondary{border:none;border-radius:999px;padding:10px 16px;font-size:.92rem;font-weight:700;cursor:pointer}.translation-modal__primary{background:linear-gradient(135deg,#0f766e,#14b8a6);color:#fff}.translation-modal__primary:disabled{opacity:.6;cursor:not-allowed}.translation-modal__secondary{background:var(--tm-secondary-bg);color:var(--tm-secondary-text)}@media(max-width:640px){.translation-modal__speaker-row{grid-template-columns:1fr}}\n"] }]
         }], propDecorators: { isVisible: [{
                 type: Input
             }], onClose: [{
@@ -27848,6 +28928,8 @@ i0.ɵɵngDeclareClassMetadata({ minVersion: "12.0.0", version: "19.2.20", ngImpo
             }], renderMode: [{
                 type: Input
             }], showHeader: [{
+                type: Input
+            }], languageCapabilityStack: [{
                 type: Input
             }] } });
 
@@ -27942,11 +29024,11 @@ class ParticipantListItem {
         }
     }
     static ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "19.2.20", ngImport: i0, type: ParticipantListItem, deps: [], target: i0.ɵɵFactoryTarget.Component });
-    static ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "14.0.0", version: "19.2.20", type: ParticipantListItem, isStandalone: true, selector: "app-participant-list-item", inputs: { participant: "participant", isBroadcast: "isBroadcast", onMuteParticipants: "onMuteParticipants", onMessageParticipants: "onMessageParticipants", onRemoveParticipants: "onRemoveParticipants", socket: "socket", coHostResponsibility: "coHostResponsibility", member: "member", islevel: "islevel", showAlert: "showAlert", coHost: "coHost", roomName: "roomName", updateIsMessagesModalVisible: "updateIsMessagesModalVisible", updateDirectMessageDetails: "updateDirectMessageDetails", updateStartDirectMessage: "updateStartDirectMessage", participants: "participants", updateParticipants: "updateParticipants" }, ngImport: i0, template: "<div class=\"participant-item\">\r\n  <div class=\"participant-item__identity\">\r\n    <span class=\"participant-item__avatar\">{{ participant.name.charAt(0).toUpperCase() }}</span>\r\n    <p class=\"participant-item__name\">\r\n      {{ participant.islevel === '2' ? participant.name + ' (host)' : participant.name }}\r\n    </p>\r\n  </div>\r\n  <div *ngIf=\"!isBroadcast\" class=\"participant-item__status\" [class.participant-item__status--muted]=\"participant.muted\">\r\n    <fa-icon [icon]=\"faDotCircle\"></fa-icon>\r\n  </div>\r\n  <div *ngIf=\"!isBroadcast\" class=\"participant-item__actions\">\r\n    <button type=\"button\" class=\"participant-item__button\" (click)=\"muteParticipant()\" aria-label=\"Toggle participant audio\">\r\n      <fa-icon [icon]=\"getIconName()\"></fa-icon>\r\n    </button>\r\n    <button type=\"button\" class=\"participant-item__button\" (click)=\"messageParticipant()\" aria-label=\"Message participant\">\r\n      <fa-icon [icon]=\"faComment\"></fa-icon>\r\n    </button>\r\n  </div>\r\n  <div class=\"participant-item__actions participant-item__actions--danger\">\r\n    <button type=\"button\" class=\"participant-item__button participant-item__button--danger\" (click)=\"removeParticipant()\" aria-label=\"Remove participant\">\r\n      <fa-icon [icon]=\"faTrash\"></fa-icon>\r\n    </button>\r\n  </div>\r\n</div>\r\n", styles: [":host{display:block;width:100%}.participant-item{display:flex;align-items:center;gap:10px;min-width:0;width:100%;padding:10px 12px;box-sizing:border-box;border:1px solid var(--ms-modern-border-subtle, rgba(148, 163, 184, .22));border-radius:16px;background:color-mix(in srgb,var(--ms-modern-panel-surface, #0f172a) 72%,transparent)}.participant-item__identity{flex:1;min-width:0;display:flex;align-items:center;gap:10px}.participant-item__avatar{width:34px;height:34px;flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;border-radius:50%;background:linear-gradient(135deg,#4f46e5db,#14b8a6c7);color:#fff;font-weight:800;font-size:.85rem}.participant-item__name{min-width:0;margin:0;color:var(--ms-modern-text-primary, #e2e8f0);font-size:.9rem;font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.participant-item__status{color:#22c55e;font-size:.9rem}.participant-item__status--muted{color:#ef4444}.participant-item__actions{display:inline-flex;align-items:center;gap:6px}.participant-item__button{width:34px;height:34px;display:inline-flex;align-items:center;justify-content:center;border:none;border-radius:999px;background:color-mix(in srgb,var(--ms-modern-accent, #14b8a6) 15%,transparent);color:var(--ms-modern-text-primary, #e2e8f0);cursor:pointer}.participant-item__button--danger{background:#ef444429;color:#f87171}\n"], dependencies: [{ kind: "ngmodule", type: CommonModule }, { kind: "directive", type: i1.NgIf, selector: "[ngIf]", inputs: ["ngIf", "ngIfThen", "ngIfElse"] }, { kind: "ngmodule", type: FontAwesomeModule }, { kind: "component", type: i2.FaIconComponent, selector: "fa-icon", inputs: ["icon", "title", "animation", "mask", "flip", "size", "pull", "border", "inverse", "symbol", "rotate", "fixedWidth", "transform", "a11yRole"] }] });
+    static ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "14.0.0", version: "19.2.20", type: ParticipantListItem, isStandalone: true, selector: "app-participant-list-item", inputs: { participant: "participant", isBroadcast: "isBroadcast", onMuteParticipants: "onMuteParticipants", onMessageParticipants: "onMessageParticipants", onRemoveParticipants: "onRemoveParticipants", socket: "socket", coHostResponsibility: "coHostResponsibility", member: "member", islevel: "islevel", showAlert: "showAlert", coHost: "coHost", roomName: "roomName", updateIsMessagesModalVisible: "updateIsMessagesModalVisible", updateDirectMessageDetails: "updateDirectMessageDetails", updateStartDirectMessage: "updateStartDirectMessage", participants: "participants", updateParticipants: "updateParticipants" }, ngImport: i0, template: "<div class=\"participant-item\">\r\n  <div class=\"participant-item__identity\">\r\n    <span class=\"participant-item__avatar\">{{ (participant.displayName || participant.name).charAt(0).toUpperCase() }}</span>\r\n    <p class=\"participant-item__name\">\r\n      {{ participant.islevel === '2' ? (participant.displayName || participant.name) + ' (host)' : (participant.displayName || participant.name) }}\r\n    </p>\r\n  </div>\r\n  <div *ngIf=\"!isBroadcast\" class=\"participant-item__status\" [class.participant-item__status--muted]=\"participant.muted\">\r\n    <fa-icon [icon]=\"faDotCircle\"></fa-icon>\r\n  </div>\r\n  <div *ngIf=\"!isBroadcast\" class=\"participant-item__actions\">\r\n    <button type=\"button\" class=\"participant-item__button\" (click)=\"muteParticipant()\" aria-label=\"Toggle participant audio\">\r\n      <fa-icon [icon]=\"getIconName()\"></fa-icon>\r\n    </button>\r\n    <button type=\"button\" class=\"participant-item__button\" (click)=\"messageParticipant()\" aria-label=\"Message participant\">\r\n      <fa-icon [icon]=\"faComment\"></fa-icon>\r\n    </button>\r\n  </div>\r\n  <div class=\"participant-item__actions participant-item__actions--danger\">\r\n    <button type=\"button\" class=\"participant-item__button participant-item__button--danger\" (click)=\"removeParticipant()\" aria-label=\"Remove participant\">\r\n      <fa-icon [icon]=\"faTrash\"></fa-icon>\r\n    </button>\r\n  </div>\r\n</div>\r\n", styles: [":host{display:block;width:100%}.participant-item{display:flex;align-items:center;gap:10px;min-width:0;width:100%;padding:10px 12px;box-sizing:border-box;border:1px solid var(--ms-modern-border-subtle, rgba(148, 163, 184, .22));border-radius:16px;background:color-mix(in srgb,var(--ms-modern-panel-surface, #0f172a) 72%,transparent)}.participant-item__identity{flex:1;min-width:0;display:flex;align-items:center;gap:10px}.participant-item__avatar{width:34px;height:34px;flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;border-radius:50%;background:linear-gradient(135deg,#4f46e5db,#14b8a6c7);color:#fff;font-weight:800;font-size:.85rem}.participant-item__name{min-width:0;margin:0;color:var(--ms-modern-text-primary, #e2e8f0);font-size:.9rem;font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.participant-item__status{color:#22c55e;font-size:.9rem}.participant-item__status--muted{color:#ef4444}.participant-item__actions{display:inline-flex;align-items:center;gap:6px}.participant-item__button{width:34px;height:34px;display:inline-flex;align-items:center;justify-content:center;border:none;border-radius:999px;background:color-mix(in srgb,var(--ms-modern-accent, #14b8a6) 15%,transparent);color:var(--ms-modern-text-primary, #e2e8f0);cursor:pointer}.participant-item__button--danger{background:#ef444429;color:#f87171}\n"], dependencies: [{ kind: "ngmodule", type: CommonModule }, { kind: "directive", type: i1.NgIf, selector: "[ngIf]", inputs: ["ngIf", "ngIfThen", "ngIfElse"] }, { kind: "ngmodule", type: FontAwesomeModule }, { kind: "component", type: i2.FaIconComponent, selector: "fa-icon", inputs: ["icon", "title", "animation", "mask", "flip", "size", "pull", "border", "inverse", "symbol", "rotate", "fixedWidth", "transform", "a11yRole"] }] });
 }
 i0.ɵɵngDeclareClassMetadata({ minVersion: "12.0.0", version: "19.2.20", ngImport: i0, type: ParticipantListItem, decorators: [{
             type: Component,
-            args: [{ selector: 'app-participant-list-item', imports: [CommonModule, FontAwesomeModule], template: "<div class=\"participant-item\">\r\n  <div class=\"participant-item__identity\">\r\n    <span class=\"participant-item__avatar\">{{ participant.name.charAt(0).toUpperCase() }}</span>\r\n    <p class=\"participant-item__name\">\r\n      {{ participant.islevel === '2' ? participant.name + ' (host)' : participant.name }}\r\n    </p>\r\n  </div>\r\n  <div *ngIf=\"!isBroadcast\" class=\"participant-item__status\" [class.participant-item__status--muted]=\"participant.muted\">\r\n    <fa-icon [icon]=\"faDotCircle\"></fa-icon>\r\n  </div>\r\n  <div *ngIf=\"!isBroadcast\" class=\"participant-item__actions\">\r\n    <button type=\"button\" class=\"participant-item__button\" (click)=\"muteParticipant()\" aria-label=\"Toggle participant audio\">\r\n      <fa-icon [icon]=\"getIconName()\"></fa-icon>\r\n    </button>\r\n    <button type=\"button\" class=\"participant-item__button\" (click)=\"messageParticipant()\" aria-label=\"Message participant\">\r\n      <fa-icon [icon]=\"faComment\"></fa-icon>\r\n    </button>\r\n  </div>\r\n  <div class=\"participant-item__actions participant-item__actions--danger\">\r\n    <button type=\"button\" class=\"participant-item__button participant-item__button--danger\" (click)=\"removeParticipant()\" aria-label=\"Remove participant\">\r\n      <fa-icon [icon]=\"faTrash\"></fa-icon>\r\n    </button>\r\n  </div>\r\n</div>\r\n", styles: [":host{display:block;width:100%}.participant-item{display:flex;align-items:center;gap:10px;min-width:0;width:100%;padding:10px 12px;box-sizing:border-box;border:1px solid var(--ms-modern-border-subtle, rgba(148, 163, 184, .22));border-radius:16px;background:color-mix(in srgb,var(--ms-modern-panel-surface, #0f172a) 72%,transparent)}.participant-item__identity{flex:1;min-width:0;display:flex;align-items:center;gap:10px}.participant-item__avatar{width:34px;height:34px;flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;border-radius:50%;background:linear-gradient(135deg,#4f46e5db,#14b8a6c7);color:#fff;font-weight:800;font-size:.85rem}.participant-item__name{min-width:0;margin:0;color:var(--ms-modern-text-primary, #e2e8f0);font-size:.9rem;font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.participant-item__status{color:#22c55e;font-size:.9rem}.participant-item__status--muted{color:#ef4444}.participant-item__actions{display:inline-flex;align-items:center;gap:6px}.participant-item__button{width:34px;height:34px;display:inline-flex;align-items:center;justify-content:center;border:none;border-radius:999px;background:color-mix(in srgb,var(--ms-modern-accent, #14b8a6) 15%,transparent);color:var(--ms-modern-text-primary, #e2e8f0);cursor:pointer}.participant-item__button--danger{background:#ef444429;color:#f87171}\n"] }]
+            args: [{ selector: 'app-participant-list-item', imports: [CommonModule, FontAwesomeModule], template: "<div class=\"participant-item\">\r\n  <div class=\"participant-item__identity\">\r\n    <span class=\"participant-item__avatar\">{{ (participant.displayName || participant.name).charAt(0).toUpperCase() }}</span>\r\n    <p class=\"participant-item__name\">\r\n      {{ participant.islevel === '2' ? (participant.displayName || participant.name) + ' (host)' : (participant.displayName || participant.name) }}\r\n    </p>\r\n  </div>\r\n  <div *ngIf=\"!isBroadcast\" class=\"participant-item__status\" [class.participant-item__status--muted]=\"participant.muted\">\r\n    <fa-icon [icon]=\"faDotCircle\"></fa-icon>\r\n  </div>\r\n  <div *ngIf=\"!isBroadcast\" class=\"participant-item__actions\">\r\n    <button type=\"button\" class=\"participant-item__button\" (click)=\"muteParticipant()\" aria-label=\"Toggle participant audio\">\r\n      <fa-icon [icon]=\"getIconName()\"></fa-icon>\r\n    </button>\r\n    <button type=\"button\" class=\"participant-item__button\" (click)=\"messageParticipant()\" aria-label=\"Message participant\">\r\n      <fa-icon [icon]=\"faComment\"></fa-icon>\r\n    </button>\r\n  </div>\r\n  <div class=\"participant-item__actions participant-item__actions--danger\">\r\n    <button type=\"button\" class=\"participant-item__button participant-item__button--danger\" (click)=\"removeParticipant()\" aria-label=\"Remove participant\">\r\n      <fa-icon [icon]=\"faTrash\"></fa-icon>\r\n    </button>\r\n  </div>\r\n</div>\r\n", styles: [":host{display:block;width:100%}.participant-item{display:flex;align-items:center;gap:10px;min-width:0;width:100%;padding:10px 12px;box-sizing:border-box;border:1px solid var(--ms-modern-border-subtle, rgba(148, 163, 184, .22));border-radius:16px;background:color-mix(in srgb,var(--ms-modern-panel-surface, #0f172a) 72%,transparent)}.participant-item__identity{flex:1;min-width:0;display:flex;align-items:center;gap:10px}.participant-item__avatar{width:34px;height:34px;flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;border-radius:50%;background:linear-gradient(135deg,#4f46e5db,#14b8a6c7);color:#fff;font-weight:800;font-size:.85rem}.participant-item__name{min-width:0;margin:0;color:var(--ms-modern-text-primary, #e2e8f0);font-size:.9rem;font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.participant-item__status{color:#22c55e;font-size:.9rem}.participant-item__status--muted{color:#ef4444}.participant-item__actions{display:inline-flex;align-items:center;gap:6px}.participant-item__button{width:34px;height:34px;display:inline-flex;align-items:center;justify-content:center;border:none;border-radius:999px;background:color-mix(in srgb,var(--ms-modern-accent, #14b8a6) 15%,transparent);color:var(--ms-modern-text-primary, #e2e8f0);cursor:pointer}.participant-item__button--danger{background:#ef444429;color:#f87171}\n"] }]
         }], propDecorators: { participant: [{
                 type: Input
             }], isBroadcast: [{
@@ -28085,18 +29167,18 @@ class ParticipantListOthersItem {
     getParticipantDisplayName() {
         if (this.participant.islevel === '2') {
             return this.participant.name === this.member
-                ? `${this.participant.name} (you)`
-                : `${this.participant.name} (host)`;
+                ? `${this.participant.displayName || this.participant.name} (you)`
+                : `${this.participant.displayName || this.participant.name} (host)`;
         }
         else {
             if (this.participant.name === this.member) {
-                return `${this.participant.name} (you)`;
+                return `${this.participant.displayName || this.participant.name} (you)`;
             }
             else if (this.coHost === this.participant.name) {
-                return `${this.participant.name} (co-host)`;
+                return `${this.participant.displayName || this.participant.name} (co-host)`;
             }
             else {
-                return this.participant.name;
+                return this.participant.displayName || this.participant.name;
             }
         }
     }
@@ -33817,6 +34899,489 @@ const initialValuesState = {
     menuActive: false,
     commentsActive: false,
 };
+
+/** Injection token for the options when the prompt is created with an injector. */
+const SCREEN_AUDIO_PROMPT_OPTIONS = 'screenAudioPromptOptions';
+const STYLE_ID = 'mediasfu-screen-audio-prompt-style';
+const KEYFRAMES = `
+@keyframes mediasfuSapFade { from { opacity: 0 } to { opacity: 1 } }
+@keyframes mediasfuSapRise { from { opacity: 0; transform: translateY(12px) scale(.97) } to { opacity: 1; transform: none } }
+[data-screen-audio-prompt="true"] [data-choice]:focus-visible,
+[data-screen-audio-prompt="true"] button:focus-visible { outline: 2px solid var(--sap-accent); outline-offset: 2px }
+@media (prefers-reduced-motion: reduce) {
+  [data-screen-audio-prompt="true"], [data-screen-audio-prompt="true"] [role="dialog"] { animation: none !important }
+}`;
+const prefersDark = () => typeof window !== 'undefined' &&
+    typeof window.matchMedia === 'function' &&
+    window.matchMedia('(prefers-color-scheme: dark)').matches;
+// Slate surfaces and a teal accent (the Modern UI's neutral palette).
+const DARK = {
+    scrim: 'rgba(2, 6, 23, 0.62)', panel: 'rgba(15, 23, 42, 0.94)', border: 'rgba(148, 163, 184, 0.18)',
+    text: '#f1f5f9', muted: '#94a3b8', tile: 'rgba(30, 41, 59, 0.75)', tileBorder: 'rgba(148, 163, 184, 0.16)',
+    accent: '#2dd4bf', accentSoft: 'rgba(45, 212, 191, 0.14)', accentLine: 'rgba(45, 212, 191, 0.55)',
+    icon: '#cbd5e1', onAccent: '#042f2e', shadow: '0 24px 64px rgba(0, 0, 0, 0.55)',
+};
+const LIGHT = {
+    scrim: 'rgba(15, 23, 42, 0.38)', panel: 'rgba(255, 255, 255, 0.97)', border: 'rgba(15, 23, 42, 0.08)',
+    text: '#0f172a', muted: '#64748b', tile: '#f8fafc', tileBorder: 'rgba(15, 23, 42, 0.08)',
+    accent: '#0d9488', accentSoft: 'rgba(13, 148, 136, 0.09)', accentLine: 'rgba(13, 148, 136, 0.5)',
+    icon: '#475569', onAccent: '#ffffff', shadow: '0 24px 64px rgba(15, 23, 42, 0.22)',
+};
+/**
+ * Asks whether a screen share should include the audio of the shared tab or screen. The browser's own picker opens
+ * after the choice, so the user still decides what to share there. Emits `choice` once with `audio`, `video`
+ * (screen only) or `null` (cancelled). Esc and a click on the backdrop cancel.
+ *
+ * Usually shown through `ScreenAudioPromptService.ask()`, which the room components pass to the screen-share flow when
+ * the media server supports screen audio and the browser can capture it (Chromium desktop).
+ *
+ * @example
+ * ```html
+ * <app-screen-audio-prompt [isDarkMode]="true" (choice)="onChoice($event)"></app-screen-audio-prompt>
+ * ```
+ */
+class ScreenAudioPromptComponent {
+    isDarkMode;
+    title = 'Share audio too?';
+    message = 'Include the sound from what you share, such as a video or music.';
+    shareWithAudioLabel = 'Screen + audio';
+    shareWithAudioHint = 'Everyone hears the tab or screen you share';
+    shareScreenOnlyLabel = 'Screen only';
+    shareScreenOnlyHint = 'Share the picture without its sound';
+    cancelLabel = 'Cancel';
+    footnote = 'Your browser asks what to share next. For a tab, keep “Share tab audio” on.';
+    recommendedLabel = 'Recommended';
+    /** Emits once with `audio`, `video` or `null` (cancelled). */
+    choice = new EventEmitter();
+    primaryButton;
+    hovered = null;
+    chosen = false;
+    constructor(injectedOptions) {
+        if (injectedOptions)
+            this.applyOptions(injectedOptions);
+    }
+    /** Copies the defined options onto the inputs (undefined values keep the defaults). */
+    applyOptions(options) {
+        for (const [key, value] of Object.entries(options)) {
+            if (value !== undefined)
+                this[key] = value;
+        }
+    }
+    ngAfterViewInit() {
+        ensureKeyframes();
+        this.primaryButton?.nativeElement.focus();
+    }
+    ngOnDestroy() {
+        this.chosen = true;
+    }
+    onKeydown(event) {
+        if (event.key === 'Escape')
+            this.choose(null);
+    }
+    onBackdropClick(event) {
+        if (event.target === event.currentTarget)
+            this.choose(null);
+    }
+    choose(choice) {
+        if (this.chosen)
+            return;
+        this.chosen = true;
+        this.choice.emit(choice);
+    }
+    colors() {
+        return this.isDarkMode ?? prefersDark() ? DARK : LIGHT;
+    }
+    scrimStyle() {
+        return {
+            position: 'fixed',
+            inset: 0,
+            zIndex: 2147483000,
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'center',
+            padding: '16px',
+            background: this.colors().scrim,
+            backdropFilter: 'blur(6px)',
+            '-webkit-backdrop-filter': 'blur(6px)',
+            animation: 'mediasfuSapFade .18s ease-out',
+            '--sap-accent': this.colors().accent,
+        };
+    }
+    panelStyle() {
+        const c = this.colors();
+        return {
+            position: 'relative',
+            width: '100%',
+            maxWidth: '400px',
+            borderRadius: '20px',
+            padding: '22px 20px 18px',
+            background: c.panel,
+            color: c.text,
+            border: `1px solid ${c.border}`,
+            boxShadow: c.shadow,
+            backdropFilter: 'blur(18px) saturate(140%)',
+            '-webkit-backdrop-filter': 'blur(18px) saturate(140%)',
+            fontFamily: 'inherit',
+            animation: 'mediasfuSapRise .22s cubic-bezier(.2,.8,.2,1)',
+        };
+    }
+    closeButtonStyle = {
+        position: 'absolute', top: '12px', right: '12px', width: '32px', height: '32px', borderRadius: '10px',
+        border: 'none', background: 'transparent', display: 'grid', placeItems: 'center', cursor: 'pointer',
+    };
+    titleStyle = { margin: '0 36px 6px 2px', fontSize: '18px', fontWeight: 700, letterSpacing: '-0.01em' };
+    messageStyle() {
+        return { margin: '0 0 16px 2px', fontSize: '14px', lineHeight: 1.5, color: this.colors().muted };
+    }
+    tileStyle(choice) {
+        const c = this.colors();
+        const featured = choice === 'audio';
+        const active = this.hovered === choice;
+        return {
+            display: 'flex',
+            alignItems: 'center',
+            gap: '14px',
+            width: '100%',
+            textAlign: 'left',
+            padding: '14px 16px',
+            borderRadius: '14px',
+            cursor: 'pointer',
+            font: 'inherit',
+            color: c.text,
+            background: featured || active ? c.accentSoft : c.tile,
+            border: `1px solid ${featured || active ? c.accentLine : c.tileBorder}`,
+            boxShadow: active ? `0 0 0 3px ${c.accentSoft}` : 'none',
+            transform: active ? 'translateY(-1px)' : 'none',
+            transition: 'background .15s ease, border-color .15s ease, box-shadow .15s ease, transform .15s ease',
+        };
+    }
+    iconWellStyle(choice) {
+        const c = this.colors();
+        return {
+            flex: '0 0 auto',
+            width: '42px',
+            height: '42px',
+            borderRadius: '12px',
+            display: 'grid',
+            placeItems: 'center',
+            background: choice === 'audio' ? c.accent : c.tile,
+            border: choice === 'audio' ? 'none' : `1px solid ${c.tileBorder}`,
+        };
+    }
+    badgeStyle() {
+        const c = this.colors();
+        return {
+            fontSize: '11px', fontWeight: 600, padding: '2px 8px', borderRadius: '999px',
+            color: c.accent, background: c.accentSoft, border: `1px solid ${c.accentLine}`,
+        };
+    }
+    footerStyle = {
+        display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '12px', marginTop: '14px',
+    };
+    cancelButtonStyle() {
+        return {
+            flex: '0 0 auto', padding: '8px 12px', borderRadius: '10px', border: 'none', background: 'transparent',
+            color: this.colors().muted, fontSize: '14px', fontWeight: 600, cursor: 'pointer',
+        };
+    }
+    static ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "19.2.20", ngImport: i0, type: ScreenAudioPromptComponent, deps: [{ token: SCREEN_AUDIO_PROMPT_OPTIONS, optional: true }], target: i0.ɵɵFactoryTarget.Component });
+    static ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "14.0.0", version: "19.2.20", type: ScreenAudioPromptComponent, isStandalone: true, selector: "app-screen-audio-prompt", inputs: { isDarkMode: "isDarkMode", title: "title", message: "message", shareWithAudioLabel: "shareWithAudioLabel", shareWithAudioHint: "shareWithAudioHint", shareScreenOnlyLabel: "shareScreenOnlyLabel", shareScreenOnlyHint: "shareScreenOnlyHint", cancelLabel: "cancelLabel", footnote: "footnote", recommendedLabel: "recommendedLabel" }, outputs: { choice: "choice" }, host: { listeners: { "document:keydown": "onKeydown($event)" } }, viewQueries: [{ propertyName: "primaryButton", first: true, predicate: ["primaryButton"], descendants: true }], ngImport: i0, template: `
+    <div
+      data-screen-audio-prompt="true"
+      [ngStyle]="scrimStyle()"
+      (click)="onBackdropClick($event)"
+    >
+      <div
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="mediasfu-screen-audio-title"
+        aria-describedby="mediasfu-screen-audio-message"
+        [ngStyle]="panelStyle()"
+      >
+        <button
+          type="button"
+          data-close="true"
+          [attr.aria-label]="cancelLabel"
+          [ngStyle]="closeButtonStyle"
+          (click)="choose(null)"
+        >
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M6 6l12 12M18 6 6 18" [attr.stroke]="colors().muted" stroke-width="2" stroke-linecap="round" />
+          </svg>
+        </button>
+
+        <h2 id="mediasfu-screen-audio-title" [ngStyle]="titleStyle">{{ title }}</h2>
+        <p id="mediasfu-screen-audio-message" [ngStyle]="messageStyle()">{{ message }}</p>
+
+        <div [ngStyle]="{ display: 'grid', gap: '10px' }">
+          <button
+            #primaryButton
+            type="button"
+            data-choice="audio"
+            [ngStyle]="tileStyle('audio')"
+            (mouseenter)="hovered = 'audio'"
+            (mouseleave)="hovered = null"
+            (click)="choose('audio')"
+          >
+            <span [ngStyle]="iconWellStyle('audio')">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5H4Z" [attr.fill]="colors().onAccent" />
+                <path
+                  d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"
+                  [attr.stroke]="colors().onAccent"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </span>
+            <span [ngStyle]="{ display: 'grid', gap: '2px', minWidth: 0 }">
+              <span [ngStyle]="{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '15px', fontWeight: 650 }">
+                {{ shareWithAudioLabel }}
+                <span *ngIf="recommendedLabel" [ngStyle]="badgeStyle()">{{ recommendedLabel }}</span>
+              </span>
+              <span [ngStyle]="{ fontSize: '13px', color: colors().muted }">{{ shareWithAudioHint }}</span>
+            </span>
+          </button>
+
+          <button
+            type="button"
+            data-choice="video"
+            [ngStyle]="tileStyle('video')"
+            (mouseenter)="hovered = 'video'"
+            (mouseleave)="hovered = null"
+            (click)="choose('video')"
+          >
+            <span [ngStyle]="iconWellStyle('video')">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <rect x="3" y="4.5" width="18" height="12" rx="2" [attr.stroke]="colors().icon" stroke-width="1.8" />
+                <path d="M9 20h6M12 16.5V20" [attr.stroke]="colors().icon" stroke-width="1.8" stroke-linecap="round" />
+              </svg>
+            </span>
+            <span [ngStyle]="{ display: 'grid', gap: '2px', minWidth: 0 }">
+              <span [ngStyle]="{ fontSize: '15px', fontWeight: 650 }">{{ shareScreenOnlyLabel }}</span>
+              <span [ngStyle]="{ fontSize: '13px', color: colors().muted }">{{ shareScreenOnlyHint }}</span>
+            </span>
+          </button>
+        </div>
+
+        <div [ngStyle]="footerStyle">
+          <span [ngStyle]="{ fontSize: '12px', lineHeight: 1.4, color: colors().muted }">{{ footnote }}</span>
+          <button type="button" data-choice="cancel" [ngStyle]="cancelButtonStyle()" (click)="choose(null)">
+            {{ cancelLabel }}
+          </button>
+        </div>
+      </div>
+    </div>
+  `, isInline: true, dependencies: [{ kind: "ngmodule", type: CommonModule }, { kind: "directive", type: i1.NgIf, selector: "[ngIf]", inputs: ["ngIf", "ngIfThen", "ngIfElse"] }, { kind: "directive", type: i1.NgStyle, selector: "[ngStyle]", inputs: ["ngStyle"] }] });
+}
+i0.ɵɵngDeclareClassMetadata({ minVersion: "12.0.0", version: "19.2.20", ngImport: i0, type: ScreenAudioPromptComponent, decorators: [{
+            type: Component,
+            args: [{
+                    selector: 'app-screen-audio-prompt',
+                    imports: [CommonModule],
+                    template: `
+    <div
+      data-screen-audio-prompt="true"
+      [ngStyle]="scrimStyle()"
+      (click)="onBackdropClick($event)"
+    >
+      <div
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="mediasfu-screen-audio-title"
+        aria-describedby="mediasfu-screen-audio-message"
+        [ngStyle]="panelStyle()"
+      >
+        <button
+          type="button"
+          data-close="true"
+          [attr.aria-label]="cancelLabel"
+          [ngStyle]="closeButtonStyle"
+          (click)="choose(null)"
+        >
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M6 6l12 12M18 6 6 18" [attr.stroke]="colors().muted" stroke-width="2" stroke-linecap="round" />
+          </svg>
+        </button>
+
+        <h2 id="mediasfu-screen-audio-title" [ngStyle]="titleStyle">{{ title }}</h2>
+        <p id="mediasfu-screen-audio-message" [ngStyle]="messageStyle()">{{ message }}</p>
+
+        <div [ngStyle]="{ display: 'grid', gap: '10px' }">
+          <button
+            #primaryButton
+            type="button"
+            data-choice="audio"
+            [ngStyle]="tileStyle('audio')"
+            (mouseenter)="hovered = 'audio'"
+            (mouseleave)="hovered = null"
+            (click)="choose('audio')"
+          >
+            <span [ngStyle]="iconWellStyle('audio')">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5H4Z" [attr.fill]="colors().onAccent" />
+                <path
+                  d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"
+                  [attr.stroke]="colors().onAccent"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                />
+              </svg>
+            </span>
+            <span [ngStyle]="{ display: 'grid', gap: '2px', minWidth: 0 }">
+              <span [ngStyle]="{ display: 'flex', alignItems: 'center', gap: '8px', fontSize: '15px', fontWeight: 650 }">
+                {{ shareWithAudioLabel }}
+                <span *ngIf="recommendedLabel" [ngStyle]="badgeStyle()">{{ recommendedLabel }}</span>
+              </span>
+              <span [ngStyle]="{ fontSize: '13px', color: colors().muted }">{{ shareWithAudioHint }}</span>
+            </span>
+          </button>
+
+          <button
+            type="button"
+            data-choice="video"
+            [ngStyle]="tileStyle('video')"
+            (mouseenter)="hovered = 'video'"
+            (mouseleave)="hovered = null"
+            (click)="choose('video')"
+          >
+            <span [ngStyle]="iconWellStyle('video')">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <rect x="3" y="4.5" width="18" height="12" rx="2" [attr.stroke]="colors().icon" stroke-width="1.8" />
+                <path d="M9 20h6M12 16.5V20" [attr.stroke]="colors().icon" stroke-width="1.8" stroke-linecap="round" />
+              </svg>
+            </span>
+            <span [ngStyle]="{ display: 'grid', gap: '2px', minWidth: 0 }">
+              <span [ngStyle]="{ fontSize: '15px', fontWeight: 650 }">{{ shareScreenOnlyLabel }}</span>
+              <span [ngStyle]="{ fontSize: '13px', color: colors().muted }">{{ shareScreenOnlyHint }}</span>
+            </span>
+          </button>
+        </div>
+
+        <div [ngStyle]="footerStyle">
+          <span [ngStyle]="{ fontSize: '12px', lineHeight: 1.4, color: colors().muted }">{{ footnote }}</span>
+          <button type="button" data-choice="cancel" [ngStyle]="cancelButtonStyle()" (click)="choose(null)">
+            {{ cancelLabel }}
+          </button>
+        </div>
+      </div>
+    </div>
+  `,
+                }]
+        }], ctorParameters: () => [{ type: undefined, decorators: [{
+                    type: Optional
+                }, {
+                    type: Inject,
+                    args: [SCREEN_AUDIO_PROMPT_OPTIONS]
+                }] }], propDecorators: { isDarkMode: [{
+                type: Input
+            }], title: [{
+                type: Input
+            }], message: [{
+                type: Input
+            }], shareWithAudioLabel: [{
+                type: Input
+            }], shareWithAudioHint: [{
+                type: Input
+            }], shareScreenOnlyLabel: [{
+                type: Input
+            }], shareScreenOnlyHint: [{
+                type: Input
+            }], cancelLabel: [{
+                type: Input
+            }], footnote: [{
+                type: Input
+            }], recommendedLabel: [{
+                type: Input
+            }], choice: [{
+                type: Output
+            }], primaryButton: [{
+                type: ViewChild,
+                args: ['primaryButton']
+            }], onKeydown: [{
+                type: HostListener,
+                args: ['document:keydown', ['$event']]
+            }] } });
+function ensureKeyframes() {
+    if (typeof document === 'undefined' || document.getElementById(STYLE_ID))
+        return;
+    const style = document.createElement('style');
+    style.id = STYLE_ID;
+    style.textContent = KEYFRAMES;
+    document.head.appendChild(style);
+}
+
+/**
+ * Shows the "Share audio too?" choice and resolves with the answer: `audio`, `video` (screen only) or `null`
+ * (cancelled). The room components call it from the click that starts the screen share, so the dialog's own click
+ * can start `getDisplayMedia`.
+ *
+ * @example
+ * ```typescript
+ * const choice = await this.screenAudioPrompt.ask({ isDarkMode: true });
+ * ```
+ */
+class ScreenAudioPromptService {
+    appRef;
+    environmentInjector;
+    constructor(appRef, environmentInjector) {
+        this.appRef = appRef;
+        this.environmentInjector = environmentInjector;
+    }
+    ask = (options = {}) => new Promise((resolve) => {
+        if (typeof document === 'undefined') {
+            resolve('video');
+            return;
+        }
+        const { promptComponent, ...inputs } = options;
+        const host = document.createElement('div');
+        host.setAttribute('data-screen-audio-prompt-root', 'true');
+        document.body.appendChild(host);
+        const ref = createComponent(promptComponent ?? ScreenAudioPromptComponent, {
+            environmentInjector: this.environmentInjector,
+            hostElement: host,
+        });
+        for (const [key, value] of Object.entries(inputs)) {
+            if (value === undefined)
+                continue;
+            try {
+                ref.setInput(key, value);
+            }
+            catch {
+                /* a custom prompt without this input */
+            }
+        }
+        let settled = false;
+        const finish = (choice) => {
+            if (settled)
+                return;
+            settled = true;
+            subscription?.unsubscribe?.();
+            resolve(choice ?? null);
+            setTimeout(() => {
+                this.appRef.detachView(ref.hostView);
+                ref.destroy();
+                host.remove();
+            }, 0);
+        };
+        const subscription = ref.instance?.choice?.subscribe?.(finish);
+        if (!subscription) {
+            // A prompt that cannot answer would block the share: fall back to the screen without audio.
+            finish('video');
+            return;
+        }
+        this.appRef.attachView(ref.hostView);
+        ref.changeDetectorRef.detectChanges();
+    });
+    static ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "19.2.20", ngImport: i0, type: ScreenAudioPromptService, deps: [{ token: i0.ApplicationRef }, { token: i0.EnvironmentInjector }], target: i0.ɵɵFactoryTarget.Injectable });
+    static ɵprov = i0.ɵɵngDeclareInjectable({ minVersion: "12.0.0", version: "19.2.20", ngImport: i0, type: ScreenAudioPromptService, providedIn: 'root' });
+}
+i0.ɵɵngDeclareClassMetadata({ minVersion: "12.0.0", version: "19.2.20", ngImport: i0, type: ScreenAudioPromptService, decorators: [{
+            type: Injectable,
+            args: [{
+                    providedIn: 'root',
+                }]
+        }], ctorParameters: () => [{ type: i0.ApplicationRef }, { type: i0.EnvironmentInjector }] });
 
 class ModernMessagesModalComponent {
     sendMessageService;
@@ -42906,6 +44471,22 @@ class MediasfuGeneric {
     connectMediaSFU = true;
     credentials = { apiUserName: '', apiKey: '' };
     useLocalUIMode = false;
+    /**
+     * Screen-share audio: `ask` (default) offers "Screen + audio" before the browser's picker, `always` requests the
+     * audio without asking, `never` shares video only. Applies only when the media server supports screen audio and
+     * the browser can capture it (Chromium desktop).
+     */
+    set screenAudioModeInput(value) {
+        if (value)
+            this.screenAudioMode.next(value);
+    }
+    /** Set to `false` to never share the audio of a shared tab or screen. Default `true`. */
+    set screenAudioEnabledInput(value) {
+        if (typeof value === 'boolean')
+            this.screenAudioEnabled.next(value);
+    }
+    /** Replaces the "Share audio too?" dialog. Resolve with `audio`, `video` (screen only) or `null` (cancel the share). */
+    screenAudioPrompt;
     seedData;
     useSeed = false;
     imgSrc = 'https://mediasfu.com/images/logo192.png';
@@ -43878,6 +45459,8 @@ class MediasfuGeneric {
                 (() => {
                     console.log('none');
                 }),
+            screenAudioPrompt: this.screenAudioPrompt ||
+                (() => this.screenAudioPromptService.ask({ isDarkMode: this.modernMenuDarkMode.value || undefined })),
             startShareScreen: this.startShareScreen?.startShareScreen ||
                 (() => {
                     console.log('none');
@@ -44199,6 +45782,12 @@ class MediasfuGeneric {
     recordingPreferredOrientation = new BehaviorSubject('landscape');
     recordingSupportForOtherOrientation = new BehaviorSubject(false);
     recordingMultiFormatsSupport = new BehaviorSubject(false);
+    // Screen-share audio
+    screenAudioProducer = new BehaviorSubject(null); // Audio shared with the screen share, or null
+    supportsScreenAudio = new BehaviorSubject(false); // The media server accepts screen-share audio
+    screenAudioEnabled = new BehaviorSubject(true); // Ask the browser for the screen's audio when sharing
+    screenAudioMode = new BehaviorSubject('ask'); // Offer "Screen + audio" before sharing
+    screenAudioPromptService = inject(ScreenAudioPromptService);
     userRecordingParams = new BehaviorSubject({
         mainSpecs: {
             mediaOptions: 'video', // 'audio', 'video'
@@ -44581,6 +46170,18 @@ class MediasfuGeneric {
     };
     updateRecordingMultiFormatsSupport = (value) => {
         this.recordingMultiFormatsSupport.next(value);
+    };
+    updateScreenAudioProducer = (value) => {
+        this.screenAudioProducer.next(value);
+    };
+    updateSupportsScreenAudio = (value) => {
+        this.supportsScreenAudio.next(value);
+    };
+    updateScreenAudioEnabled = (value) => {
+        this.screenAudioEnabled.next(value);
+    };
+    updateScreenAudioMode = (value) => {
+        this.screenAudioMode.next(value);
     };
     updateUserRecordingParams = (value) => {
         this.userRecordingParams.next(value);
@@ -46573,6 +48174,10 @@ class MediasfuGeneric {
             recordingPreferredOrientation: this.recordingPreferredOrientation.value,
             recordingSupportForOtherOrientation: this.recordingSupportForOtherOrientation.value,
             recordingMultiFormatsSupport: this.recordingMultiFormatsSupport.value,
+            screenAudioProducer: this.screenAudioProducer.value,
+            supportsScreenAudio: this.supportsScreenAudio.value,
+            screenAudioEnabled: this.screenAudioEnabled.value,
+            screenAudioMode: this.screenAudioMode.value,
             userRecordingParams: this.userRecordingParams.value,
             canRecord: this.canRecord.value,
             startReport: this.startReport.value,
@@ -46958,6 +48563,10 @@ class MediasfuGeneric {
             updateRecordingPreferredOrientation: this.updateRecordingPreferredOrientation.bind(this),
             updateRecordingSupportForOtherOrientation: this.updateRecordingSupportForOtherOrientation.bind(this),
             updateRecordingMultiFormatsSupport: this.updateRecordingMultiFormatsSupport.bind(this),
+            updateScreenAudioProducer: this.updateScreenAudioProducer.bind(this),
+            updateSupportsScreenAudio: this.updateSupportsScreenAudio.bind(this),
+            updateScreenAudioEnabled: this.updateScreenAudioEnabled.bind(this),
+            updateScreenAudioMode: this.updateScreenAudioMode.bind(this),
             updateUserRecordingParams: this.updateUserRecordingParams.bind(this),
             updateCanRecord: this.updateCanRecord.bind(this),
             updateStartReport: this.updateStartReport.bind(this),
@@ -48880,6 +50489,11 @@ class MediasfuGeneric {
         if (this.socket.value && this.socket.value.id) {
             if (!skipSockets) {
                 // Event listeners on socketDefault
+                // participant-rejoin-v1: another tab or device of this participant took over. Explain it and offer
+                // "Use this one" (reloads the page); never rejoin on our own. The disconnect that follows stays quiet.
+                socketDefault.on('session-replaced', async (data) => {
+                    await sessionReplaced({ data, showAlert: this.showAlert.bind(this) });
+                });
                 socketDefault.on('disconnect', async () => {
                     await this.disconnect.disconnect({
                         showAlert: this.showAlert.bind(this),
@@ -48949,9 +50563,10 @@ class MediasfuGeneric {
                         updateTotalReqWait: this.updateTotalReqWait.bind(this),
                     });
                 });
-                socketDefault.on('personJoined', async ({ name }) => {
+                socketDefault.on('personJoined', async ({ name, displayName }) => {
                     this.personJoined.personJoined({
-                        name,
+                        // The notice only displays this name, so the readable label (displayName) rides in it.
+                        name: displayName || this.participants.value.find((p) => p.name === name)?.displayName || name,
                         showAlert: this.showAlert.bind(this),
                     });
                 });
@@ -49569,7 +51184,7 @@ class MediasfuGeneric {
         }
     }
     static ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "19.2.20", ngImport: i0, type: MediasfuGeneric, deps: [{ token: i0.ChangeDetectorRef }, { token: i0.Injector }, { token: UpdateMiniCardsGrid }, { token: MixStreams }, { token: DispStreams }, { token: StopShareScreen }, { token: CheckScreenShare }, { token: StartShareScreen }, { token: RequestScreenShare }, { token: ReorderStreams }, { token: PrepopulateUserMedia }, { token: GetVideos }, { token: RePort }, { token: Trigger }, { token: ConsumerResume }, { token: ConnectSendTransport }, { token: ConnectSendTransportAudio }, { token: ConnectSendTransportVideo }, { token: ConnectSendTransportScreen }, { token: ProcessConsumerTransports }, { token: ResumePauseStreams }, { token: Readjust }, { token: CheckGrid }, { token: GetEstimate }, { token: CalculateRowsAndColumns }, { token: AddVideosGrid }, { token: OnScreenChanges }, { token: ChangeVids }, { token: CompareActiveNames }, { token: CompareScreenStates }, { token: CreateSendTransport }, { token: ResumeSendTransportAudio }, { token: ReceiveAllPipedTransports }, { token: DisconnectSendTransportVideo }, { token: DisconnectSendTransportAudio }, { token: DisconnectSendTransportScreen }, { token: GetPipedProducersAlt }, { token: SignalNewConsumerTransport }, { token: ConnectRecvTransport }, { token: ReUpdateInter }, { token: UpdateParticipantAudioDecibels }, { token: CloseAndResize }, { token: AutoAdjust }, { token: SwitchUserVideoAlt }, { token: SwitchUserVideo }, { token: SwitchUserAudio }, { token: GetDomains }, { token: FormatNumber }, { token: ConnectIps }, { token: ConnectLocalIps }, { token: CreateDeviceClient }, { token: HandleCreatePoll }, { token: HandleEndPoll }, { token: HandleVotePoll }, { token: CaptureCanvasStream }, { token: ResumePauseAudioStreams }, { token: ProcessConsumerTransportsAudio }, { token: LaunchMenuModal }, { token: LaunchRecording }, { token: StartRecording }, { token: ConfirmRecording }, { token: LaunchWaiting }, { token: launchCoHost }, { token: LaunchMediaSettings }, { token: LaunchDisplaySettings }, { token: LaunchSettings }, { token: LaunchRequests }, { token: LaunchParticipants }, { token: LaunchMessages }, { token: LaunchConfirmExit }, { token: SendMessage }, { token: MuteParticipants }, { token: MessageParticipants }, { token: RemoveParticipants }, { token: LaunchPoll }, { token: LaunchBreakoutRooms }, { token: LaunchConfigureWhiteboard }, { token: StartMeetingProgressTimer }, { token: UpdateRecording }, { token: StopRecording }, { token: UserWaiting }, { token: PersonJoined }, { token: AllWaitingRoomMembers }, { token: RoomRecordParams }, { token: BanParticipant }, { token: UpdatedCoHost }, { token: ParticipantRequested }, { token: ScreenProducerId }, { token: UpdateMediaSettings }, { token: ProducerMediaPaused }, { token: ProducerMediaResumed }, { token: ProducerMediaClosed }, { token: ControlMediaHost }, { token: MeetingEnded }, { token: DisconnectUserSelf }, { token: ReceiveMessage }, { token: MeetingTimeRemaining }, { token: MeetingStillThere }, { token: StartRecords }, { token: ReInitiateRecording }, { token: RecordingNotice }, { token: TimeLeftRecording }, { token: StoppedRecording }, { token: HostRequestResponse }, { token: AllMembers }, { token: AllMembersRest }, { token: Disconnect }, { token: PollUpdated }, { token: BreakoutRoomUpdated }, { token: SocketManager }, { token: JoinRoomClient }, { token: JoinLocalRoom }, { token: UpdateRoomParametersClient }, { token: ClickVideo }, { token: ClickAudio }, { token: ClickScreenShare }, { token: SwitchVideoAlt }, { token: StreamSuccessVideo }, { token: StreamSuccessAudio }, { token: StreamSuccessScreen }, { token: StreamSuccessAudioSwitch }, { token: CheckPermission }, { token: UpdateConsumingDomains }, { token: ReceiveRoomMessages }, { token: UIOverrideResolverService }, { token: LiveSubtitleService }, { token: TranslationConsumerSwitch }, { token: PanelistsUpdated }, { token: PanelistFocusChanged }, { token: ReceiveControlMedia }, { token: AddedAsPanelist }, { token: RemovedFromPanelists }, { token: PermissionUpdated }, { token: PermissionConfigUpdated }, { token: TranslationReceiveMethods }], target: i0.ɵɵFactoryTarget.Component });
-    static ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "14.0.0", version: "19.2.20", type: MediasfuGeneric, isStandalone: true, selector: "app-mediasfu-generic", inputs: { PrejoinPage: "PrejoinPage", localLink: "localLink", connectMediaSFU: "connectMediaSFU", credentials: "credentials", useLocalUIMode: "useLocalUIMode", seedData: "seedData", useSeed: "useSeed", imgSrc: "imgSrc", sourceParameters: "sourceParameters", updateSourceParameters: "updateSourceParameters", returnUI: "returnUI", renderUIExternally: "renderUIExternally", simulcastOff: "simulcastOff", roomCapacity: "roomCapacity", noUIPreJoinOptions: "noUIPreJoinOptions", joinMediaSFURoom: "joinMediaSFURoom", createMediaSFURoom: "createMediaSFURoom", containerWidthFraction: "containerWidthFraction", containerHeightFraction: "containerHeightFraction", canUsePersonalTranslation: "canUsePersonalTranslation", personalTranslationUsername: "personalTranslationUsername", customVideoCard: "customVideoCard", customAudioCard: "customAudioCard", customMiniCard: "customMiniCard", customMainComponent: "customMainComponent", containerStyle: "containerStyle", uiOverrides: "uiOverrides" }, outputs: { mediaChanged: "mediaChanged" }, host: { listeners: { "window:resize": "handleResize()", "window:orientationchange": "handleResize()" } }, providers: [CookieService], viewQueries: [{ propertyName: "standardUiTemplate", first: true, predicate: ["standardUiTemplate"], descendants: true, static: true }], ngImport: i0, template: `
+    static ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "14.0.0", version: "19.2.20", type: MediasfuGeneric, isStandalone: true, selector: "app-mediasfu-generic", inputs: { PrejoinPage: "PrejoinPage", localLink: "localLink", connectMediaSFU: "connectMediaSFU", credentials: "credentials", useLocalUIMode: "useLocalUIMode", screenAudioModeInput: ["screenAudioMode", "screenAudioModeInput"], screenAudioEnabledInput: ["screenAudioEnabled", "screenAudioEnabledInput"], screenAudioPrompt: "screenAudioPrompt", seedData: "seedData", useSeed: "useSeed", imgSrc: "imgSrc", sourceParameters: "sourceParameters", updateSourceParameters: "updateSourceParameters", returnUI: "returnUI", renderUIExternally: "renderUIExternally", simulcastOff: "simulcastOff", roomCapacity: "roomCapacity", noUIPreJoinOptions: "noUIPreJoinOptions", joinMediaSFURoom: "joinMediaSFURoom", createMediaSFURoom: "createMediaSFURoom", containerWidthFraction: "containerWidthFraction", containerHeightFraction: "containerHeightFraction", canUsePersonalTranslation: "canUsePersonalTranslation", personalTranslationUsername: "personalTranslationUsername", customVideoCard: "customVideoCard", customAudioCard: "customAudioCard", customMiniCard: "customMiniCard", customMainComponent: "customMainComponent", containerStyle: "containerStyle", uiOverrides: "uiOverrides" }, outputs: { mediaChanged: "mediaChanged" }, host: { listeners: { "window:resize": "handleResize()", "window:orientationchange": "handleResize()" } }, providers: [CookieService], viewQueries: [{ propertyName: "standardUiTemplate", first: true, predicate: ["standardUiTemplate"], descendants: true, static: true }], ngImport: i0, template: `
     <ng-template #standardUiTemplate>
     <!-- Custom Main Component (if provided) - full control over styling -->
     <ng-container *ngIf="customMainComponent && validated.value">
@@ -51005,7 +52620,7 @@ class MediasfuGeneric {
       *ngIf="!renderUIExternally"
       [ngTemplateOutlet]="standardUiTemplate"
     ></ng-container>
-  `, isInline: true, styles: [".MediaSFU{height:100vh;width:100vw;max-width:100vw;max-height:100vh;overflow:hidden}\n"], dependencies: [{ kind: "ngmodule", type: CommonModule }, { kind: "directive", type: i1.NgComponentOutlet, selector: "[ngComponentOutlet]", inputs: ["ngComponentOutlet", "ngComponentOutletInputs", "ngComponentOutletInjector", "ngComponentOutletContent", "ngComponentOutletNgModule", "ngComponentOutletNgModuleFactory"], exportAs: ["ngComponentOutlet"] }, { kind: "directive", type: i1.NgIf, selector: "[ngIf]", inputs: ["ngIf", "ngIfThen", "ngIfElse"] }, { kind: "directive", type: i1.NgTemplateOutlet, selector: "[ngTemplateOutlet]", inputs: ["ngTemplateOutletContext", "ngTemplateOutlet", "ngTemplateOutletInjector"] }, { kind: "directive", type: i1.NgStyle, selector: "[ngStyle]", inputs: ["ngStyle"] }, { kind: "directive", type: i1.NgSwitch, selector: "[ngSwitch]", inputs: ["ngSwitch"] }, { kind: "directive", type: i1.NgSwitchCase, selector: "[ngSwitchCase]", inputs: ["ngSwitchCase"] }, { kind: "directive", type: i1.NgSwitchDefault, selector: "[ngSwitchDefault]" }, { kind: "component", type: BreakoutRoomsModal, selector: "app-breakout-rooms-modal", inputs: ["isVisible", "parameters", "position", "backgroundColor", "isDarkMode", "onBreakoutRoomsClose", "overlayStyle", "contentStyle", "customTemplate", "renderMode", "showHeader"] }, { kind: "component", type: BackgroundModal, selector: "app-background-modal", inputs: ["isVisible", "keepProcessingWhenHidden", "parameters", "position", "backgroundColor", "isDarkMode", "onClose", "overlayStyle", "contentStyle", "customTemplate", "renderMode", "showHeader"] }, { kind: "component", type: ModernCoHostModalComponent, selector: "app-co-host-modal", inputs: ["isCoHostModalVisible", "currentCohost", "participants", "coHostResponsibility", "position", "backgroundColor", "roomName", "showAlert", "updateCoHostResponsibility", "updateCoHost", "updateIsCoHostModalVisible", "socket", "onCoHostClose", "onModifyCoHost", "overlayStyle", "contentStyle", "customTemplate", "parameters", "renderMode", "showHeader"] }, { kind: "component", type: ModernAlertComponent, selector: "app-modern-alert-component", inputs: ["visible", "message", "type", "duration", "textColor", "position", "isDarkMode", "onHide", "alertStyle", "customTemplate"] }, { kind: "component", type: AudioGrid, selector: "app-audio-grid", inputs: ["componentsToRender", "containerStyle", "customTemplate"] }, { kind: "component", type: ControlButtonsComponentTouch, selector: "app-control-buttons-component-touch", inputs: ["buttons", "position", "location", "direction", "buttonsContainerStyle", "showAspect"] }, { kind: "component", type: ControlButtonsComponent, selector: "app-control-buttons-component", inputs: ["buttons", "buttonColor", "buttonBackgroundColor", "isDarkMode", "alignment", "vertical", "buttonsContainerStyle"] }, { kind: "component", type: FlexibleGrid, selector: "app-flexible-grid", inputs: ["customWidth", "customHeight", "rows", "columns", "componentsToRender", "backgroundColor", "containerStyle", "customTemplate", "isDarkMode", "enableGlassmorphism", "cellBorderRadius"] }, { kind: "component", type: FlexibleVideo, selector: "app-flexible-video", inputs: ["customWidth", "customHeight", "rows", "columns", "componentsToRender", "showAspect", "backgroundColor", "Screenboard", "annotateScreenStream", "localStreamScreen", "isDarkMode", "enableGlassmorphism", "cellBorderRadius", "enableGlow"] }, { kind: "component", type: ModernLoadingModalComponent, selector: "app-modern-loading-modal", inputs: ["isVisible", "backgroundColor", "displayColor", "isDarkMode", "loadingText", "showSpinner", "overlayStyle", "contentStyle", "spinnerStyle", "textStyle", "customTemplate"] }, { kind: "component", type: ModernPaginationComponent, selector: "app-modern-pagination", inputs: ["totalPages", "currentUserPage", "handlePageChange", "position", "location", "direction", "buttonsContainerStyle", "activePageStyle", "inactivePageStyle", "backgroundColor", "paginationHeight", "showAspect", "maxVisiblePages", "parameters"] }, { kind: "component", type: ModernParticipantsCounterBadgeComponent, selector: "app-modern-participants-counter-badge", inputs: ["participantsCount", "position", "showBadge", "backgroundColor", "textColor", "isDarkMode", "customStyle"] }, { kind: "component", type: SubAspectComponent, selector: "app-sub-aspect-component", inputs: ["backgroundColor", "showControls", "containerWidthFraction", "containerHeightFraction", "defaultFractionSub", "containerStyle", "customTemplate"] }, { kind: "component", type: ModernDisplaySettingsModalComponent, selector: "app-display-settings-modal", inputs: ["isDisplaySettingsModalVisible", "onDisplaySettingsClose", "onModifyDisplaySettings", "parameters", "position", "backgroundColor", "overlayStyle", "contentStyle", "customTemplate", "renderMode", "showHeader"] }, { kind: "component", type: ModernEventSettingsModalComponent, selector: "app-event-settings-modal", inputs: ["isEventSettingsModalVisible", "onEventSettingsClose", "onModifyEventSettings", "position", "backgroundColor", "isDarkMode", "audioSetting", "videoSetting", "screenshareSetting", "chatSetting", "updateAudioSetting", "updateVideoSetting", "updateScreenshareSetting", "updateChatSetting", "updateIsSettingsModalVisible", "roomName", "socket", "showAlert", "overlayStyle", "contentStyle", "customTemplate", "renderMode", "showHeader"] }, { kind: "component", type: ModernConfirmExitModalComponent, selector: "app-confirm-exit-modal", inputs: ["isConfirmExitModalVisible", "onConfirmExitClose", "position", "backgroundColor", "exitEventOnConfirm", "member", "ban", "roomName", "socket", "islevel", "title", "confirmLabel", "leaveLabel", "cancelLabel", "message", "overlayStyle", "contentStyle", "customTemplate"] }, { kind: "component", type: TranslationSettingsModal, selector: "app-translation-settings-modal", inputs: ["isVisible", "onClose", "translationSupported", "translationConfig", "member", "islevel", "audioProducerId", "participants", "mySpokenLanguage", "mySpokenLanguageEnabled", "myDefaultOutputLanguage", "myDefaultListenLanguage", "listenPreferences", "availableTranslationChannels", "updateMySpokenLanguage", "updateMySpokenLanguageEnabled", "updateMyDefaultOutputLanguage", "updateMyDefaultListenLanguage", "updateListenPreferences", "socket", "roomName", "showAlert", "showSubtitlesOnCards", "updateShowSubtitlesOnCards", "canUsePersonalTranslation", "personalTranslationUsername", "overlayStyle", "contentStyle", "isDarkMode", "renderMode", "showHeader"] }, { kind: "component", type: ModernMenuModalComponent, selector: "app-modern-menu-modal", inputs: ["backgroundColor", "isVisible", "isDarkMode", "onToggleTheme", "customButtons", "shareButtons", "position", "roomName", "adminPasscode", "islevel", "eventType", "localLink", "title", "overlayStyle", "contentStyle", "customTemplate", "onClose", "renderMode", "showHeader", "showDefaultSections", "showBackButton", "backLabel", "onBack"] }, { kind: "component", type: ModernMessagesModalComponent, selector: "app-messages-modal", inputs: ["isMessagesModalVisible", "onMessagesClose", "onSendMessagePress", "messages", "position", "backgroundColor", "activeTabBackgroundColor", "eventType", "member", "islevel", "coHostResponsibility", "coHost", "startDirectMessage", "directMessageDetails", "updateStartDirectMessage", "updateDirectMessageDetails", "showAlert", "roomName", "socket", "chatSetting", "overlayStyle", "contentStyle", "customTemplate", "renderMode", "showHeader"] }, { kind: "component", type: ModernConfirmHereModalComponent, selector: "app-confirm-here-modal", inputs: ["isConfirmHereModalVisible", "position", "backgroundColor", "displayColor", "isDarkMode", "onConfirmHereClose", "onSuppressConfirmHere", "socket", "localSocket", "roomName", "member", "countdownDuration", "overlayStyle", "contentStyle", "customTemplate"] }, { kind: "component", type: ModernShareEventModalComponent, selector: "app-share-event-modal", inputs: ["backgroundColor", "isShareEventModalVisible", "onShareEventClose", "shareButtons", "position", "roomName", "adminPasscode", "islevel", "eventType", "localLink", "isDarkMode", "overlayStyle", "contentStyle", "customTemplate", "renderMode", "showHeader"] }, { kind: "component", type: ModernParticipantsModalComponent, selector: "app-participants-modal", inputs: ["isParticipantsModalVisible", "onParticipantsClose", "onParticipantsFilterChange", "participantsCounter", "onMuteParticipants", "onMessageParticipants", "onRemoveParticipants", "parameters", "position", "backgroundColor", "overlayStyle", "contentStyle", "customTemplate", "renderMode", "showHeader"] }, { kind: "component", type: ModernPollModalComponent, selector: "app-poll-modal", inputs: ["isPollModalVisible", "onClose", "position", "backgroundColor", "member", "islevel", "polls", "poll", "socket", "roomName", "showAlert", "updateIsPollModalVisible", "handleCreatePoll", "handleEndPoll", "handleVotePoll", "overlayStyle", "contentStyle", "customTemplate", "renderMode", "showHeader"] }, { kind: "component", type: ModernRecordingModalComponent, selector: "app-recording-modal", inputs: ["isRecordingModalVisible", "onClose", "backgroundColor", "position", "confirmRecording", "startRecording", "parameters", "overlayStyle", "contentStyle", "customTemplate", "renderMode", "showHeader"] }, { kind: "component", type: ModernRequestsModalComponent, selector: "app-requests-modal", inputs: ["isRequestsModalVisible", "requestCounter", "requestList", "roomName", "socket", "backgroundColor", "position", "parameters", "onRequestClose", "onRequestFilterChange", "onRequestItemPress", "updateRequestList", "overlayStyle", "contentStyle", "customTemplate", "renderMode", "showHeader"] }, { kind: "component", type: ModernMediaSettingsModalComponent, selector: "app-media-settings-modal", inputs: ["isMediaSettingsModalVisible", "onMediaSettingsClose", "switchCameraOnPress", "switchVideoOnPress", "switchAudioOnPress", "parameters", "position", "backgroundColor", "overlayStyle", "contentStyle", "customTemplate", "renderMode", "showHeader", "onOpenBackgroundSidebar"] }, { kind: "component", type: MainAspectComponent, selector: "app-main-aspect-component", inputs: ["backgroundColor", "showControls", "containerWidthFraction", "containerHeightFraction", "defaultFraction", "updateIsWideScreen", "updateIsMediumScreen", "updateIsSmallScreen", "containerStyle", "customTemplate"] }, { kind: "component", type: MainContainerComponent, selector: "app-main-container-component", inputs: ["backgroundColor", "containerWidthFraction", "containerHeightFraction", "marginLeft", "marginRight", "marginTop", "marginBottom", "padding", "containerStyle", "customTemplate"] }, { kind: "component", type: MainGridComponent, selector: "app-main-grid-component", inputs: ["backgroundColor", "mainSize", "height", "width", "showAspect", "timeBackgroundColor", "showTimer", "meetingProgressTime", "containerStyle", "customTemplate"] }, { kind: "component", type: MainScreenComponent, selector: "app-main-screen-component", inputs: ["mainSize", "doStack", "containerWidthFraction", "containerHeightFraction", "defaultFraction", "showControls", "updateComponentSizes", "containerStyle", "customTemplate"] }, { kind: "component", type: ModernSidebarPanelComponent, selector: "app-modern-sidebar-panel", inputs: ["visible", "width", "height", "title", "badgeText", "backLabel", "canNavigateBack", "contentKey"], outputs: ["navigateBack", "close"] }, { kind: "component", type: OtherGridComponent, selector: "app-other-grid-component", inputs: ["backgroundColor", "width", "height", "showAspect", "timeBackgroundColor", "showTimer", "meetingProgressTime", "containerStyle", "customTemplate"] }, { kind: "component", type: ScreenboardModal, selector: "app-screenboard-modal", inputs: ["parameters", "isVisible", "onClose", "position", "backgroundColor", "overlayStyle", "contentStyle", "customTemplate"] }, { kind: "component", type: Whiteboard, selector: "app-whiteboard", inputs: ["customWidth", "customHeight", "parameters", "showAspect"] }, { kind: "component", type: ConfigureWhiteboardModal, selector: "app-configure-whiteboard-modal", inputs: ["isVisible", "parameters", "backgroundColor", "position", "isDarkMode", "onConfigureWhiteboardClose", "overlayStyle", "contentStyle", "customTemplate", "renderMode", "showHeader"] }, { kind: "component", type: ModernWaitingRoomModalComponent, selector: "app-waiting-room-modal", inputs: ["isWaitingModalVisible", "onWaitingRoomClose", "waitingRoomCounter", "onWaitingRoomFilterChange", "waitingRoomList", "updateWaitingList", "roomName", "socket", "position", "backgroundColor", "parameters", "overlayStyle", "contentStyle", "customTemplate", "onWaitingRoomItemPress", "renderMode", "showHeader"] }, { kind: "directive", type: WithOverrideDirective, selector: "[appWithOverride]", inputs: ["appWithOverride", "appWithOverrideDefault", "appWithOverrideProps", "appWithOverrideInjector"] }] });
+  `, isInline: true, styles: [".MediaSFU{height:100vh;width:100vw;max-width:100vw;max-height:100vh;overflow:hidden}\n"], dependencies: [{ kind: "ngmodule", type: CommonModule }, { kind: "directive", type: i1.NgComponentOutlet, selector: "[ngComponentOutlet]", inputs: ["ngComponentOutlet", "ngComponentOutletInputs", "ngComponentOutletInjector", "ngComponentOutletContent", "ngComponentOutletNgModule", "ngComponentOutletNgModuleFactory"], exportAs: ["ngComponentOutlet"] }, { kind: "directive", type: i1.NgIf, selector: "[ngIf]", inputs: ["ngIf", "ngIfThen", "ngIfElse"] }, { kind: "directive", type: i1.NgTemplateOutlet, selector: "[ngTemplateOutlet]", inputs: ["ngTemplateOutletContext", "ngTemplateOutlet", "ngTemplateOutletInjector"] }, { kind: "directive", type: i1.NgStyle, selector: "[ngStyle]", inputs: ["ngStyle"] }, { kind: "directive", type: i1.NgSwitch, selector: "[ngSwitch]", inputs: ["ngSwitch"] }, { kind: "directive", type: i1.NgSwitchCase, selector: "[ngSwitchCase]", inputs: ["ngSwitchCase"] }, { kind: "directive", type: i1.NgSwitchDefault, selector: "[ngSwitchDefault]" }, { kind: "component", type: BreakoutRoomsModal, selector: "app-breakout-rooms-modal", inputs: ["isVisible", "parameters", "position", "backgroundColor", "isDarkMode", "onBreakoutRoomsClose", "overlayStyle", "contentStyle", "customTemplate", "renderMode", "showHeader"] }, { kind: "component", type: BackgroundModal, selector: "app-background-modal", inputs: ["isVisible", "keepProcessingWhenHidden", "parameters", "position", "backgroundColor", "isDarkMode", "onClose", "overlayStyle", "contentStyle", "customTemplate", "renderMode", "showHeader"] }, { kind: "component", type: ModernCoHostModalComponent, selector: "app-co-host-modal", inputs: ["isCoHostModalVisible", "currentCohost", "participants", "coHostResponsibility", "position", "backgroundColor", "roomName", "showAlert", "updateCoHostResponsibility", "updateCoHost", "updateIsCoHostModalVisible", "socket", "onCoHostClose", "onModifyCoHost", "overlayStyle", "contentStyle", "customTemplate", "parameters", "renderMode", "showHeader"] }, { kind: "component", type: ModernAlertComponent, selector: "app-modern-alert-component", inputs: ["visible", "message", "type", "duration", "textColor", "position", "isDarkMode", "onHide", "alertStyle", "customTemplate"] }, { kind: "component", type: AudioGrid, selector: "app-audio-grid", inputs: ["componentsToRender", "containerStyle", "customTemplate"] }, { kind: "component", type: ControlButtonsComponentTouch, selector: "app-control-buttons-component-touch", inputs: ["buttons", "position", "location", "direction", "buttonsContainerStyle", "showAspect"] }, { kind: "component", type: ControlButtonsComponent, selector: "app-control-buttons-component", inputs: ["buttons", "buttonColor", "buttonBackgroundColor", "isDarkMode", "alignment", "vertical", "buttonsContainerStyle"] }, { kind: "component", type: FlexibleGrid, selector: "app-flexible-grid", inputs: ["customWidth", "customHeight", "rows", "columns", "componentsToRender", "backgroundColor", "containerStyle", "customTemplate", "isDarkMode", "enableGlassmorphism", "cellBorderRadius"] }, { kind: "component", type: FlexibleVideo, selector: "app-flexible-video", inputs: ["customWidth", "customHeight", "rows", "columns", "componentsToRender", "showAspect", "backgroundColor", "Screenboard", "annotateScreenStream", "localStreamScreen", "isDarkMode", "enableGlassmorphism", "cellBorderRadius", "enableGlow"] }, { kind: "component", type: ModernLoadingModalComponent, selector: "app-modern-loading-modal", inputs: ["isVisible", "backgroundColor", "displayColor", "isDarkMode", "loadingText", "showSpinner", "overlayStyle", "contentStyle", "spinnerStyle", "textStyle", "customTemplate"] }, { kind: "component", type: ModernPaginationComponent, selector: "app-modern-pagination", inputs: ["totalPages", "currentUserPage", "handlePageChange", "position", "location", "direction", "buttonsContainerStyle", "activePageStyle", "inactivePageStyle", "backgroundColor", "paginationHeight", "showAspect", "maxVisiblePages", "parameters"] }, { kind: "component", type: ModernParticipantsCounterBadgeComponent, selector: "app-modern-participants-counter-badge", inputs: ["participantsCount", "position", "showBadge", "backgroundColor", "textColor", "isDarkMode", "customStyle"] }, { kind: "component", type: SubAspectComponent, selector: "app-sub-aspect-component", inputs: ["backgroundColor", "showControls", "containerWidthFraction", "containerHeightFraction", "defaultFractionSub", "containerStyle", "customTemplate"] }, { kind: "component", type: ModernDisplaySettingsModalComponent, selector: "app-display-settings-modal", inputs: ["isDisplaySettingsModalVisible", "onDisplaySettingsClose", "onModifyDisplaySettings", "parameters", "position", "backgroundColor", "overlayStyle", "contentStyle", "customTemplate", "renderMode", "showHeader"] }, { kind: "component", type: ModernEventSettingsModalComponent, selector: "app-event-settings-modal", inputs: ["isEventSettingsModalVisible", "onEventSettingsClose", "onModifyEventSettings", "position", "backgroundColor", "isDarkMode", "audioSetting", "videoSetting", "screenshareSetting", "chatSetting", "updateAudioSetting", "updateVideoSetting", "updateScreenshareSetting", "updateChatSetting", "updateIsSettingsModalVisible", "roomName", "socket", "showAlert", "overlayStyle", "contentStyle", "customTemplate", "renderMode", "showHeader"] }, { kind: "component", type: ModernConfirmExitModalComponent, selector: "app-confirm-exit-modal", inputs: ["isConfirmExitModalVisible", "onConfirmExitClose", "position", "backgroundColor", "exitEventOnConfirm", "member", "ban", "roomName", "socket", "islevel", "title", "confirmLabel", "leaveLabel", "cancelLabel", "message", "overlayStyle", "contentStyle", "customTemplate"] }, { kind: "component", type: TranslationSettingsModal, selector: "app-translation-settings-modal", inputs: ["isVisible", "onClose", "translationSupported", "translationConfig", "member", "islevel", "audioProducerId", "participants", "mySpokenLanguage", "mySpokenLanguageEnabled", "myDefaultOutputLanguage", "myDefaultListenLanguage", "listenPreferences", "availableTranslationChannels", "updateMySpokenLanguage", "updateMySpokenLanguageEnabled", "updateMyDefaultOutputLanguage", "updateMyDefaultListenLanguage", "updateListenPreferences", "socket", "roomName", "showAlert", "showSubtitlesOnCards", "updateShowSubtitlesOnCards", "canUsePersonalTranslation", "personalTranslationUsername", "overlayStyle", "contentStyle", "isDarkMode", "renderMode", "showHeader", "languageCapabilityStack"] }, { kind: "component", type: ModernMenuModalComponent, selector: "app-modern-menu-modal", inputs: ["backgroundColor", "isVisible", "isDarkMode", "onToggleTheme", "customButtons", "shareButtons", "position", "roomName", "adminPasscode", "islevel", "eventType", "localLink", "title", "overlayStyle", "contentStyle", "customTemplate", "onClose", "renderMode", "showHeader", "showDefaultSections", "showBackButton", "backLabel", "onBack"] }, { kind: "component", type: ModernMessagesModalComponent, selector: "app-messages-modal", inputs: ["isMessagesModalVisible", "onMessagesClose", "onSendMessagePress", "messages", "position", "backgroundColor", "activeTabBackgroundColor", "eventType", "member", "islevel", "coHostResponsibility", "coHost", "startDirectMessage", "directMessageDetails", "updateStartDirectMessage", "updateDirectMessageDetails", "showAlert", "roomName", "socket", "chatSetting", "overlayStyle", "contentStyle", "customTemplate", "renderMode", "showHeader"] }, { kind: "component", type: ModernConfirmHereModalComponent, selector: "app-confirm-here-modal", inputs: ["isConfirmHereModalVisible", "position", "backgroundColor", "displayColor", "isDarkMode", "onConfirmHereClose", "onSuppressConfirmHere", "socket", "localSocket", "roomName", "member", "countdownDuration", "overlayStyle", "contentStyle", "customTemplate"] }, { kind: "component", type: ModernShareEventModalComponent, selector: "app-share-event-modal", inputs: ["backgroundColor", "isShareEventModalVisible", "onShareEventClose", "shareButtons", "position", "roomName", "adminPasscode", "islevel", "eventType", "localLink", "isDarkMode", "overlayStyle", "contentStyle", "customTemplate", "renderMode", "showHeader"] }, { kind: "component", type: ModernParticipantsModalComponent, selector: "app-participants-modal", inputs: ["isParticipantsModalVisible", "onParticipantsClose", "onParticipantsFilterChange", "participantsCounter", "onMuteParticipants", "onMessageParticipants", "onRemoveParticipants", "parameters", "position", "backgroundColor", "overlayStyle", "contentStyle", "customTemplate", "renderMode", "showHeader"] }, { kind: "component", type: ModernPollModalComponent, selector: "app-poll-modal", inputs: ["isPollModalVisible", "onClose", "position", "backgroundColor", "member", "islevel", "polls", "poll", "socket", "roomName", "showAlert", "updateIsPollModalVisible", "handleCreatePoll", "handleEndPoll", "handleVotePoll", "overlayStyle", "contentStyle", "customTemplate", "renderMode", "showHeader"] }, { kind: "component", type: ModernRecordingModalComponent, selector: "app-recording-modal", inputs: ["isRecordingModalVisible", "onClose", "backgroundColor", "position", "confirmRecording", "startRecording", "parameters", "overlayStyle", "contentStyle", "customTemplate", "renderMode", "showHeader"] }, { kind: "component", type: ModernRequestsModalComponent, selector: "app-requests-modal", inputs: ["isRequestsModalVisible", "requestCounter", "requestList", "roomName", "socket", "backgroundColor", "position", "parameters", "onRequestClose", "onRequestFilterChange", "onRequestItemPress", "updateRequestList", "overlayStyle", "contentStyle", "customTemplate", "renderMode", "showHeader"] }, { kind: "component", type: ModernMediaSettingsModalComponent, selector: "app-media-settings-modal", inputs: ["isMediaSettingsModalVisible", "onMediaSettingsClose", "switchCameraOnPress", "switchVideoOnPress", "switchAudioOnPress", "parameters", "position", "backgroundColor", "overlayStyle", "contentStyle", "customTemplate", "renderMode", "showHeader", "onOpenBackgroundSidebar"] }, { kind: "component", type: MainAspectComponent, selector: "app-main-aspect-component", inputs: ["backgroundColor", "showControls", "containerWidthFraction", "containerHeightFraction", "defaultFraction", "updateIsWideScreen", "updateIsMediumScreen", "updateIsSmallScreen", "containerStyle", "customTemplate"] }, { kind: "component", type: MainContainerComponent, selector: "app-main-container-component", inputs: ["backgroundColor", "containerWidthFraction", "containerHeightFraction", "marginLeft", "marginRight", "marginTop", "marginBottom", "padding", "containerStyle", "customTemplate"] }, { kind: "component", type: MainGridComponent, selector: "app-main-grid-component", inputs: ["backgroundColor", "mainSize", "height", "width", "showAspect", "timeBackgroundColor", "showTimer", "meetingProgressTime", "containerStyle", "customTemplate"] }, { kind: "component", type: MainScreenComponent, selector: "app-main-screen-component", inputs: ["mainSize", "doStack", "containerWidthFraction", "containerHeightFraction", "defaultFraction", "showControls", "updateComponentSizes", "containerStyle", "customTemplate"] }, { kind: "component", type: ModernSidebarPanelComponent, selector: "app-modern-sidebar-panel", inputs: ["visible", "width", "height", "title", "badgeText", "backLabel", "canNavigateBack", "contentKey"], outputs: ["navigateBack", "close"] }, { kind: "component", type: OtherGridComponent, selector: "app-other-grid-component", inputs: ["backgroundColor", "width", "height", "showAspect", "timeBackgroundColor", "showTimer", "meetingProgressTime", "containerStyle", "customTemplate"] }, { kind: "component", type: ScreenboardModal, selector: "app-screenboard-modal", inputs: ["parameters", "isVisible", "onClose", "position", "backgroundColor", "overlayStyle", "contentStyle", "customTemplate"] }, { kind: "component", type: Whiteboard, selector: "app-whiteboard", inputs: ["customWidth", "customHeight", "parameters", "showAspect"] }, { kind: "component", type: ConfigureWhiteboardModal, selector: "app-configure-whiteboard-modal", inputs: ["isVisible", "parameters", "backgroundColor", "position", "isDarkMode", "onConfigureWhiteboardClose", "overlayStyle", "contentStyle", "customTemplate", "renderMode", "showHeader"] }, { kind: "component", type: ModernWaitingRoomModalComponent, selector: "app-waiting-room-modal", inputs: ["isWaitingModalVisible", "onWaitingRoomClose", "waitingRoomCounter", "onWaitingRoomFilterChange", "waitingRoomList", "updateWaitingList", "roomName", "socket", "position", "backgroundColor", "parameters", "overlayStyle", "contentStyle", "customTemplate", "onWaitingRoomItemPress", "renderMode", "showHeader"] }, { kind: "directive", type: WithOverrideDirective, selector: "[appWithOverride]", inputs: ["appWithOverride", "appWithOverrideDefault", "appWithOverrideProps", "appWithOverrideInjector"] }] });
 }
 i0.ɵɵngDeclareClassMetadata({ minVersion: "12.0.0", version: "19.2.20", ngImport: i0, type: MediasfuGeneric, decorators: [{
             type: Component,
@@ -52498,6 +54113,14 @@ i0.ɵɵngDeclareClassMetadata({ minVersion: "12.0.0", version: "19.2.20", ngImpo
                 type: Input
             }], useLocalUIMode: [{
                 type: Input
+            }], screenAudioModeInput: [{
+                type: Input,
+                args: ['screenAudioMode']
+            }], screenAudioEnabledInput: [{
+                type: Input,
+                args: ['screenAudioEnabled']
+            }], screenAudioPrompt: [{
+                type: Input
             }], seedData: [{
                 type: Input
             }], useSeed: [{
@@ -52729,6 +54352,22 @@ class MediasfuBroadcast {
     connectMediaSFU = true;
     credentials = { apiUserName: '', apiKey: '' };
     useLocalUIMode = false;
+    /**
+     * Screen-share audio: `ask` (default) offers "Screen + audio" before the browser's picker, `always` requests the
+     * audio without asking, `never` shares video only. Applies only when the media server supports screen audio and
+     * the browser can capture it (Chromium desktop).
+     */
+    set screenAudioModeInput(value) {
+        if (value)
+            this.screenAudioMode.next(value);
+    }
+    /** Set to `false` to never share the audio of a shared tab or screen. Default `true`. */
+    set screenAudioEnabledInput(value) {
+        if (typeof value === 'boolean')
+            this.screenAudioEnabled.next(value);
+    }
+    /** Replaces the "Share audio too?" dialog. Resolve with `audio`, `video` (screen only) or `null` (cancel the share). */
+    screenAudioPrompt;
     seedData;
     useSeed = false;
     imgSrc = 'https://mediasfu.com/images/logo192.png';
@@ -53203,6 +54842,8 @@ class MediasfuBroadcast {
                 (() => {
                     console.log('none');
                 }),
+            screenAudioPrompt: this.screenAudioPrompt ||
+                (() => this.screenAudioPromptService.ask({ isDarkMode: this.modernThemeDarkMode.value || undefined })),
             startShareScreen: this.startShareScreen?.startShareScreen ||
                 (() => {
                     console.log('none');
@@ -53511,6 +55152,12 @@ class MediasfuBroadcast {
     recordingPreferredOrientation = new BehaviorSubject('landscape');
     recordingSupportForOtherOrientation = new BehaviorSubject(false);
     recordingMultiFormatsSupport = new BehaviorSubject(false);
+    // Screen-share audio
+    screenAudioProducer = new BehaviorSubject(null); // Audio shared with the screen share, or null
+    supportsScreenAudio = new BehaviorSubject(false); // The media server accepts screen-share audio
+    screenAudioEnabled = new BehaviorSubject(true); // Ask the browser for the screen's audio when sharing
+    screenAudioMode = new BehaviorSubject('ask'); // Offer "Screen + audio" before sharing
+    screenAudioPromptService = inject(ScreenAudioPromptService);
     userRecordingParams = new BehaviorSubject({
         mainSpecs: {
             mediaOptions: 'video', // 'audio', 'video'
@@ -53881,6 +55528,18 @@ class MediasfuBroadcast {
     };
     updateRecordingMultiFormatsSupport = (value) => {
         this.recordingMultiFormatsSupport.next(value);
+    };
+    updateScreenAudioProducer = (value) => {
+        this.screenAudioProducer.next(value);
+    };
+    updateSupportsScreenAudio = (value) => {
+        this.supportsScreenAudio.next(value);
+    };
+    updateScreenAudioEnabled = (value) => {
+        this.screenAudioEnabled.next(value);
+    };
+    updateScreenAudioMode = (value) => {
+        this.screenAudioMode.next(value);
     };
     updateUserRecordingParams = (value) => {
         this.userRecordingParams.next(value);
@@ -55058,6 +56717,10 @@ class MediasfuBroadcast {
             recordingPreferredOrientation: this.recordingPreferredOrientation.value,
             recordingSupportForOtherOrientation: this.recordingSupportForOtherOrientation.value,
             recordingMultiFormatsSupport: this.recordingMultiFormatsSupport.value,
+            screenAudioProducer: this.screenAudioProducer.value,
+            supportsScreenAudio: this.supportsScreenAudio.value,
+            screenAudioEnabled: this.screenAudioEnabled.value,
+            screenAudioMode: this.screenAudioMode.value,
             userRecordingParams: this.userRecordingParams.value,
             canRecord: this.canRecord.value,
             startReport: this.startReport.value,
@@ -55407,6 +57070,10 @@ class MediasfuBroadcast {
             updateRecordingPreferredOrientation: this.updateRecordingPreferredOrientation.bind(this),
             updateRecordingSupportForOtherOrientation: this.updateRecordingSupportForOtherOrientation.bind(this),
             updateRecordingMultiFormatsSupport: this.updateRecordingMultiFormatsSupport.bind(this),
+            updateScreenAudioProducer: this.updateScreenAudioProducer.bind(this),
+            updateSupportsScreenAudio: this.updateSupportsScreenAudio.bind(this),
+            updateScreenAudioEnabled: this.updateScreenAudioEnabled.bind(this),
+            updateScreenAudioMode: this.updateScreenAudioMode.bind(this),
             updateUserRecordingParams: this.updateUserRecordingParams.bind(this),
             updateCanRecord: this.updateCanRecord.bind(this),
             updateStartReport: this.updateStartReport.bind(this),
@@ -56651,6 +58318,11 @@ class MediasfuBroadcast {
         if (this.socket.value && this.socket.value.id) {
             if (!skipSockets) {
                 // Event listeners on socketDefault
+                // participant-rejoin-v1: another tab or device of this participant took over. Explain it and offer
+                // "Use this one" (reloads the page); never rejoin on our own. The disconnect that follows stays quiet.
+                socketDefault.on('session-replaced', async (data) => {
+                    await sessionReplaced({ data, showAlert: this.showAlert.bind(this) });
+                });
                 socketDefault.on('disconnect', async () => {
                     await this.disconnect.disconnect({
                         showAlert: this.showAlert.bind(this),
@@ -56704,9 +58376,10 @@ class MediasfuBroadcast {
                         });
                     }
                 });
-                socketDefault.on('personJoined', async ({ name }) => {
+                socketDefault.on('personJoined', async ({ name, displayName }) => {
                     this.personJoined.personJoined({
-                        name,
+                        // The notice only displays this name, so the readable label (displayName) rides in it.
+                        name: displayName || this.participants.value.find((p) => p.name === name)?.displayName || name,
                         showAlert: this.showAlert.bind(this),
                     });
                 });
@@ -56925,7 +58598,7 @@ class MediasfuBroadcast {
         }
     }
     static ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "19.2.20", ngImport: i0, type: MediasfuBroadcast, deps: [{ token: i0.ChangeDetectorRef }, { token: i0.Injector }, { token: UpdateMiniCardsGrid }, { token: MixStreams }, { token: DispStreams }, { token: StopShareScreen }, { token: CheckScreenShare }, { token: StartShareScreen }, { token: RequestScreenShare }, { token: ReorderStreams }, { token: PrepopulateUserMedia }, { token: GetVideos }, { token: RePort }, { token: Trigger }, { token: ConsumerResume }, { token: ConnectSendTransport }, { token: ConnectSendTransportAudio }, { token: ConnectSendTransportVideo }, { token: ConnectSendTransportScreen }, { token: ProcessConsumerTransports }, { token: ResumePauseStreams }, { token: Readjust }, { token: CheckGrid }, { token: GetEstimate }, { token: CalculateRowsAndColumns }, { token: AddVideosGrid }, { token: OnScreenChanges }, { token: ChangeVids }, { token: CompareActiveNames }, { token: CompareScreenStates }, { token: CreateSendTransport }, { token: ResumeSendTransportAudio }, { token: ReceiveAllPipedTransports }, { token: DisconnectSendTransportVideo }, { token: DisconnectSendTransportAudio }, { token: DisconnectSendTransportScreen }, { token: GetPipedProducersAlt }, { token: SignalNewConsumerTransport }, { token: ConnectRecvTransport }, { token: ReUpdateInter }, { token: UpdateParticipantAudioDecibels }, { token: CloseAndResize }, { token: AutoAdjust }, { token: SwitchUserVideoAlt }, { token: SwitchUserVideo }, { token: SwitchUserAudio }, { token: GetDomains }, { token: FormatNumber }, { token: ConnectIps }, { token: ConnectLocalIps }, { token: CreateDeviceClient }, { token: CaptureCanvasStream }, { token: ResumePauseAudioStreams }, { token: ProcessConsumerTransportsAudio }, { token: LaunchRecording }, { token: StartRecording }, { token: ConfirmRecording }, { token: LaunchParticipants }, { token: LaunchMessages }, { token: LaunchConfirmExit }, { token: StartMeetingProgressTimer }, { token: UpdateRecording }, { token: StopRecording }, { token: PersonJoined }, { token: RoomRecordParams }, { token: BanParticipant }, { token: ProducerMediaPaused }, { token: ProducerMediaResumed }, { token: ProducerMediaClosed }, { token: MeetingEnded }, { token: DisconnectUserSelf }, { token: ReceiveMessage }, { token: MeetingTimeRemaining }, { token: MeetingStillThere }, { token: StartRecords }, { token: ReInitiateRecording }, { token: RecordingNotice }, { token: TimeLeftRecording }, { token: StoppedRecording }, { token: AllMembers }, { token: AllMembersRest }, { token: Disconnect }, { token: SocketManager }, { token: JoinRoomClient }, { token: JoinLocalRoom }, { token: UpdateRoomParametersClient }, { token: ClickVideo }, { token: ClickAudio }, { token: ClickScreenShare }, { token: SwitchVideoAlt }, { token: StreamSuccessVideo }, { token: StreamSuccessAudio }, { token: StreamSuccessScreen }, { token: StreamSuccessAudioSwitch }, { token: CheckPermission }, { token: UpdateConsumingDomains }, { token: ReceiveRoomMessages }, { token: UIOverrideResolverService }], target: i0.ɵɵFactoryTarget.Component });
-    static ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "14.0.0", version: "19.2.20", type: MediasfuBroadcast, isStandalone: true, selector: "app-mediasfu-broadcast", inputs: { PrejoinPage: "PrejoinPage", localLink: "localLink", connectMediaSFU: "connectMediaSFU", credentials: "credentials", useLocalUIMode: "useLocalUIMode", seedData: "seedData", useSeed: "useSeed", imgSrc: "imgSrc", sourceParameters: "sourceParameters", updateSourceParameters: "updateSourceParameters", returnUI: "returnUI", simulcastOff: "simulcastOff", roomCapacity: "roomCapacity", noUIPreJoinOptions: "noUIPreJoinOptions", joinMediaSFURoom: "joinMediaSFURoom", createMediaSFURoom: "createMediaSFURoom", containerWidthFraction: "containerWidthFraction", containerHeightFraction: "containerHeightFraction", customVideoCard: "customVideoCard", customAudioCard: "customAudioCard", customMiniCard: "customMiniCard", customMainComponent: "customMainComponent", containerStyle: "containerStyle", uiOverrides: "uiOverrides" }, outputs: { mediaChanged: "mediaChanged" }, host: { listeners: { "window:resize": "handleResize()", "window:orientationchange": "handleResize()" } }, providers: [CookieService], ngImport: i0, template: `
+    static ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "14.0.0", version: "19.2.20", type: MediasfuBroadcast, isStandalone: true, selector: "app-mediasfu-broadcast", inputs: { PrejoinPage: "PrejoinPage", localLink: "localLink", connectMediaSFU: "connectMediaSFU", credentials: "credentials", useLocalUIMode: "useLocalUIMode", screenAudioModeInput: ["screenAudioMode", "screenAudioModeInput"], screenAudioEnabledInput: ["screenAudioEnabled", "screenAudioEnabledInput"], screenAudioPrompt: "screenAudioPrompt", seedData: "seedData", useSeed: "useSeed", imgSrc: "imgSrc", sourceParameters: "sourceParameters", updateSourceParameters: "updateSourceParameters", returnUI: "returnUI", simulcastOff: "simulcastOff", roomCapacity: "roomCapacity", noUIPreJoinOptions: "noUIPreJoinOptions", joinMediaSFURoom: "joinMediaSFURoom", createMediaSFURoom: "createMediaSFURoom", containerWidthFraction: "containerWidthFraction", containerHeightFraction: "containerHeightFraction", customVideoCard: "customVideoCard", customAudioCard: "customAudioCard", customMiniCard: "customMiniCard", customMainComponent: "customMainComponent", containerStyle: "containerStyle", uiOverrides: "uiOverrides" }, outputs: { mediaChanged: "mediaChanged" }, host: { listeners: { "window:resize": "handleResize()", "window:orientationchange": "handleResize()" } }, providers: [CookieService], ngImport: i0, template: `
     <!-- Custom Main Component (if provided) - full control over styling -->
     <ng-container *ngIf="customMainComponent && validated.value">
       <ng-container
@@ -57673,6 +59346,14 @@ i0.ɵɵngDeclareClassMetadata({ minVersion: "12.0.0", version: "19.2.20", ngImpo
                 type: Input
             }], useLocalUIMode: [{
                 type: Input
+            }], screenAudioModeInput: [{
+                type: Input,
+                args: ['screenAudioMode']
+            }], screenAudioEnabledInput: [{
+                type: Input,
+                args: ['screenAudioEnabled']
+            }], screenAudioPrompt: [{
+                type: Input
             }], seedData: [{
                 type: Input
             }], useSeed: [{
@@ -57918,6 +59599,22 @@ class MediasfuWebinar {
     connectMediaSFU = true;
     credentials = { apiUserName: '', apiKey: '' };
     useLocalUIMode = false;
+    /**
+     * Screen-share audio: `ask` (default) offers "Screen + audio" before the browser's picker, `always` requests the
+     * audio without asking, `never` shares video only. Applies only when the media server supports screen audio and
+     * the browser can capture it (Chromium desktop).
+     */
+    set screenAudioModeInput(value) {
+        if (value)
+            this.screenAudioMode.next(value);
+    }
+    /** Set to `false` to never share the audio of a shared tab or screen. Default `true`. */
+    set screenAudioEnabledInput(value) {
+        if (typeof value === 'boolean')
+            this.screenAudioEnabled.next(value);
+    }
+    /** Replaces the "Share audio too?" dialog. Resolve with `audio`, `video` (screen only) or `null` (cancel the share). */
+    screenAudioPrompt;
     seedData;
     useSeed = false;
     imgSrc = 'https://mediasfu.com/images/logo192.png';
@@ -58378,6 +60075,8 @@ class MediasfuWebinar {
                 (() => {
                     console.log('none');
                 }),
+            screenAudioPrompt: this.screenAudioPrompt ||
+                (() => this.screenAudioPromptService.ask({ isDarkMode: this.modernThemeDarkMode.value || undefined })),
             startShareScreen: this.startShareScreen?.startShareScreen ||
                 (() => {
                     console.log('none');
@@ -58694,6 +60393,12 @@ class MediasfuWebinar {
     recordingPreferredOrientation = new BehaviorSubject('landscape');
     recordingSupportForOtherOrientation = new BehaviorSubject(false);
     recordingMultiFormatsSupport = new BehaviorSubject(false);
+    // Screen-share audio
+    screenAudioProducer = new BehaviorSubject(null); // Audio shared with the screen share, or null
+    supportsScreenAudio = new BehaviorSubject(false); // The media server accepts screen-share audio
+    screenAudioEnabled = new BehaviorSubject(true); // Ask the browser for the screen's audio when sharing
+    screenAudioMode = new BehaviorSubject('ask'); // Offer "Screen + audio" before sharing
+    screenAudioPromptService = inject(ScreenAudioPromptService);
     userRecordingParams = new BehaviorSubject({
         mainSpecs: {
             mediaOptions: 'video', // 'audio', 'video'
@@ -59074,6 +60779,18 @@ class MediasfuWebinar {
     };
     updateRecordingMultiFormatsSupport = (value) => {
         this.recordingMultiFormatsSupport.next(value);
+    };
+    updateScreenAudioProducer = (value) => {
+        this.screenAudioProducer.next(value);
+    };
+    updateSupportsScreenAudio = (value) => {
+        this.supportsScreenAudio.next(value);
+    };
+    updateScreenAudioEnabled = (value) => {
+        this.screenAudioEnabled.next(value);
+    };
+    updateScreenAudioMode = (value) => {
+        this.screenAudioMode.next(value);
     };
     updateUserRecordingParams = (value) => {
         this.userRecordingParams.next(value);
@@ -60266,6 +61983,10 @@ class MediasfuWebinar {
             recordingPreferredOrientation: this.recordingPreferredOrientation.value,
             recordingSupportForOtherOrientation: this.recordingSupportForOtherOrientation.value,
             recordingMultiFormatsSupport: this.recordingMultiFormatsSupport.value,
+            screenAudioProducer: this.screenAudioProducer.value,
+            supportsScreenAudio: this.supportsScreenAudio.value,
+            screenAudioEnabled: this.screenAudioEnabled.value,
+            screenAudioMode: this.screenAudioMode.value,
             userRecordingParams: this.userRecordingParams.value,
             canRecord: this.canRecord.value,
             startReport: this.startReport.value,
@@ -60615,6 +62336,10 @@ class MediasfuWebinar {
             updateRecordingPreferredOrientation: this.updateRecordingPreferredOrientation.bind(this),
             updateRecordingSupportForOtherOrientation: this.updateRecordingSupportForOtherOrientation.bind(this),
             updateRecordingMultiFormatsSupport: this.updateRecordingMultiFormatsSupport.bind(this),
+            updateScreenAudioProducer: this.updateScreenAudioProducer.bind(this),
+            updateSupportsScreenAudio: this.updateSupportsScreenAudio.bind(this),
+            updateScreenAudioEnabled: this.updateScreenAudioEnabled.bind(this),
+            updateScreenAudioMode: this.updateScreenAudioMode.bind(this),
             updateUserRecordingParams: this.updateUserRecordingParams.bind(this),
             updateCanRecord: this.updateCanRecord.bind(this),
             updateStartReport: this.updateStartReport.bind(this),
@@ -62063,6 +63788,11 @@ class MediasfuWebinar {
         if (this.socket.value && this.socket.value.id) {
             if (!skipSockets) {
                 // Event listeners on socketDefault
+                // participant-rejoin-v1: another tab or device of this participant took over. Explain it and offer
+                // "Use this one" (reloads the page); never rejoin on our own. The disconnect that follows stays quiet.
+                socketDefault.on('session-replaced', async (data) => {
+                    await sessionReplaced({ data, showAlert: this.showAlert.bind(this) });
+                });
                 socketDefault.on('disconnect', async () => {
                     await this.disconnect.disconnect({
                         showAlert: this.showAlert.bind(this),
@@ -62124,9 +63854,10 @@ class MediasfuWebinar {
                         updateTotalReqWait: this.updateTotalReqWait.bind(this),
                     });
                 });
-                socketDefault.on('personJoined', async ({ name }) => {
+                socketDefault.on('personJoined', async ({ name, displayName }) => {
                     this.personJoined.personJoined({
-                        name,
+                        // The notice only displays this name, so the readable label (displayName) rides in it.
+                        name: displayName || this.participants.value.find((p) => p.name === name)?.displayName || name,
                         showAlert: this.showAlert.bind(this),
                     });
                 });
@@ -62459,7 +64190,7 @@ class MediasfuWebinar {
         }
     }
     static ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "19.2.20", ngImport: i0, type: MediasfuWebinar, deps: [{ token: i0.ChangeDetectorRef }, { token: i0.Injector }, { token: UpdateMiniCardsGrid }, { token: MixStreams }, { token: DispStreams }, { token: StopShareScreen }, { token: CheckScreenShare }, { token: StartShareScreen }, { token: RequestScreenShare }, { token: ReorderStreams }, { token: PrepopulateUserMedia }, { token: GetVideos }, { token: RePort }, { token: Trigger }, { token: ConsumerResume }, { token: ConnectSendTransport }, { token: ConnectSendTransportAudio }, { token: ConnectSendTransportVideo }, { token: ConnectSendTransportScreen }, { token: ProcessConsumerTransports }, { token: ResumePauseStreams }, { token: Readjust }, { token: CheckGrid }, { token: GetEstimate }, { token: CalculateRowsAndColumns }, { token: AddVideosGrid }, { token: OnScreenChanges }, { token: ChangeVids }, { token: CompareActiveNames }, { token: CompareScreenStates }, { token: CreateSendTransport }, { token: ResumeSendTransportAudio }, { token: ReceiveAllPipedTransports }, { token: DisconnectSendTransportVideo }, { token: DisconnectSendTransportAudio }, { token: DisconnectSendTransportScreen }, { token: GetPipedProducersAlt }, { token: SignalNewConsumerTransport }, { token: ConnectRecvTransport }, { token: ReUpdateInter }, { token: UpdateParticipantAudioDecibels }, { token: CloseAndResize }, { token: AutoAdjust }, { token: SwitchUserVideoAlt }, { token: SwitchUserVideo }, { token: SwitchUserAudio }, { token: GetDomains }, { token: FormatNumber }, { token: ConnectIps }, { token: ConnectLocalIps }, { token: CreateDeviceClient }, { token: HandleCreatePoll }, { token: HandleEndPoll }, { token: HandleVotePoll }, { token: CaptureCanvasStream }, { token: ResumePauseAudioStreams }, { token: ProcessConsumerTransportsAudio }, { token: LaunchMenuModal }, { token: LaunchRecording }, { token: StartRecording }, { token: ConfirmRecording }, { token: LaunchWaiting }, { token: launchCoHost }, { token: LaunchMediaSettings }, { token: LaunchDisplaySettings }, { token: LaunchSettings }, { token: LaunchRequests }, { token: LaunchParticipants }, { token: LaunchMessages }, { token: LaunchConfirmExit }, { token: LaunchPoll }, { token: LaunchBreakoutRooms }, { token: LaunchConfigureWhiteboard }, { token: StartMeetingProgressTimer }, { token: UpdateRecording }, { token: StopRecording }, { token: UserWaiting }, { token: PersonJoined }, { token: AllWaitingRoomMembers }, { token: RoomRecordParams }, { token: BanParticipant }, { token: UpdatedCoHost }, { token: ParticipantRequested }, { token: ScreenProducerId }, { token: UpdateMediaSettings }, { token: ProducerMediaPaused }, { token: ProducerMediaResumed }, { token: ProducerMediaClosed }, { token: ControlMediaHost }, { token: MeetingEnded }, { token: DisconnectUserSelf }, { token: ReceiveMessage }, { token: MeetingTimeRemaining }, { token: MeetingStillThere }, { token: StartRecords }, { token: ReInitiateRecording }, { token: RecordingNotice }, { token: TimeLeftRecording }, { token: StoppedRecording }, { token: HostRequestResponse }, { token: AllMembers }, { token: AllMembersRest }, { token: Disconnect }, { token: PollUpdated }, { token: BreakoutRoomUpdated }, { token: SocketManager }, { token: JoinRoomClient }, { token: JoinLocalRoom }, { token: UpdateRoomParametersClient }, { token: ClickVideo }, { token: ClickAudio }, { token: ClickScreenShare }, { token: StreamSuccessVideo }, { token: StreamSuccessAudio }, { token: StreamSuccessScreen }, { token: StreamSuccessAudioSwitch }, { token: CheckPermission }, { token: UpdateConsumingDomains }, { token: ReceiveRoomMessages }, { token: UIOverrideResolverService }], target: i0.ɵɵFactoryTarget.Component });
-    static ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "14.0.0", version: "19.2.20", type: MediasfuWebinar, isStandalone: true, selector: "app-mediasfu-webinar", inputs: { PrejoinPage: "PrejoinPage", localLink: "localLink", connectMediaSFU: "connectMediaSFU", credentials: "credentials", useLocalUIMode: "useLocalUIMode", seedData: "seedData", useSeed: "useSeed", imgSrc: "imgSrc", sourceParameters: "sourceParameters", updateSourceParameters: "updateSourceParameters", returnUI: "returnUI", simulcastOff: "simulcastOff", roomCapacity: "roomCapacity", noUIPreJoinOptions: "noUIPreJoinOptions", joinMediaSFURoom: "joinMediaSFURoom", createMediaSFURoom: "createMediaSFURoom", containerWidthFraction: "containerWidthFraction", containerHeightFraction: "containerHeightFraction", customVideoCard: "customVideoCard", customAudioCard: "customAudioCard", customMiniCard: "customMiniCard", customMainComponent: "customMainComponent", containerStyle: "containerStyle", uiOverrides: "uiOverrides" }, outputs: { mediaChanged: "mediaChanged" }, host: { listeners: { "window:resize": "handleResize()", "window:orientationchange": "handleResize()" } }, providers: [CookieService], ngImport: i0, template: `
+    static ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "14.0.0", version: "19.2.20", type: MediasfuWebinar, isStandalone: true, selector: "app-mediasfu-webinar", inputs: { PrejoinPage: "PrejoinPage", localLink: "localLink", connectMediaSFU: "connectMediaSFU", credentials: "credentials", useLocalUIMode: "useLocalUIMode", screenAudioModeInput: ["screenAudioMode", "screenAudioModeInput"], screenAudioEnabledInput: ["screenAudioEnabled", "screenAudioEnabledInput"], screenAudioPrompt: "screenAudioPrompt", seedData: "seedData", useSeed: "useSeed", imgSrc: "imgSrc", sourceParameters: "sourceParameters", updateSourceParameters: "updateSourceParameters", returnUI: "returnUI", simulcastOff: "simulcastOff", roomCapacity: "roomCapacity", noUIPreJoinOptions: "noUIPreJoinOptions", joinMediaSFURoom: "joinMediaSFURoom", createMediaSFURoom: "createMediaSFURoom", containerWidthFraction: "containerWidthFraction", containerHeightFraction: "containerHeightFraction", customVideoCard: "customVideoCard", customAudioCard: "customAudioCard", customMiniCard: "customMiniCard", customMainComponent: "customMainComponent", containerStyle: "containerStyle", uiOverrides: "uiOverrides" }, outputs: { mediaChanged: "mediaChanged" }, host: { listeners: { "window:resize": "handleResize()", "window:orientationchange": "handleResize()" } }, providers: [CookieService], ngImport: i0, template: `
     <!-- Custom Main Component (if provided) - full control over styling -->
     <ng-container *ngIf="customMainComponent && validated.value">
       <ng-container
@@ -63600,6 +65331,14 @@ i0.ɵɵngDeclareClassMetadata({ minVersion: "12.0.0", version: "19.2.20", ngImpo
                 type: Input
             }], useLocalUIMode: [{
                 type: Input
+            }], screenAudioModeInput: [{
+                type: Input,
+                args: ['screenAudioMode']
+            }], screenAudioEnabledInput: [{
+                type: Input,
+                args: ['screenAudioEnabled']
+            }], screenAudioPrompt: [{
+                type: Input
             }], seedData: [{
                 type: Input
             }], useSeed: [{
@@ -63847,6 +65586,22 @@ class MediasfuConference {
     connectMediaSFU = true;
     credentials = { apiUserName: '', apiKey: '' };
     useLocalUIMode = false;
+    /**
+     * Screen-share audio: `ask` (default) offers "Screen + audio" before the browser's picker, `always` requests the
+     * audio without asking, `never` shares video only. Applies only when the media server supports screen audio and
+     * the browser can capture it (Chromium desktop).
+     */
+    set screenAudioModeInput(value) {
+        if (value)
+            this.screenAudioMode.next(value);
+    }
+    /** Set to `false` to never share the audio of a shared tab or screen. Default `true`. */
+    set screenAudioEnabledInput(value) {
+        if (typeof value === 'boolean')
+            this.screenAudioEnabled.next(value);
+    }
+    /** Replaces the "Share audio too?" dialog. Resolve with `audio`, `video` (screen only) or `null` (cancel the share). */
+    screenAudioPrompt;
     seedData;
     useSeed = false;
     imgSrc = 'https://mediasfu.com/images/logo192.png';
@@ -64484,6 +66239,8 @@ class MediasfuConference {
                 (() => {
                     console.log('none');
                 }),
+            screenAudioPrompt: this.screenAudioPrompt ||
+                (() => this.screenAudioPromptService.ask({ isDarkMode: this.modernThemeDarkMode.value || undefined })),
             startShareScreen: this.startShareScreen?.startShareScreen ||
                 (() => {
                     console.log('none');
@@ -64800,6 +66557,12 @@ class MediasfuConference {
     recordingPreferredOrientation = new BehaviorSubject('landscape');
     recordingSupportForOtherOrientation = new BehaviorSubject(false);
     recordingMultiFormatsSupport = new BehaviorSubject(false);
+    // Screen-share audio
+    screenAudioProducer = new BehaviorSubject(null); // Audio shared with the screen share, or null
+    supportsScreenAudio = new BehaviorSubject(false); // The media server accepts screen-share audio
+    screenAudioEnabled = new BehaviorSubject(true); // Ask the browser for the screen's audio when sharing
+    screenAudioMode = new BehaviorSubject('ask'); // Offer "Screen + audio" before sharing
+    screenAudioPromptService = inject(ScreenAudioPromptService);
     userRecordingParams = new BehaviorSubject({
         mainSpecs: {
             mediaOptions: 'video', // 'audio', 'video'
@@ -65180,6 +66943,18 @@ class MediasfuConference {
     };
     updateRecordingMultiFormatsSupport = (value) => {
         this.recordingMultiFormatsSupport.next(value);
+    };
+    updateScreenAudioProducer = (value) => {
+        this.screenAudioProducer.next(value);
+    };
+    updateSupportsScreenAudio = (value) => {
+        this.supportsScreenAudio.next(value);
+    };
+    updateScreenAudioEnabled = (value) => {
+        this.screenAudioEnabled.next(value);
+    };
+    updateScreenAudioMode = (value) => {
+        this.screenAudioMode.next(value);
     };
     updateUserRecordingParams = (value) => {
         this.userRecordingParams.next(value);
@@ -66372,6 +68147,10 @@ class MediasfuConference {
             recordingPreferredOrientation: this.recordingPreferredOrientation.value,
             recordingSupportForOtherOrientation: this.recordingSupportForOtherOrientation.value,
             recordingMultiFormatsSupport: this.recordingMultiFormatsSupport.value,
+            screenAudioProducer: this.screenAudioProducer.value,
+            supportsScreenAudio: this.supportsScreenAudio.value,
+            screenAudioEnabled: this.screenAudioEnabled.value,
+            screenAudioMode: this.screenAudioMode.value,
             userRecordingParams: this.userRecordingParams.value,
             canRecord: this.canRecord.value,
             startReport: this.startReport.value,
@@ -66721,6 +68500,10 @@ class MediasfuConference {
             updateRecordingPreferredOrientation: this.updateRecordingPreferredOrientation.bind(this),
             updateRecordingSupportForOtherOrientation: this.updateRecordingSupportForOtherOrientation.bind(this),
             updateRecordingMultiFormatsSupport: this.updateRecordingMultiFormatsSupport.bind(this),
+            updateScreenAudioProducer: this.updateScreenAudioProducer.bind(this),
+            updateSupportsScreenAudio: this.updateSupportsScreenAudio.bind(this),
+            updateScreenAudioEnabled: this.updateScreenAudioEnabled.bind(this),
+            updateScreenAudioMode: this.updateScreenAudioMode.bind(this),
             updateUserRecordingParams: this.updateUserRecordingParams.bind(this),
             updateCanRecord: this.updateCanRecord.bind(this),
             updateStartReport: this.updateStartReport.bind(this),
@@ -68170,6 +69953,11 @@ class MediasfuConference {
         if (this.socket.value && this.socket.value.id) {
             if (!skipSockets) {
                 // Event listeners on socketDefault
+                // participant-rejoin-v1: another tab or device of this participant took over. Explain it and offer
+                // "Use this one" (reloads the page); never rejoin on our own. The disconnect that follows stays quiet.
+                socketDefault.on('session-replaced', async (data) => {
+                    await sessionReplaced({ data, showAlert: this.showAlert.bind(this) });
+                });
                 socketDefault.on('disconnect', async () => {
                     await this.disconnect.disconnect({
                         showAlert: this.showAlert.bind(this),
@@ -68231,9 +70019,10 @@ class MediasfuConference {
                         updateTotalReqWait: this.updateTotalReqWait.bind(this),
                     });
                 });
-                socketDefault.on('personJoined', async ({ name }) => {
+                socketDefault.on('personJoined', async ({ name, displayName }) => {
                     this.personJoined.personJoined({
-                        name,
+                        // The notice only displays this name, so the readable label (displayName) rides in it.
+                        name: displayName || this.participants.value.find((p) => p.name === name)?.displayName || name,
                         showAlert: this.showAlert.bind(this),
                     });
                 });
@@ -68566,7 +70355,7 @@ class MediasfuConference {
         }
     }
     static ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "19.2.20", ngImport: i0, type: MediasfuConference, deps: [{ token: i0.ChangeDetectorRef }, { token: i0.Injector }, { token: UpdateMiniCardsGrid }, { token: MixStreams }, { token: DispStreams }, { token: StopShareScreen }, { token: CheckScreenShare }, { token: StartShareScreen }, { token: RequestScreenShare }, { token: ReorderStreams }, { token: PrepopulateUserMedia }, { token: GetVideos }, { token: RePort }, { token: Trigger }, { token: ConsumerResume }, { token: ConnectSendTransport }, { token: ConnectSendTransportAudio }, { token: ConnectSendTransportVideo }, { token: ConnectSendTransportScreen }, { token: ProcessConsumerTransports }, { token: ResumePauseStreams }, { token: Readjust }, { token: CheckGrid }, { token: GetEstimate }, { token: CalculateRowsAndColumns }, { token: AddVideosGrid }, { token: OnScreenChanges }, { token: ChangeVids }, { token: CompareActiveNames }, { token: CompareScreenStates }, { token: CreateSendTransport }, { token: ResumeSendTransportAudio }, { token: ReceiveAllPipedTransports }, { token: DisconnectSendTransportVideo }, { token: DisconnectSendTransportAudio }, { token: DisconnectSendTransportScreen }, { token: GetPipedProducersAlt }, { token: SignalNewConsumerTransport }, { token: ConnectRecvTransport }, { token: ReUpdateInter }, { token: UpdateParticipantAudioDecibels }, { token: CloseAndResize }, { token: AutoAdjust }, { token: SwitchUserVideoAlt }, { token: SwitchUserVideo }, { token: SwitchUserAudio }, { token: GetDomains }, { token: FormatNumber }, { token: ConnectIps }, { token: ConnectLocalIps }, { token: CreateDeviceClient }, { token: HandleCreatePoll }, { token: HandleEndPoll }, { token: HandleVotePoll }, { token: CaptureCanvasStream }, { token: ResumePauseAudioStreams }, { token: ProcessConsumerTransportsAudio }, { token: LaunchMenuModal }, { token: LaunchRecording }, { token: StartRecording }, { token: ConfirmRecording }, { token: LaunchWaiting }, { token: launchCoHost }, { token: LaunchMediaSettings }, { token: LaunchDisplaySettings }, { token: LaunchSettings }, { token: LaunchRequests }, { token: LaunchParticipants }, { token: LaunchMessages }, { token: LaunchConfirmExit }, { token: LaunchPoll }, { token: LaunchBreakoutRooms }, { token: LaunchConfigureWhiteboard }, { token: StartMeetingProgressTimer }, { token: UpdateRecording }, { token: StopRecording }, { token: UserWaiting }, { token: PersonJoined }, { token: AllWaitingRoomMembers }, { token: RoomRecordParams }, { token: BanParticipant }, { token: UpdatedCoHost }, { token: ParticipantRequested }, { token: ScreenProducerId }, { token: UpdateMediaSettings }, { token: ProducerMediaPaused }, { token: ProducerMediaResumed }, { token: ProducerMediaClosed }, { token: ControlMediaHost }, { token: MeetingEnded }, { token: DisconnectUserSelf }, { token: ReceiveMessage }, { token: MeetingTimeRemaining }, { token: MeetingStillThere }, { token: StartRecords }, { token: ReInitiateRecording }, { token: RecordingNotice }, { token: TimeLeftRecording }, { token: StoppedRecording }, { token: HostRequestResponse }, { token: AllMembers }, { token: AllMembersRest }, { token: Disconnect }, { token: PollUpdated }, { token: BreakoutRoomUpdated }, { token: SocketManager }, { token: JoinRoomClient }, { token: JoinLocalRoom }, { token: UpdateRoomParametersClient }, { token: ClickVideo }, { token: ClickAudio }, { token: ClickScreenShare }, { token: StreamSuccessVideo }, { token: StreamSuccessAudio }, { token: StreamSuccessScreen }, { token: StreamSuccessAudioSwitch }, { token: CheckPermission }, { token: UpdateConsumingDomains }, { token: ReceiveRoomMessages }, { token: UIOverrideResolverService }], target: i0.ɵɵFactoryTarget.Component });
-    static ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "14.0.0", version: "19.2.20", type: MediasfuConference, isStandalone: true, selector: "app-mediasfu-conference", inputs: { PrejoinPage: "PrejoinPage", localLink: "localLink", connectMediaSFU: "connectMediaSFU", credentials: "credentials", useLocalUIMode: "useLocalUIMode", seedData: "seedData", useSeed: "useSeed", imgSrc: "imgSrc", sourceParameters: "sourceParameters", updateSourceParameters: "updateSourceParameters", returnUI: "returnUI", simulcastOff: "simulcastOff", roomCapacity: "roomCapacity", noUIPreJoinOptions: "noUIPreJoinOptions", joinMediaSFURoom: "joinMediaSFURoom", createMediaSFURoom: "createMediaSFURoom", containerWidthFraction: "containerWidthFraction", containerHeightFraction: "containerHeightFraction", customVideoCard: "customVideoCard", customAudioCard: "customAudioCard", customMiniCard: "customMiniCard", customMainComponent: "customMainComponent", containerStyle: "containerStyle", uiOverrides: "uiOverrides" }, outputs: { mediaChanged: "mediaChanged" }, host: { listeners: { "window:resize": "handleResize()", "window:orientationchange": "handleResize()" } }, providers: [CookieService], ngImport: i0, template: `
+    static ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "14.0.0", version: "19.2.20", type: MediasfuConference, isStandalone: true, selector: "app-mediasfu-conference", inputs: { PrejoinPage: "PrejoinPage", localLink: "localLink", connectMediaSFU: "connectMediaSFU", credentials: "credentials", useLocalUIMode: "useLocalUIMode", screenAudioModeInput: ["screenAudioMode", "screenAudioModeInput"], screenAudioEnabledInput: ["screenAudioEnabled", "screenAudioEnabledInput"], screenAudioPrompt: "screenAudioPrompt", seedData: "seedData", useSeed: "useSeed", imgSrc: "imgSrc", sourceParameters: "sourceParameters", updateSourceParameters: "updateSourceParameters", returnUI: "returnUI", simulcastOff: "simulcastOff", roomCapacity: "roomCapacity", noUIPreJoinOptions: "noUIPreJoinOptions", joinMediaSFURoom: "joinMediaSFURoom", createMediaSFURoom: "createMediaSFURoom", containerWidthFraction: "containerWidthFraction", containerHeightFraction: "containerHeightFraction", customVideoCard: "customVideoCard", customAudioCard: "customAudioCard", customMiniCard: "customMiniCard", customMainComponent: "customMainComponent", containerStyle: "containerStyle", uiOverrides: "uiOverrides" }, outputs: { mediaChanged: "mediaChanged" }, host: { listeners: { "window:resize": "handleResize()", "window:orientationchange": "handleResize()" } }, providers: [CookieService], ngImport: i0, template: `
     <!-- Custom Main Component (if provided) - full control over styling -->
     <ng-container *ngIf="customMainComponent && validated.value">
       <ng-container
@@ -69809,6 +71598,14 @@ i0.ɵɵngDeclareClassMetadata({ minVersion: "12.0.0", version: "19.2.20", ngImpo
                 type: Input
             }], useLocalUIMode: [{
                 type: Input
+            }], screenAudioModeInput: [{
+                type: Input,
+                args: ['screenAudioMode']
+            }], screenAudioEnabledInput: [{
+                type: Input,
+                args: ['screenAudioEnabled']
+            }], screenAudioPrompt: [{
+                type: Input
             }], seedData: [{
                 type: Input
             }], useSeed: [{
@@ -70020,6 +71817,22 @@ class MediasfuChat {
     connectMediaSFU = true;
     credentials = { apiUserName: '', apiKey: '' };
     useLocalUIMode = false;
+    /**
+     * Screen-share audio: `ask` (default) offers "Screen + audio" before the browser's picker, `always` requests the
+     * audio without asking, `never` shares video only. Applies only when the media server supports screen audio and
+     * the browser can capture it (Chromium desktop).
+     */
+    set screenAudioModeInput(value) {
+        if (value)
+            this.screenAudioMode.next(value);
+    }
+    /** Set to `false` to never share the audio of a shared tab or screen. Default `true`. */
+    set screenAudioEnabledInput(value) {
+        if (typeof value === 'boolean')
+            this.screenAudioEnabled.next(value);
+    }
+    /** Replaces the "Share audio too?" dialog. Resolve with `audio`, `video` (screen only) or `null` (cancel the share). */
+    screenAudioPrompt;
     seedData;
     useSeed = false;
     imgSrc = 'https://mediasfu.com/images/logo192.png';
@@ -70426,6 +72239,8 @@ class MediasfuChat {
                 (() => {
                     console.log('none');
                 }),
+            screenAudioPrompt: this.screenAudioPrompt ||
+                (() => this.screenAudioPromptService.ask({ isDarkMode: this.modernThemeDarkMode.value || undefined })),
             startShareScreen: this.startShareScreen?.startShareScreen ||
                 (() => {
                     console.log('none');
@@ -70734,6 +72549,12 @@ class MediasfuChat {
     recordingPreferredOrientation = new BehaviorSubject('landscape');
     recordingSupportForOtherOrientation = new BehaviorSubject(false);
     recordingMultiFormatsSupport = new BehaviorSubject(false);
+    // Screen-share audio
+    screenAudioProducer = new BehaviorSubject(null); // Audio shared with the screen share, or null
+    supportsScreenAudio = new BehaviorSubject(false); // The media server accepts screen-share audio
+    screenAudioEnabled = new BehaviorSubject(true); // Ask the browser for the screen's audio when sharing
+    screenAudioMode = new BehaviorSubject('ask'); // Offer "Screen + audio" before sharing
+    screenAudioPromptService = inject(ScreenAudioPromptService);
     userRecordingParams = new BehaviorSubject({
         mainSpecs: {
             mediaOptions: 'video', // 'audio', 'video'
@@ -71098,6 +72919,18 @@ class MediasfuChat {
     };
     updateRecordingMultiFormatsSupport = (value) => {
         this.recordingMultiFormatsSupport.next(value);
+    };
+    updateScreenAudioProducer = (value) => {
+        this.screenAudioProducer.next(value);
+    };
+    updateSupportsScreenAudio = (value) => {
+        this.supportsScreenAudio.next(value);
+    };
+    updateScreenAudioEnabled = (value) => {
+        this.screenAudioEnabled.next(value);
+    };
+    updateScreenAudioMode = (value) => {
+        this.screenAudioMode.next(value);
     };
     updateUserRecordingParams = (value) => {
         this.userRecordingParams.next(value);
@@ -72261,6 +74094,10 @@ class MediasfuChat {
             recordingPreferredOrientation: this.recordingPreferredOrientation.value,
             recordingSupportForOtherOrientation: this.recordingSupportForOtherOrientation.value,
             recordingMultiFormatsSupport: this.recordingMultiFormatsSupport.value,
+            screenAudioProducer: this.screenAudioProducer.value,
+            supportsScreenAudio: this.supportsScreenAudio.value,
+            screenAudioEnabled: this.screenAudioEnabled.value,
+            screenAudioMode: this.screenAudioMode.value,
             userRecordingParams: this.userRecordingParams.value,
             canRecord: this.canRecord.value,
             startReport: this.startReport.value,
@@ -72610,6 +74447,10 @@ class MediasfuChat {
             updateRecordingPreferredOrientation: this.updateRecordingPreferredOrientation.bind(this),
             updateRecordingSupportForOtherOrientation: this.updateRecordingSupportForOtherOrientation.bind(this),
             updateRecordingMultiFormatsSupport: this.updateRecordingMultiFormatsSupport.bind(this),
+            updateScreenAudioProducer: this.updateScreenAudioProducer.bind(this),
+            updateSupportsScreenAudio: this.updateSupportsScreenAudio.bind(this),
+            updateScreenAudioEnabled: this.updateScreenAudioEnabled.bind(this),
+            updateScreenAudioMode: this.updateScreenAudioMode.bind(this),
             updateUserRecordingParams: this.updateUserRecordingParams.bind(this),
             updateCanRecord: this.updateCanRecord.bind(this),
             updateStartReport: this.updateStartReport.bind(this),
@@ -73618,6 +75459,11 @@ class MediasfuChat {
         if (this.socket.value && this.socket.value.id) {
             if (!skipSockets) {
                 // Event listeners on socketDefault
+                // participant-rejoin-v1: another tab or device of this participant took over. Explain it and offer
+                // "Use this one" (reloads the page); never rejoin on our own. The disconnect that follows stays quiet.
+                socketDefault.on('session-replaced', async (data) => {
+                    await sessionReplaced({ data, showAlert: this.showAlert.bind(this) });
+                });
                 socketDefault.on('disconnect', async () => {
                     await this.disconnect.disconnect({
                         showAlert: this.showAlert.bind(this),
@@ -73822,7 +75668,7 @@ class MediasfuChat {
         }
     }
     static ɵfac = i0.ɵɵngDeclareFactory({ minVersion: "12.0.0", version: "19.2.20", ngImport: i0, type: MediasfuChat, deps: [{ token: i0.ChangeDetectorRef }, { token: i0.Injector }, { token: UpdateMiniCardsGrid }, { token: MixStreams }, { token: DispStreams }, { token: StopShareScreen }, { token: CheckScreenShare }, { token: StartShareScreen }, { token: RequestScreenShare }, { token: ReorderStreams }, { token: PrepopulateUserMedia }, { token: GetVideos }, { token: RePort }, { token: Trigger }, { token: ConsumerResume }, { token: ConnectSendTransport }, { token: ConnectSendTransportAudio }, { token: ConnectSendTransportVideo }, { token: ConnectSendTransportScreen }, { token: ProcessConsumerTransports }, { token: ResumePauseStreams }, { token: Readjust }, { token: CheckGrid }, { token: GetEstimate }, { token: CalculateRowsAndColumns }, { token: AddVideosGrid }, { token: OnScreenChanges }, { token: ChangeVids }, { token: CompareActiveNames }, { token: CompareScreenStates }, { token: CreateSendTransport }, { token: ResumeSendTransportAudio }, { token: ReceiveAllPipedTransports }, { token: DisconnectSendTransportVideo }, { token: DisconnectSendTransportAudio }, { token: DisconnectSendTransportScreen }, { token: GetPipedProducersAlt }, { token: SignalNewConsumerTransport }, { token: ConnectRecvTransport }, { token: ReUpdateInter }, { token: UpdateParticipantAudioDecibels }, { token: CloseAndResize }, { token: AutoAdjust }, { token: SwitchUserVideoAlt }, { token: SwitchUserVideo }, { token: SwitchUserAudio }, { token: GetDomains }, { token: FormatNumber }, { token: ConnectIps }, { token: ConnectLocalIps }, { token: CreateDeviceClient }, { token: CaptureCanvasStream }, { token: ResumePauseAudioStreams }, { token: ProcessConsumerTransportsAudio }, { token: LaunchMessages }, { token: LaunchConfirmExit }, { token: StartMeetingProgressTimer }, { token: ProducerMediaPaused }, { token: ProducerMediaResumed }, { token: ProducerMediaClosed }, { token: MeetingEnded }, { token: DisconnectUserSelf }, { token: ReceiveMessage }, { token: MeetingTimeRemaining }, { token: MeetingStillThere }, { token: AllMembers }, { token: AllMembersRest }, { token: Disconnect }, { token: SocketManager }, { token: JoinRoomClient }, { token: JoinLocalRoom }, { token: UpdateRoomParametersClient }, { token: ClickVideo }, { token: ClickAudio }, { token: ClickScreenShare }, { token: SwitchVideoAlt }, { token: StreamSuccessVideo }, { token: StreamSuccessAudio }, { token: StreamSuccessScreen }, { token: StreamSuccessAudioSwitch }, { token: CheckPermission }, { token: UpdateConsumingDomains }, { token: ReceiveRoomMessages }, { token: UIOverrideResolverService }], target: i0.ɵɵFactoryTarget.Component });
-    static ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "14.0.0", version: "19.2.20", type: MediasfuChat, isStandalone: true, selector: "app-mediasfu-chat", inputs: { PrejoinPage: "PrejoinPage", localLink: "localLink", connectMediaSFU: "connectMediaSFU", credentials: "credentials", useLocalUIMode: "useLocalUIMode", seedData: "seedData", useSeed: "useSeed", imgSrc: "imgSrc", sourceParameters: "sourceParameters", updateSourceParameters: "updateSourceParameters", returnUI: "returnUI", simulcastOff: "simulcastOff", roomCapacity: "roomCapacity", noUIPreJoinOptions: "noUIPreJoinOptions", joinMediaSFURoom: "joinMediaSFURoom", createMediaSFURoom: "createMediaSFURoom", containerWidthFraction: "containerWidthFraction", containerHeightFraction: "containerHeightFraction", customVideoCard: "customVideoCard", customAudioCard: "customAudioCard", customMiniCard: "customMiniCard", customMainComponent: "customMainComponent", containerStyle: "containerStyle", uiOverrides: "uiOverrides" }, outputs: { mediaChanged: "mediaChanged" }, host: { listeners: { "window:resize": "handleResize()", "window:orientationchange": "handleResize()" } }, providers: [CookieService], ngImport: i0, template: `
+    static ɵcmp = i0.ɵɵngDeclareComponent({ minVersion: "14.0.0", version: "19.2.20", type: MediasfuChat, isStandalone: true, selector: "app-mediasfu-chat", inputs: { PrejoinPage: "PrejoinPage", localLink: "localLink", connectMediaSFU: "connectMediaSFU", credentials: "credentials", useLocalUIMode: "useLocalUIMode", screenAudioModeInput: ["screenAudioMode", "screenAudioModeInput"], screenAudioEnabledInput: ["screenAudioEnabled", "screenAudioEnabledInput"], screenAudioPrompt: "screenAudioPrompt", seedData: "seedData", useSeed: "useSeed", imgSrc: "imgSrc", sourceParameters: "sourceParameters", updateSourceParameters: "updateSourceParameters", returnUI: "returnUI", simulcastOff: "simulcastOff", roomCapacity: "roomCapacity", noUIPreJoinOptions: "noUIPreJoinOptions", joinMediaSFURoom: "joinMediaSFURoom", createMediaSFURoom: "createMediaSFURoom", containerWidthFraction: "containerWidthFraction", containerHeightFraction: "containerHeightFraction", customVideoCard: "customVideoCard", customAudioCard: "customAudioCard", customMiniCard: "customMiniCard", customMainComponent: "customMainComponent", containerStyle: "containerStyle", uiOverrides: "uiOverrides" }, outputs: { mediaChanged: "mediaChanged" }, host: { listeners: { "window:resize": "handleResize()", "window:orientationchange": "handleResize()" } }, providers: [CookieService], ngImport: i0, template: `
     <!-- Custom Main Component (if provided) - full control over styling -->
     <ng-container *ngIf="customMainComponent && validated.value">
       <ng-container
@@ -74403,6 +76249,14 @@ i0.ɵɵngDeclareClassMetadata({ minVersion: "12.0.0", version: "19.2.20", ngImpo
             }], credentials: [{
                 type: Input
             }], useLocalUIMode: [{
+                type: Input
+            }], screenAudioModeInput: [{
+                type: Input,
+                args: ['screenAudioMode']
+            }], screenAudioEnabledInput: [{
+                type: Input,
+                args: ['screenAudioEnabled']
+            }], screenAudioPrompt: [{
                 type: Input
             }], seedData: [{
                 type: Input
@@ -75074,5 +76928,5 @@ i0.ɵɵngDeclareClassMetadata({ minVersion: "12.0.0", version: "19.2.20", ngImpo
  * Generated bundle index. Do not edit.
  */
 
-export { AParams, AWS_POLLY_VOICES, AZURE_NEURAL_VOICES, AddPanelist, AddVideosGrid, AddedAsPanelist, AlertComponent, AllMembers, AllMembersRest, AllWaitingRoomMembers, AudioCard, AudioGrid, AutoAdjust, BackgroundModal, BanParticipant, BreakoutRoomUpdated, BreakoutRoomsModal, BulkUpdateParticipantPermissions, CARTESIA_VOICES, CalculateRowsAndColumns, CaptureCanvasStream, CardVideoDisplay, ChangeVids, CheckGrid, CheckLimitsAndMakeRequest, CheckPauseState, CheckPermission, CheckResumeState, CheckScreenShare, ClickAudio, ClickChat, ClickScreenShare, ClickVideo, CloseAndResize, CoHostModal, CompareActiveNames, CompareScreenStates, ConfigureWhiteboardModal, ConfirmExit, ConfirmExitModal, ConfirmHereModal, ConfirmRecording, ConnectIps, ConnectLocalIps, ConnectRecvTransport, ConnectSendTransport, ConnectSendTransportAudio, ConnectSendTransportScreen, ConnectSendTransportVideo, ConsumerResume, ControlButtonsAltComponent, ControlButtonsComponent, ControlButtonsComponentTouch, ControlMedia, ControlMediaHost, CreateDeviceClient, CreateRoomOnMediaSFU, CreateSendTransport, CustomButtons, CustomComponentInjectionService, DEEPGRAM_VOICES, DEFAULT_VOICE_GENDERS, Disconnect, DisconnectSendTransportAudio, DisconnectSendTransportScreen, DisconnectSendTransportVideo, DisconnectUserSelf, DispStreams, DisplaySettingsModal, ELEVENLABS_VOICES, EventSettingsModal, FlexibleGrid, FlexibleVideo, FocusPanelists, FormatNumber, GEMINI_VOICES, GOOGLE_VOICES, GeneratePageContent, GenerateRandomMessages, GenerateRandomParticipants, GenerateRandomPolls, GenerateRandomRequestList, GenerateRandomWaitingRoomList, GetDomains, GetEstimate, GetPipedProducersAlt, GetProducersPiped, GetVideos, HParams, HandleCreatePoll, HandleEndPoll, HandleVotePoll, HostRequestResponse, JoinConRoom, JoinConsumeRoom, JoinLocalRoom, JoinRoom, JoinRoomClient, JoinRoomOnMediaSFU, KOKORO_VOICES, LANGUAGE_METADATA, LaunchBackground, LaunchBreakoutRooms, LaunchConfigureWhiteboard, LaunchConfirmExit, LaunchDisplaySettings, LaunchMediaSettings, LaunchMenuModal, LaunchMessages, LaunchParticipants, LaunchPoll, LaunchRecording, LaunchRequests, LaunchSettings, LaunchWaiting, LiveSubtitleService, LoadingModal, MEDIASFU_CONTAINER_STYLE, MEDIASFU_UI_OVERRIDES, MIN_QUALITY_LEVEL, MainAspectComponent, MainContainerComponent, MainGridComponent, MainScreenComponent, MediaSettingsModal, MediasfuBroadcast, MediasfuChat, MediasfuConference, MediasfuGeneric, MediasfuHeadlessService, MediasfuWebinar, MeetingEnded, MeetingProgressTimer, MeetingStillThere, MeetingTimeRemaining, MenuModal, MenuParticipantsWidget, MenuRecordWidget, MenuWidget, MessageParticipants, MessageWidget, MessagesModal, MiniAudio, MiniAudioPlayer, MiniCard, MiniCardAudio, MixStreams, ModernMediasfuGenericHeadComponent, ModernMessagesModalComponent, ModernPollModalComponent, ModernRecordingModalComponent, ModifyCoHostSettings, ModifyDisplaySettings, ModifySettings, MuteParticipants, NewPipeProducer, OPENAI_VOICES, OnScreenChanges, OtherGridComponent, Pagination, PanelistFocusChanged, PanelistsModalComponent, PanelistsUpdated, ParticipantRequested, ParticipantsModal, PermissionConfigUpdated, PermissionUpdated, PermissionsModalComponent, PersonJoined, PollModal, PollUpdated, PreJoinPage, PrepopulateUserMedia, ProcessConsumerTransports, ProcessConsumerTransportsAudio, ProducerClosed, ProducerMediaClosed, ProducerMediaPaused, ProducerMediaResumed, QUALITY_LEVELS, RIME_VOICES, ReInitiateRecording, RePort, ReUpdateInter, Readjust, ReceiveAllPipedTransports, ReceiveControlMedia, ReceiveMessage, ReceiveRoomMessages, RecordPauseTimer, RecordResumeTimer, RecordStartTimer, RecordTimerWidget, RecordUpdateTimer, RecordingModal, RecordingNotice, RemovePanelist, RemoveParticipants, RemovedFromPanelists, ReorderStreams, RequestScreenShare, RequestsModal, RespondToRequests, RespondToWaiting, ResumePauseAudioStreams, ResumePauseStreams, ResumeSendTransportAudio, RoomRecordParams, SUPPORTED_LANGUAGE_CODES, ScreenParams, ScreenProducerId, ScreenShareWidget, Screenboard, ScreenboardModal, SendMessage, ShareEventModal, SignalNewConsumerTransport, SocketManager, SoundPlayer, StartMeetingProgressTimer, StartRecording, StartRecords, StartShareScreen, StopRecording, StopShareScreen, StoppedRecording, StreamSuccessAudio, StreamSuccessAudioSwitch, StreamSuccessScreen, StreamSuccessVideo, SubAspectComponent, SwitchAudio, SwitchUserAudio, SwitchUserVideo, SwitchUserVideoAlt, SwitchVideo, SwitchVideoAlt, TTS_PROVIDERS, TimeLeftRecording, TranslationConsumerSwitch, TranslationReceiveMethods, TranslationSettingsModal, Trigger, UIOverrideResolverService, UpdateConsumingDomains, UpdateMediaSettings, UpdateMiniCardsGrid, UpdateParticipantAudioDecibels, UpdateParticipantPermission, UpdatePermissionConfig, UpdateRecording, UpdateRoomParametersClient, UpdatedCoHost, UserWaiting, VOICE_GENDERS, VParams, ValidateAlphanumeric, VideoCard, WaitingRoomModal, WelcomePage, Whiteboard, WithFunctionOverrideDirective, WithOverrideDirective, clearVoiceCache, connectLocalSendTransportAudio, connectLocalSendTransportScreen, connectLocalSendTransportVideo, createLocalSendTransport, createResponseJoinRoom, disconnectLocalSendTransportAudio, disconnectLocalSendTransportScreen, disconnectLocalSendTransportVideo, fetchLanguagesViaSocket, fetchVoicesViaSocket, formatVoiceOption, getAllLanguages, getAvailableVoices, getDefaultVoice, getDefaultVoiceGender, getLanguageName, getLanguageNativeName, getLanguagesByRegion, getLanguagesWithGoodTTS, getModalPosition, getOverlayPosition, getSupportedLanguages, initialValuesState, isLanguageSupported, isValidLanguageCode, launchCoHost, meetsQualityThreshold, normalizeLanguageCode, setVoiceCacheTTL, sleep, updateMicLevel };
+export { AParams, AUTO_DETECT_LANGUAGES, AWS_POLLY_VOICES, AZURE_NEURAL_VOICES, AddPanelist, AddVideosGrid, AddedAsPanelist, AlertComponent, AllMembers, AllMembersRest, AllWaitingRoomMembers, AudioCard, AudioGrid, AutoAdjust, BackgroundModal, BanParticipant, BreakoutCountdownComponent, BreakoutRoomUpdated, BreakoutRoomsModal, BreakoutTimerControlsComponent, BulkUpdateParticipantPermissions, CARTESIA_VOICES, CalculateRowsAndColumns, CaptureCanvasStream, CardVideoDisplay, ChangeVids, CheckGrid, CheckLimitsAndMakeRequest, CheckPauseState, CheckPermission, CheckResumeState, CheckScreenShare, ClickAudio, ClickChat, ClickScreenShare, ClickVideo, CloseAndResize, CoHostModal, CompareActiveNames, CompareScreenStates, ConfigureWhiteboardModal, ConfirmExit, ConfirmExitModal, ConfirmHereModal, ConfirmRecording, ConnectIps, ConnectLocalIps, ConnectRecvTransport, ConnectSendTransport, ConnectSendTransportAudio, ConnectSendTransportScreen, ConnectSendTransportVideo, ConsumerResume, ControlButtonsAltComponent, ControlButtonsComponent, ControlButtonsComponentTouch, ControlMedia, ControlMediaHost, CreateDeviceClient, CreateRoomOnMediaSFU, CreateSendTransport, CustomButtons, CustomComponentInjectionService, DEEPGRAM_VOICES, DEFAULT_VOICE_GENDERS, Disconnect, DisconnectSendTransportAudio, DisconnectSendTransportScreen, DisconnectSendTransportVideo, DisconnectUserSelf, DispStreams, DisplaySettingsModal, ELEVENLABS_VOICES, EventSettingsModal, FlexibleGrid, FlexibleVideo, FocusPanelists, FormatNumber, GEMINI_VOICES, GOOGLE_VOICES, GeneratePageContent, GenerateRandomMessages, GenerateRandomParticipants, GenerateRandomPolls, GenerateRandomRequestList, GenerateRandomWaitingRoomList, GetDomains, GetEstimate, GetPipedProducersAlt, GetProducersPiped, GetVideos, HParams, HandleCreatePoll, HandleEndPoll, HandleVotePoll, HostRequestResponse, JoinConRoom, JoinConsumeRoom, JoinLocalRoom, JoinRoom, JoinRoomClient, JoinRoomOnMediaSFU, KOKORO_VOICES, LANGUAGE_CAPABILITIES, LANGUAGE_CAPABILITIES_MEASURED_AT, LANGUAGE_CAPABILITY_PRESET_STACKS, LANGUAGE_METADATA, LISTENER_GROUP_LABELS, LISTENER_GROUP_NOTES, LaunchBackground, LaunchBreakoutRooms, LaunchConfigureWhiteboard, LaunchConfirmExit, LaunchDisplaySettings, LaunchMediaSettings, LaunchMenuModal, LaunchMessages, LaunchParticipants, LaunchPoll, LaunchRecording, LaunchRequests, LaunchSettings, LaunchWaiting, LiveSubtitleService, LoadingModal, MEASURED_LANGUAGE_CODES, MEDIASFU_CONTAINER_STYLE, MEDIASFU_UI_OVERRIDES, MIN_QUALITY_LEVEL, MainAspectComponent, MainContainerComponent, MainGridComponent, MainScreenComponent, MediaSettingsModal, MediasfuBroadcast, MediasfuChat, MediasfuConference, MediasfuGeneric, MediasfuHeadlessService, MediasfuWebinar, MeetingEnded, MeetingProgressTimer, MeetingStillThere, MeetingTimeRemaining, MenuModal, MenuParticipantsWidget, MenuRecordWidget, MenuWidget, MessageParticipants, MessageWidget, MessagesModal, MiniAudio, MiniAudioPlayer, MiniCard, MiniCardAudio, MixStreams, ModernMediasfuGenericHeadComponent, ModernMessagesModalComponent, ModernPollModalComponent, ModernRecordingModalComponent, ModifyCoHostSettings, ModifyDisplaySettings, ModifySettings, MuteParticipants, NewPipeProducer, OPENAI_VOICES, OnScreenChanges, OtherGridComponent, PROVIDER_CAPABILITIES, Pagination, PanelistFocusChanged, PanelistsModalComponent, PanelistsUpdated, ParticipantRequested, ParticipantsModal, PermissionConfigUpdated, PermissionUpdated, PermissionsModalComponent, PersonJoined, PollModal, PollUpdated, PreJoinPage, PrepopulateUserMedia, ProcessConsumerTransports, ProcessConsumerTransportsAudio, ProducerClosed, ProducerMediaClosed, ProducerMediaPaused, ProducerMediaResumed, QUALITY_LEVELS, RIME_VOICES, ReInitiateRecording, RePort, ReUpdateInter, Readjust, ReceiveAllPipedTransports, ReceiveControlMedia, ReceiveMessage, ReceiveRoomMessages, RecordPauseTimer, RecordResumeTimer, RecordStartTimer, RecordTimerWidget, RecordUpdateTimer, RecordingModal, RecordingNotice, RemovePanelist, RemoveParticipants, RemovedFromPanelists, ReorderStreams, RequestScreenShare, RequestsModal, RespondToRequests, RespondToWaiting, ResumePauseAudioStreams, ResumePauseStreams, ResumeSendTransportAudio, RoomRecordParams, SCREEN_AUDIO_PROMPT_OPTIONS, SUPPORTED_LANGUAGE_CODES, ScreenAudioPlayer, ScreenAudioPromptComponent, ScreenAudioPromptService, ScreenParams, ScreenProducerId, ScreenShareWidget, Screenboard, ScreenboardModal, SendMessage, ShareEventModal, SignalNewConsumerTransport, SocketManager, SoundPlayer, StartMeetingProgressTimer, StartRecording, StartRecords, StartShareScreen, StopRecording, StopShareScreen, StoppedRecording, StreamSuccessAudio, StreamSuccessAudioSwitch, StreamSuccessScreen, StreamSuccessVideo, SubAspectComponent, SwitchAudio, SwitchUserAudio, SwitchUserVideo, SwitchUserVideoAlt, SwitchVideo, SwitchVideoAlt, TTS_PROVIDERS, TimeLeftRecording, TranslationConsumerSwitch, TranslationReceiveMethods, TranslationSettingsModal, Trigger, UIOverrideResolverService, UpdateConsumingDomains, UpdateMediaSettings, UpdateMiniCardsGrid, UpdateParticipantAudioDecibels, UpdateParticipantPermission, UpdatePermissionConfig, UpdateRecording, UpdateRoomParametersClient, UpdatedCoHost, UserWaiting, VOICE_GENDERS, VParams, ValidateAlphanumeric, VideoCard, WaitingRoomModal, WelcomePage, Whiteboard, WithFunctionOverrideDirective, WithOverrideDirective, capabilityTtsSupport, clearVoiceCache, connectLocalSendTransportAudio, connectLocalSendTransportScreen, connectLocalSendTransportVideo, createLocalSendTransport, createResponseJoinRoom, disconnectLocalSendTransportAudio, disconnectLocalSendTransportScreen, disconnectLocalSendTransportVideo, fetchLanguagesViaSocket, fetchVoicesViaSocket, filterSpeakerLanguages, formatVoiceOption, getAllLanguages, getAvailableVoices, getDefaultVoice, getDefaultVoiceGender, getLanguageCapability, getLanguageName, getLanguageNativeName, getLanguagesByRegion, getLanguagesWithGoodTTS, getModalPosition, getOverlayPosition, getSupportedLanguages, groupListenerLanguages, initialValuesState, isLanguageMeasured, isLanguageSupported, isValidLanguageCode, launchCoHost, listenerGroup, meetsQualityThreshold, normalizeLanguageCode, setVoiceCacheTTL, sleep, speakerListing, supportsAutoDetect, updateMicLevel };
 //# sourceMappingURL=mediasfu-angular.mjs.map

@@ -85,6 +85,10 @@ export interface TranslationVoiceConfig {
   sttNickName?: string;
   llmNickName?: string;
   ttsNickName?: string;
+  /** STT used for a speaker whose language the main STT cannot transcribe */
+  sttLanguageFallbackNickName?: string;
+  /** TTS used for a language the routed voice has no native voice for */
+  ttsLanguageFallbackNickName?: string;
   
   // Pipeline params (provider-specific settings)
   sttParams?: Record<string, string | number | boolean>;
@@ -122,21 +126,21 @@ export const LANGUAGE_METADATA: Record<string, LanguageMetadata> = {
   'it': { name: 'Italian', nativeName: 'Italiano', region: 'europe', ttsSupport: 'excellent' },
   'pt': { name: 'Portuguese', nativeName: 'Português', region: 'global', ttsSupport: 'excellent' },
   'ru': { name: 'Russian', nativeName: 'Русский', region: 'europe', ttsSupport: 'excellent' },
-  'zh': { name: 'Chinese', nativeName: '中文', region: 'asia', ttsSupport: 'excellent' },
-  'ja': { name: 'Japanese', nativeName: '日本語', region: 'asia', ttsSupport: 'excellent' },
+  'zh': { name: 'Chinese', nativeName: '中文', region: 'asia', ttsSupport: 'good' },
+  'ja': { name: 'Japanese', nativeName: '日本語', region: 'asia', ttsSupport: 'good' },
   'ko': { name: 'Korean', nativeName: '한국어', region: 'asia', ttsSupport: 'excellent' },
   'ar': { name: 'Arabic', nativeName: 'العربية', region: 'mena', ttsSupport: 'excellent' },
 
   // South Asian Languages
-  'hi': { name: 'Hindi', nativeName: 'हिन्दी', region: 'south-asia', ttsSupport: 'good' },
-  'bn': { name: 'Bengali', nativeName: 'বাংলা', region: 'south-asia', ttsSupport: 'good' },
-  'pa': { name: 'Punjabi', nativeName: 'ਪੰਜਾਬੀ', region: 'south-asia', ttsSupport: 'moderate' },
-  'te': { name: 'Telugu', nativeName: 'తెలుగు', region: 'south-asia', ttsSupport: 'good' },
-  'mr': { name: 'Marathi', nativeName: 'मराठी', region: 'south-asia', ttsSupport: 'good' },
-  'ta': { name: 'Tamil', nativeName: 'தமிழ்', region: 'south-asia', ttsSupport: 'good' },
+  'hi': { name: 'Hindi', nativeName: 'हिन्दी', region: 'south-asia', ttsSupport: 'excellent' },
+  'bn': { name: 'Bengali', nativeName: 'বাংলা', region: 'south-asia', ttsSupport: 'excellent' },
+  'pa': { name: 'Punjabi', nativeName: 'ਪੰਜਾਬੀ', region: 'south-asia', ttsSupport: 'excellent' },
+  'te': { name: 'Telugu', nativeName: 'తెలుగు', region: 'south-asia', ttsSupport: 'excellent' },
+  'mr': { name: 'Marathi', nativeName: 'मराठी', region: 'south-asia', ttsSupport: 'excellent' },
+  'ta': { name: 'Tamil', nativeName: 'தமிழ்', region: 'south-asia', ttsSupport: 'moderate' },
   'ur': { name: 'Urdu', nativeName: 'اردو', region: 'south-asia', ttsSupport: 'good' },
-  'gu': { name: 'Gujarati', nativeName: 'ગુજરાતી', region: 'south-asia', ttsSupport: 'moderate' },
-  'kn': { name: 'Kannada', nativeName: 'ಕನ್ನಡ', region: 'south-asia', ttsSupport: 'moderate' },
+  'gu': { name: 'Gujarati', nativeName: 'ગુજરાતી', region: 'south-asia', ttsSupport: 'excellent' },
+  'kn': { name: 'Kannada', nativeName: 'ಕನ್ನಡ', region: 'south-asia', ttsSupport: 'excellent' },
   'ml': { name: 'Malayalam', nativeName: 'മലയാളം', region: 'south-asia', ttsSupport: 'moderate' },
   'ne': { name: 'Nepali', nativeName: 'नेपाली', region: 'south-asia', ttsSupport: 'limited' },
   'si': { name: 'Sinhala', nativeName: 'සිංහල', region: 'south-asia', ttsSupport: 'limited' },
@@ -145,68 +149,68 @@ export const LANGUAGE_METADATA: Record<string, LanguageMetadata> = {
   'nl': { name: 'Dutch', nativeName: 'Nederlands', region: 'europe', ttsSupport: 'excellent' },
   'pl': { name: 'Polish', nativeName: 'Polski', region: 'europe', ttsSupport: 'excellent' },
   'tr': { name: 'Turkish', nativeName: 'Türkçe', region: 'europe', ttsSupport: 'excellent' },
-  'cs': { name: 'Czech', nativeName: 'Čeština', region: 'europe', ttsSupport: 'good' },
-  'el': { name: 'Greek', nativeName: 'Ελληνικά', region: 'europe', ttsSupport: 'good' },
-  'hu': { name: 'Hungarian', nativeName: 'Magyar', region: 'europe', ttsSupport: 'good' },
-  'ro': { name: 'Romanian', nativeName: 'Română', region: 'europe', ttsSupport: 'good' },
+  'cs': { name: 'Czech', nativeName: 'Čeština', region: 'europe', ttsSupport: 'excellent' },
+  'el': { name: 'Greek', nativeName: 'Ελληνικά', region: 'europe', ttsSupport: 'excellent' },
+  'hu': { name: 'Hungarian', nativeName: 'Magyar', region: 'europe', ttsSupport: 'excellent' },
+  'ro': { name: 'Romanian', nativeName: 'Română', region: 'europe', ttsSupport: 'moderate' },
   'sv': { name: 'Swedish', nativeName: 'Svenska', region: 'europe', ttsSupport: 'excellent' },
-  'da': { name: 'Danish', nativeName: 'Dansk', region: 'europe', ttsSupport: 'good' },
-  'fi': { name: 'Finnish', nativeName: 'Suomi', region: 'europe', ttsSupport: 'good' },
+  'da': { name: 'Danish', nativeName: 'Dansk', region: 'europe', ttsSupport: 'excellent' },
+  'fi': { name: 'Finnish', nativeName: 'Suomi', region: 'europe', ttsSupport: 'excellent' },
   'no': { name: 'Norwegian', nativeName: 'Norsk', region: 'europe', ttsSupport: 'good' },
-  'sk': { name: 'Slovak', nativeName: 'Slovenčina', region: 'europe', ttsSupport: 'moderate' },
-  'uk': { name: 'Ukrainian', nativeName: 'Українська', region: 'europe', ttsSupport: 'good' },
+  'sk': { name: 'Slovak', nativeName: 'Slovenčina', region: 'europe', ttsSupport: 'excellent' },
+  'uk': { name: 'Ukrainian', nativeName: 'Українська', region: 'europe', ttsSupport: 'limited' },
   'bg': { name: 'Bulgarian', nativeName: 'Български', region: 'europe', ttsSupport: 'moderate' },
-  'hr': { name: 'Croatian', nativeName: 'Hrvatski', region: 'europe', ttsSupport: 'moderate' },
-  'et': { name: 'Estonian', nativeName: 'Eesti', region: 'europe', ttsSupport: 'moderate' },
+  'hr': { name: 'Croatian', nativeName: 'Hrvatski', region: 'europe', ttsSupport: 'excellent' },
+  'et': { name: 'Estonian', nativeName: 'Eesti', region: 'europe', ttsSupport: 'excellent' },
   'lt': { name: 'Lithuanian', nativeName: 'Lietuvių', region: 'europe', ttsSupport: 'moderate' },
-  'lv': { name: 'Latvian', nativeName: 'Latviešu', region: 'europe', ttsSupport: 'moderate' },
+  'lv': { name: 'Latvian', nativeName: 'Latviešu', region: 'europe', ttsSupport: 'excellent' },
   'sl': { name: 'Slovenian', nativeName: 'Slovenščina', region: 'europe', ttsSupport: 'moderate' },
-  'sr': { name: 'Serbian', nativeName: 'Српски', region: 'europe', ttsSupport: 'moderate' },
-  'bs': { name: 'Bosnian', nativeName: 'Bosanski', region: 'europe', ttsSupport: 'limited' },
+  'sr': { name: 'Serbian', nativeName: 'Српски', region: 'europe', ttsSupport: 'excellent' },
+  'bs': { name: 'Bosnian', nativeName: 'Bosanski', region: 'europe', ttsSupport: 'moderate' },
   'mk': { name: 'Macedonian', nativeName: 'Македонски', region: 'europe', ttsSupport: 'limited' },
-  'is': { name: 'Icelandic', nativeName: 'Íslenska', region: 'europe', ttsSupport: 'moderate' },
+  'is': { name: 'Icelandic', nativeName: 'Íslenska', region: 'europe', ttsSupport: 'limited' },
   'ga': { name: 'Irish', nativeName: 'Gaeilge', region: 'europe', ttsSupport: 'limited' },
   'cy': { name: 'Welsh', nativeName: 'Cymraeg', region: 'europe', ttsSupport: 'moderate' },
   'mt': { name: 'Maltese', nativeName: 'Malti', region: 'europe', ttsSupport: 'limited' },
   'lb': { name: 'Luxembourgish', nativeName: 'Lëtzebuergesch', region: 'europe', ttsSupport: 'limited' },
-  'sq': { name: 'Albanian', nativeName: 'Shqip', region: 'europe', ttsSupport: 'limited' },
-  'be': { name: 'Belarusian', nativeName: 'Беларуская', region: 'europe', ttsSupport: 'limited' },
+  'sq': { name: 'Albanian', nativeName: 'Shqip', region: 'europe', ttsSupport: 'moderate' },
+  'be': { name: 'Belarusian', nativeName: 'Беларуская', region: 'europe', ttsSupport: 'moderate' },
 
   // Middle Eastern Languages
-  'he': { name: 'Hebrew', nativeName: 'עברית', region: 'mena', ttsSupport: 'good' },
-  'fa': { name: 'Persian', nativeName: 'فارسی', region: 'mena', ttsSupport: 'moderate' },
-  'ps': { name: 'Pashto', nativeName: 'پښتو', region: 'mena', ttsSupport: 'limited' },
+  'he': { name: 'Hebrew', nativeName: 'עברית', region: 'mena', ttsSupport: 'moderate' },
+  'fa': { name: 'Persian', nativeName: 'فارسی', region: 'mena', ttsSupport: 'excellent' },
+  'ps': { name: 'Pashto', nativeName: 'پښتو', region: 'mena', ttsSupport: 'moderate' },
   'ku': { name: 'Kurdish', nativeName: 'Kurdî', region: 'mena', ttsSupport: 'limited' },
 
   // Southeast Asian Languages
-  'vi': { name: 'Vietnamese', nativeName: 'Tiếng Việt', region: 'asia', ttsSupport: 'good' },
-  'th': { name: 'Thai', nativeName: 'ไทย', region: 'asia', ttsSupport: 'good' },
-  'id': { name: 'Indonesian', nativeName: 'Bahasa Indonesia', region: 'asia', ttsSupport: 'good' },
-  'ms': { name: 'Malay', nativeName: 'Bahasa Melayu', region: 'asia', ttsSupport: 'good' },
-  'tl': { name: 'Filipino', nativeName: 'Tagalog', region: 'asia', ttsSupport: 'moderate' },
+  'vi': { name: 'Vietnamese', nativeName: 'Tiếng Việt', region: 'asia', ttsSupport: 'limited' },
+  'th': { name: 'Thai', nativeName: 'ไทย', region: 'asia', ttsSupport: 'excellent' },
+  'id': { name: 'Indonesian', nativeName: 'Bahasa Indonesia', region: 'asia', ttsSupport: 'excellent' },
+  'ms': { name: 'Malay', nativeName: 'Bahasa Melayu', region: 'asia', ttsSupport: 'excellent' },
+  'tl': { name: 'Filipino', nativeName: 'Tagalog', region: 'asia', ttsSupport: 'good' },
   'km': { name: 'Khmer', nativeName: 'ខ្មែរ', region: 'asia', ttsSupport: 'limited' },
   'lo': { name: 'Lao', nativeName: 'ລາວ', region: 'asia', ttsSupport: 'limited' },
   'my': { name: 'Burmese', nativeName: 'မြန်မာစာ', region: 'asia', ttsSupport: 'limited' },
 
   // African Languages
-  'sw': { name: 'Swahili', nativeName: 'Kiswahili', region: 'africa', ttsSupport: 'moderate' },
-  'yo': { name: 'Yoruba', nativeName: 'Yorùbá', region: 'africa', ttsSupport: 'limited' },
+  'sw': { name: 'Swahili', nativeName: 'Kiswahili', region: 'africa', ttsSupport: 'good' },
+  'yo': { name: 'Yoruba', nativeName: 'Yorùbá', region: 'africa', ttsSupport: 'moderate' },
   'ig': { name: 'Igbo', nativeName: 'Igbo', region: 'africa', ttsSupport: 'limited' },
   'ha': { name: 'Hausa', nativeName: 'Hausa', region: 'africa', ttsSupport: 'limited' },
-  'zu': { name: 'Zulu', nativeName: 'isiZulu', region: 'africa', ttsSupport: 'moderate' },
+  'zu': { name: 'Zulu', nativeName: 'isiZulu', region: 'africa', ttsSupport: 'limited' },
   'xh': { name: 'Xhosa', nativeName: 'isiXhosa', region: 'africa', ttsSupport: 'limited' },
-  'af': { name: 'Afrikaans', nativeName: 'Afrikaans', region: 'africa', ttsSupport: 'good' },
-  'st': { name: 'Sesotho', nativeName: 'Sesotho', region: 'africa', ttsSupport: 'limited' },
-  'tn': { name: 'Setswana', nativeName: 'Setswana', region: 'africa', ttsSupport: 'limited' },
-  'sn': { name: 'Shona', nativeName: 'chiShona', region: 'africa', ttsSupport: 'limited' },
-  'am': { name: 'Amharic', nativeName: 'አማርኛ', region: 'africa', ttsSupport: 'moderate' },
+  'af': { name: 'Afrikaans', nativeName: 'Afrikaans', region: 'africa', ttsSupport: 'moderate' },
+  'st': { name: 'Sesotho', nativeName: 'Sesotho', region: 'africa', ttsSupport: 'unknown' },
+  'tn': { name: 'Setswana', nativeName: 'Setswana', region: 'africa', ttsSupport: 'unknown' },
+  'sn': { name: 'Shona', nativeName: 'chiShona', region: 'africa', ttsSupport: 'moderate' },
+  'am': { name: 'Amharic', nativeName: 'አማርኛ', region: 'africa', ttsSupport: 'unknown' },
   'so': { name: 'Somali', nativeName: 'Soomaali', region: 'africa', ttsSupport: 'limited' },
   'rw': { name: 'Kinyarwanda', nativeName: 'Ikinyarwanda', region: 'africa', ttsSupport: 'limited' },
   'mg': { name: 'Malagasy', nativeName: 'Malagasy', region: 'africa', ttsSupport: 'limited' },
   'ny': { name: 'Chichewa', nativeName: 'Chichewa', region: 'africa', ttsSupport: 'limited' },
-  'ee': { name: 'Ewe', nativeName: 'Eʋegbe', region: 'africa', ttsSupport: 'limited' },
-  'tw': { name: 'Twi', nativeName: 'Twi', region: 'africa', ttsSupport: 'limited' },
-  'gaa': { name: 'Ga', nativeName: 'Gã', region: 'africa', ttsSupport: 'limited' },
+  'ee': { name: 'Ewe', nativeName: 'Eʋegbe', region: 'africa', ttsSupport: 'unknown' },
+  'tw': { name: 'Twi', nativeName: 'Twi', region: 'africa', ttsSupport: 'unknown' },
+  'gaa': { name: 'Ga', nativeName: 'Gã', region: 'africa', ttsSupport: 'unknown' },
 
   // Caucasian Languages
   'ka': { name: 'Georgian', nativeName: 'ქართული', region: 'caucasus', ttsSupport: 'moderate' },
@@ -214,15 +218,15 @@ export const LANGUAGE_METADATA: Record<string, LanguageMetadata> = {
   'az': { name: 'Azerbaijani', nativeName: 'Azərbaycanca', region: 'caucasus', ttsSupport: 'moderate' },
 
   // Regional European Languages
-  'eu': { name: 'Basque', nativeName: 'Euskara', region: 'europe', ttsSupport: 'limited' },
+  'eu': { name: 'Basque', nativeName: 'Euskara', region: 'europe', ttsSupport: 'moderate' },
   'gl': { name: 'Galician', nativeName: 'Galego', region: 'europe', ttsSupport: 'moderate' },
-  'ca': { name: 'Catalan', nativeName: 'Català', region: 'europe', ttsSupport: 'good' },
-  'la': { name: 'Latin', nativeName: 'Latina', region: 'europe', ttsSupport: 'limited' },
+  'ca': { name: 'Catalan', nativeName: 'Català', region: 'europe', ttsSupport: 'excellent' },
+  'la': { name: 'Latin', nativeName: 'Latina', region: 'europe', ttsSupport: 'moderate' },
   'eo': { name: 'Esperanto', nativeName: 'Esperanto', region: 'constructed', ttsSupport: 'limited' },
 
   // Central Asian
   'kk': { name: 'Kazakh', nativeName: 'Қазақша', region: 'central-asia', ttsSupport: 'moderate' },
-  'uz': { name: 'Uzbek', nativeName: "O'zbek", region: 'central-asia', ttsSupport: 'moderate' },
+  'uz': { name: 'Uzbek', nativeName: "O'zbek", region: 'central-asia', ttsSupport: 'limited' },
   'tg': { name: 'Tajik', nativeName: 'Тоҷикӣ', region: 'central-asia', ttsSupport: 'limited' },
   'ky': { name: 'Kyrgyz', nativeName: 'Кыргызча', region: 'central-asia', ttsSupport: 'limited' },
   'tk': { name: 'Turkmen', nativeName: 'Türkmen', region: 'central-asia', ttsSupport: 'limited' },
@@ -553,21 +557,25 @@ export const GEMINI_VOICES: { premade: { male: GeminiVoice[]; female: GeminiVoic
 /**
  * Supported TTS providers
  */
-export type TTSProvider = 'deepgram' | 'openai' | 'azure' | 'google' | 'aws' | 'elevenlabs' | 'playht' | 'cartesia' | 'rime' | 'kokoro' | 'gemini' | 'assemblyai';
+// tts-voice-catalog-v1
+export type TTSProvider = 'fish' | 'sarvam' | 'xai' | 'deepgram' | 'openai' | 'azure' | 'google' | 'aws' | 'elevenlabs' | 'playht' | 'cartesia' | 'rime' | 'kokoro' | 'gemini' | 'assemblyai';
 
 export const TTS_PROVIDERS: Record<TTSProvider, { name: string; supportsSSML: boolean; multilingual?: boolean; isDefault?: boolean }> = {
+  fish: { name: 'Fish Audio', supportsSSML: false, multilingual: true },
+  sarvam: { name: 'Sarvam Bulbul', supportsSSML: false, multilingual: true },
+  xai: { name: 'xAI', supportsSSML: false, multilingual: true },
   deepgram: { name: 'Deepgram Aura', supportsSSML: false, isDefault: true },
   openai: { name: 'OpenAI TTS', supportsSSML: false, multilingual: true },
   azure: { name: 'Azure Neural TTS', supportsSSML: true },
   google: { name: 'Google Cloud TTS', supportsSSML: true },
-  aws: { name: 'AWS Polly', supportsSSML: true },
+  aws: { name: 'AWS Polly (adapter required)', supportsSSML: true },
   elevenlabs: { name: 'ElevenLabs', supportsSSML: false, multilingual: true },
   playht: { name: 'PlayHT', supportsSSML: false, multilingual: true },
   cartesia: { name: 'Cartesia Sonic', supportsSSML: false, multilingual: true },
   rime: { name: 'Rime AI', supportsSSML: false, multilingual: true },
   kokoro: { name: 'Kokoro (HuggingFace)', supportsSSML: false, multilingual: true },
   gemini: { name: 'Google Gemini TTS', supportsSSML: false, multilingual: true },
-  assemblyai: { name: 'AssemblyAI', supportsSSML: false },
+  assemblyai: { name: 'AssemblyAI (no built-in TTS adapter)', supportsSSML: false },
 };
 
 // ============================================================================
@@ -748,9 +756,7 @@ export function getDefaultVoice(
       voiceMap = AWS_POLLY_VOICES;
       break;
     default: {
-      // Default to Deepgram for unknown providers
-      const defaultVoices = DEEPGRAM_VOICES.premade[effectiveGender] || DEEPGRAM_VOICES.premade['female'];
-      return defaultVoices?.[0]?.id || null;
+      return null; // Credentialed providers are discovered by the server.
     }
   }
   
@@ -815,7 +821,7 @@ export function getAvailableVoices(
       voiceMap = AWS_POLLY_VOICES;
       break;
     default:
-      return DEEPGRAM_VOICES.premade;
+      return { male: [], female: [] }; // Never substitute another provider's IDs.
   }
   
   return voiceMap[normalized] || { male: [], female: [] };
@@ -911,7 +917,11 @@ export function setVoiceCacheTTL(ttlMs: number): void {
 export interface SocketVoiceResponse {
   provider: string;
   language: string;
-  voices: { male: VoiceOption[]; female: VoiceOption[] };
+  voices: { male: VoiceOption[]; female: VoiceOption[]; neutral?: VoiceOption[] };
+  schemaVersion?: number;
+  status?: string;
+  model?: string | null;
+  truncated?: boolean;
   providers?: Record<string, unknown>;
   error?: string;
 }
@@ -941,31 +951,36 @@ export interface SocketVoiceResponse {
 export function fetchVoicesViaSocket(
   socket: { emit: (event: string, data: unknown, callback?: (response: SocketVoiceResponse) => void) => void },
   provider: TTSProvider | string = 'deepgram',
-  language: string = 'en'
+  language: string = 'en',
+  roomName?: string
 ): Promise<SocketVoiceResponse> {
   return new Promise((resolve) => {
-    const timeout = setTimeout(() => {
-      // On timeout, return static voices as fallback
-      const staticVoices = getAvailableVoices(language, provider);
-      resolve({
-        provider: provider.toString(),
-        language,
-        voices: {
-          male: Array.isArray(staticVoices.male) 
-            ? staticVoices.male.map(v => typeof v === 'string' ? { id: v, name: v, gender: 'male' as VoiceGender, provider: provider.toString(), language } : v as VoiceOption)
-            : [],
-          female: Array.isArray(staticVoices.female)
-            ? staticVoices.female.map(v => typeof v === 'string' ? { id: v, name: v, gender: 'female' as VoiceGender, provider: provider.toString(), language } : v as VoiceOption)
-            : [],
-        },
-        error: 'Request timed out, using static voices',
-      });
-    }, 5000);
-
-    socket.emit('translation:getVoices', { provider, language }, (response: SocketVoiceResponse) => {
+    let settled = false;
+    const finish = (response: SocketVoiceResponse) => {
+      if (settled) return;
+      settled = true;
       clearTimeout(timeout);
-      resolve(response);
-    });
+      if (!response || typeof response !== 'object' || typeof response.provider !== 'string') {
+        response = { provider: '', language, voices: { male: [], female: [], neutral: [] }, status: 'unavailable', error: 'Invalid voice response' };
+      }
+      const valid = (rows: unknown, gender: VoiceGender): VoiceOption[] => Array.isArray(rows)
+        ? rows.flatMap(v => {
+          const voice = typeof v === 'string' ? { id: v, name: v } : v;
+          return voice && typeof voice.id === 'string' && typeof voice.name === 'string'
+            ? [{ ...voice, gender, provider: response.provider, language }] : [];
+        }) : [];
+      resolve({ ...response, language, voices: {
+        male: valid(response.voices?.male, 'male'), female: valid(response.voices?.female, 'female'),
+        neutral: valid(response.voices?.neutral, 'neutral'),
+      } });
+    };
+    const timeout = setTimeout(() => finish({ provider: '', language,
+      voices: { male: [], female: [], neutral: [] }, status: 'unavailable', error: 'Voice request timed out' }), 20000);
+    try {
+      socket.emit('translation:getVoices', { provider, language, ...(roomName ? { roomName } : {}) }, finish);
+    } catch (_) {
+      finish({ provider: '', language, voices: { male: [], female: [], neutral: [] }, status: 'unavailable', error: 'Voice request unavailable' });
+    }
   });
 }
 
@@ -993,3 +1008,5 @@ export function fetchLanguagesViaSocket(
   });
 }
 
+// Measured per-language capabilities (speak / captions / voice) for language pickers.
+export * from './translation-language-capabilities.util';

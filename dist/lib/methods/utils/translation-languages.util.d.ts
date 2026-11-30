@@ -54,6 +54,10 @@ export interface TranslationVoiceConfig {
     sttNickName?: string;
     llmNickName?: string;
     ttsNickName?: string;
+    /** STT used for a speaker whose language the main STT cannot transcribe */
+    sttLanguageFallbackNickName?: string;
+    /** TTS used for a language the routed voice has no native voice for */
+    ttsLanguageFallbackNickName?: string;
     sttParams?: Record<string, string | number | boolean>;
     llmParams?: Record<string, string | number | boolean>;
     ttsParams?: Record<string, string | number | boolean>;
@@ -200,7 +204,7 @@ export declare const GEMINI_VOICES: {
 /**
  * Supported TTS providers
  */
-export type TTSProvider = 'deepgram' | 'openai' | 'azure' | 'google' | 'aws' | 'elevenlabs' | 'playht' | 'cartesia' | 'rime' | 'kokoro' | 'gemini' | 'assemblyai';
+export type TTSProvider = 'fish' | 'sarvam' | 'xai' | 'deepgram' | 'openai' | 'azure' | 'google' | 'aws' | 'elevenlabs' | 'playht' | 'cartesia' | 'rime' | 'kokoro' | 'gemini' | 'assemblyai';
 export declare const TTS_PROVIDERS: Record<TTSProvider, {
     name: string;
     supportsSSML: boolean;
@@ -298,7 +302,12 @@ export interface SocketVoiceResponse {
     voices: {
         male: VoiceOption[];
         female: VoiceOption[];
+        neutral?: VoiceOption[];
     };
+    schemaVersion?: number;
+    status?: string;
+    model?: string | null;
+    truncated?: boolean;
     providers?: Record<string, unknown>;
     error?: string;
 }
@@ -326,7 +335,7 @@ export interface SocketVoiceResponse {
  */
 export declare function fetchVoicesViaSocket(socket: {
     emit: (event: string, data: unknown, callback?: (response: SocketVoiceResponse) => void) => void;
-}, provider?: TTSProvider | string, language?: string): Promise<SocketVoiceResponse>;
+}, provider?: TTSProvider | string, language?: string, roomName?: string): Promise<SocketVoiceResponse>;
 /**
  * Fetch supported languages via socket
  *
@@ -339,3 +348,4 @@ export declare function fetchLanguagesViaSocket(socket: {
         languages: LanguageOption[];
     }) => void) => void;
 }, displayLocale?: string): Promise<LanguageOption[]>;
+export * from './translation-language-capabilities.util';

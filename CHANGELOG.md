@@ -1,5 +1,39 @@
 # Changelog
 
+## 2.8.0 — 2026-11-29
+
+- Requires `mediasfu-shared` 1.6.0.
+- **Breakout room timers.** Hosts can give breakout rooms a length when starting them (the breakout modal: a timer choice before the start; while rooms run, the time left and **+5 min**). The server owns the deadline and ends the rooms itself. Participants see the time left next to their own room in the pagination, "Returning to the main room in 60 seconds" one minute before the end, and "Breakout rooms have ended: time is up" when the timer ends them. New exports: BreakoutTimerControlsComponent (app-breakout-timer-controls) and BreakoutCountdownComponent (app-breakout-countdown).
+- **Participants open their own breakout room.** When rooms start, or a participant is moved while they run, their view goes to their room's page instead of staying on the main room. When rooms end, it returns to the first page. A reconnecting host gets their current room back.
+- **The display type survives breakouts.** It is kept when the host starts rooms and restored when they end.
+- **Room plans are checked with the server's reasons**, for example "ann is in both Room 1 and Room 2" or "Room 1 has more than 2 participants". An edit of running rooms may leave a room empty.
+- Video quality tiers are matched in any case, so a "qnhd" room gets the QnHD frame rate, capture size and bitrate.
+
+## 2.7.0 — 2026-11-12
+
+- Requires `mediasfu-shared` 1.5.0 or later.
+- **Joined from another tab or device.** When the same person joins the room again elsewhere, this window now shows "You joined from another tab or device." with a **Use this one** button instead of a generic disconnect, and never rejoins on its own. The disconnect that follows shows no extra alert and no redirect. **Use this one** reloads the page; to show your own UI, listen for the cancelable `mediasfu:session-replaced` window event and call `preventDefault()` (its `detail` has `message` and `useThisOne()`). All five room components (Generic, Broadcast, Chat, Conference, Webinar) handle it.
+- **Rejoin after a reload.** The `CreateRoomOnMediaSFU` and `JoinRoomOnMediaSFU` services remember the room credential for this tab (24 hours, per room and name), so a reload rejoins as the same participant instead of failing with "Name is already taken".
+- New exports from `mediasfu-shared`: `sessionReplaced`, `wasSessionReplaced`, `clearSessionReplaced`, `SESSION_REPLACED_MESSAGE`, `SESSION_REPLACED_EVENT`, `rememberRejoinCredential`, `readRejoinCredential`, `readRejoinCredentialAsync`, `forgetRejoinCredential`, `setRejoinCredentialStorage`, `createMemoryRejoinCredentialStorage`.
+
+## 2.6.2 — 2026-10-30
+
+- Requires `mediasfu-shared` 1.4.2 or later.
+- **Background blur and virtual backgrounds on phones.** On phones held upright (Android Chrome, iOS Safari) the processed camera was sized from the track settings, which report landscape, so viewers saw the person stretched sideways. The processed video now follows the frames the camera actually delivers, including when the phone is turned. The segmentation model follows the frame shape.
+- **Softer edges around the person.** The mask is smoothed and lightly feathered, and the blurred background is drawn in place rather than as an enlarged copy, which removes the hard outline around head and hands. Browsers without canvas `filter` support (some iOS Safari versions) now get a real blur instead of an unblurred background.
+
+## 2.6.1 — 2026-10-27
+
+- Requires `mediasfu-shared` 1.4.1 or later.
+- **Camera bitrates are set by MediaSFU.** The `videoBitrateProfile` option added in 2.6.0 is removed; camera bitrates follow the room's quality tier. Apps that still pass it are unaffected: the value is ignored.
+
+## 2.6.0 — 2026-10-27
+
+- Requires `mediasfu-shared` 1.4.0 or later.
+- **Leaner camera bitrates.** Rooms now use camera bitrates sized for webcam content at each tier's frame rate (HD 2.25×, FHD 3× the SD ladder instead of 4× and 8×). This lowers bandwidth and cost and holds up better on weak links.
+- **Smarter language pickers.** The translation settings modal groups listener languages by measured quality (natural voice, captions with a basic voice, captions only) and marks speaker languages as supported, beta or not offered. Ratings follow the room's preset, or a custom `{ stt, llm, tts }` stack passed as `languageCapabilityStack`.
+- **From `mediasfu-shared` 1.4.0:** HLS playback failover (`getHlsPlaybackCandidates`, `fallbackSources` on `attachPlayback`), and leaving a room no longer throws when the disconnect handler mutes a stream that is already gone.
+
 ## 2.5.2 — 2026-10-18
 
 - **Readable names on camera-off tiles.** Grid tiles for members with no camera or microphone (mini cards) now show the member's `displayName`, like video and audio cards already do, falling back to the member name. A room creator who set a display name no longer appears to others as their user name.
